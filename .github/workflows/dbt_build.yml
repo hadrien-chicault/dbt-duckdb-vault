@@ -50,7 +50,6 @@ jobs:
           cp analytics/target/index.html docs/
           cp analytics/target/manifest.json docs/
           cp -r analytics/target/assets docs/
-          ...
 
       # Prepare GitHub Pages directory
       - name: Prepare documentation
@@ -92,7 +91,7 @@ jobs:
           test -d docs/assets
           test -d docs/index
           test -f docs/images/data_vault_dag.svg
-          
+
       # Publish DuckDB database
       - name: Publish DuckDB
         run: |
