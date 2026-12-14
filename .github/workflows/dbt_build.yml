@@ -55,45 +55,40 @@ jobs:
           uv run dbt docs generate --profiles-dir ../ci
         working-directory: analytics
 
-      # 8. Inspect dbt artifacts (manifest ET catalog)
+      # 8. Inspect dbt artifacts
       - name: Inspect dbt artifacts
         working-directory: analytics
         run: |
           echo "=== target/ ==="
           ls -la target/
 
+          echo "=== target/index.html ==="
+          cat target/index.html
+          echo
+
           uv run python - <<'PY'
-          import json
+          import json, os
 
           with open("target/manifest.json", encoding="utf-8") as f:
               manifest = json.load(f)
-          with open("target/catalog.json", encoding="utf-8") as f:
-              catalog = json.load(f)
 
           nodes = manifest.get("nodes", {})
           sources = manifest.get("sources", {})
           models = {k: v for k, v in nodes.items() if v.get("resource_type") == "model"}
 
-          print(f"Models found (manifest): {len(models)}")
+          print(f"Models found: {len(models)}")
           for key in models:
               print(f" - {key}")
 
-          print(f"Sources found (manifest): {len(sources)}")
+          print(f"Sources found: {len(sources)}")
           for key in sources:
               print(f" - {key}")
 
-          cat_nodes = catalog.get("nodes", {})
-          cat_sources = catalog.get("sources", {})
-          print(f"Nodes in catalog: {len(cat_nodes)}")
-          print(f"Sources in catalog: {len(cat_sources)}")
+          # catalog.json n'existe pas avec dbt Fusion : simple information
+          print("catalog.json present:", os.path.exists("target/catalog.json"))
 
           if not models:
               raise SystemExit("ERROR: No dbt models found in manifest")
-          if not cat_nodes:
-              raise SystemExit(
-                  "ERROR: catalog.json is empty "
-                  "(check the DuckDB path in ci/profiles.yml: docs generate must read the DB built by dbt build)"
-              )
           PY
 
       # 9. Prepare GitHub Pages directory
@@ -105,17 +100,22 @@ jobs:
           # Empêche Jekyll de traiter les fichiers
           touch docs/.nojekyll
 
-          # Page principale (charge manifest.json et catalog.json via fetch)
-          cp analytics/target/index.html docs/index.html
-
-          # Artefacts dbt (nécessaires si index.html non statique, utiles sinon)
+          # Site de docs dbt (Fusion) : index.html + assets + artefacts JSON
+          cp analytics/target/index.html docs/
           cp analytics/target/manifest.json docs/
-          cp analytics/target/catalog.json docs/
+          cp -r analytics/target/assets docs/
 
-          # Optionnel : le dossier assets n'est pas généré par dbt docs standard
-          if [ -d analytics/target/assets ]; then
-            cp -r analytics/target/assets docs/
-          fi
+          for f in catalog.json run_results.json semantic_manifest.json; do
+            if [ -f "analytics/target/$f" ]; then
+              cp "analytics/target/$f" docs/
+            fi
+          done
+
+          # GitHub Pages sert le site sous /<repo>/ : on rend les chemins absolus relatifs
+          sed -i -E 's#(src|href)="/#\1="./#g' docs/index.html
+
+          echo "=== docs/index.html (après correction) ==="
+          cat docs/index.html
 
       # 10. Generate Data Vault diagram
       - name: Generate Data Vault DAG
@@ -139,11 +139,11 @@ jobs:
           echo "=== GitHub Pages files ==="
           find docs -maxdepth 3 -type f | sort
           echo
-          wc -c docs/index.html docs/manifest.json docs/catalog.json
+          wc -c docs/index.html docs/manifest.json
 
           test -s docs/index.html
           test -s docs/manifest.json
-          test -s docs/catalog.json
+          test -d docs/assets
           test -s docs/images/data_vault_dag.svg
 
           echo "Documentation files verified."
