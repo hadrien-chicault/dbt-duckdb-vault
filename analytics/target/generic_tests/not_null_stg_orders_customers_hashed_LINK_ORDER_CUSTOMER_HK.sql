@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="LINK_ORDER_CUSTOMER_HK", model=get_where_subquery(ref('stg_orders_customers_hashed'))) }}

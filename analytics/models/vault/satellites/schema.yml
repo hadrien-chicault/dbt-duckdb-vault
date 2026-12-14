@@ -1,0 +1,65 @@
+version: 2
+
+models:
+  - name: sat_customers
+    description: >
+      Satellite contenant l'historique des attributs descriptifs des clients.
+      Les changements de nom, d'email ou de ville sont détectés grâce au
+      CUSTOMER_HASHDIFF. Chaque version est associée à un client du Hub.
+    columns:
+      - name: CUSTOMER_HK
+        description: "Clé technique hashée identifiant le client dans le Hub."
+        data_tests:
+          - not_null
+
+      - name: CUSTOMER_HASHDIFF
+        description: "Empreinte des attributs descriptifs du client : nom, email et ville."
+        data_tests:
+          - not_null
+
+      - name: customer_name
+        description: "Nom du client pour la version historisée."
+
+      - name: email
+        description: "Adresse email du client pour la version historisée."
+
+      - name: city
+        description: "Ville du client pour la version historisée."
+
+      - name: load_datetime
+        description: "Date et heure de chargement de cette version dans le Data Vault."
+        data_tests:
+          - not_null
+
+      - name: record_source
+        description: "Système source à l'origine des données historisées."
+
+  - name: sat_products
+    description: >
+      Satellite contenant l'historique des attributs descriptifs des produits.
+      Les changements de nom ou de prix sont détectés grâce au
+      PRODUCT_HASHDIFF. Chaque version est associée à un produit du Hub.
+    columns:
+      - name: PRODUCT_HK
+        description: "Clé technique hashée identifiant le produit dans le Hub."
+        data_tests:
+          - not_null
+
+      - name: PRODUCT_HASHDIFF
+        description: "Empreinte des attributs descriptifs du produit : nom et prix."
+        data_tests:
+          - not_null
+
+      - name: product_name
+        description: "Nom du produit pour la version historisée."
+
+      - name: price
+        description: "Prix du produit pour la version historisée."
+
+      - name: load_datetime
+        description: "Date et heure de chargement de cette version dans le Data Vault."
+        data_tests:
+          - not_null
+
+      - name: record_source
+        description: "Système source à l'origine des données historisées."

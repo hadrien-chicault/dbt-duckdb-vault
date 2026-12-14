@@ -1,0 +1,1 @@
+{{ test_unique(column_name="PRODUCT_HK", model=get_where_subquery(ref('hub_products'))) }}

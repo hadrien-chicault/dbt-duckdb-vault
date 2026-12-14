@@ -1,0 +1,78 @@
+version: 2
+
+models:
+  - name: hub_customers
+    description: >
+      Hub des clients. Centralise l'identité métier des clients à partir
+      de leur identifiant source. Une ligne représente un client unique
+      dans le Data Vault.
+    columns:
+      - name: CUSTOMER_HK
+        description: "Clé primaire technique hashée du client."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: CUSTOMER_ID
+        description: "Identifiant métier du client provenant du CRM."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: LOAD_DATETIME
+        description: "Date et heure de première insertion de la clé dans le Data Vault."
+        data_tests:
+          - not_null
+
+      - name: RECORD_SOURCE
+        description: "Système source à l'origine de l'enregistrement."
+
+  - name: hub_products
+    description: >
+      Hub des produits. Centralise l'identité métier des produits à partir
+      de leur identifiant source.
+    columns:
+      - name: PRODUCT_HK
+        description: "Clé primaire technique hashée du produit."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: PRODUCT_ID
+        description: "Identifiant métier du produit provenant du système source."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: LOAD_DATETIME
+        description: "Date et heure de première insertion de la clé dans le Data Vault."
+        data_tests:
+          - not_null
+
+      - name: RECORD_SOURCE
+        description: "Système source à l'origine de l'enregistrement."
+
+  - name: hub_orders
+    description: >
+      Hub des commandes. Centralise l'identité métier des commandes à partir
+      de leur identifiant source.
+    columns:
+      - name: ORDER_HK
+        description: "Clé primaire technique hashée de la commande."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: ORDER_ID
+        description: "Identifiant métier de la commande provenant de l'ERP."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: LOAD_DATETIME
+        description: "Date et heure de première insertion de la clé dans le Data Vault."
+        data_tests:
+          - not_null
+
+      - name: RECORD_SOURCE
+        description: "Système source à l'origine de l'enregistrement."

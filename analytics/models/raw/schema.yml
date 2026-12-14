@@ -1,0 +1,113 @@
+
+version: 2
+
+sources:
+  - name: raw
+    description: "Données brutes issues du système ERP."
+
+    tables:
+      - name: raw_customers
+        description: "Historique des données clients."
+        config:
+          external_location: "../data/erp/raw_customers.csv"
+        columns:
+          - name: customer_id
+            description: "Identifiant métier du client."
+            data_tests:
+              - not_null
+          - name: customer_name
+            description: "Nom du client."
+          - name: email
+            description: "Adresse e-mail du client."
+          - name: city
+            description: "Ville du client."
+          - name: record_source
+            description: "Système source de la donnée."
+            data_tests:
+              - not_null
+          - name: load_datetime
+            description: "Date et heure de chargement."
+            data_tests:
+              - not_null
+
+      - name: raw_products
+        description: "Historique des produits."
+        config:
+          external_location: "../data/erp/raw_products.csv"
+        columns:
+          - name: product_id
+            description: "Identifiant métier du produit."
+            data_tests:
+              - not_null
+          - name: product_name
+            description: "Nom du produit."
+          - name: category
+            description: "Catégorie du produit."
+          - name: unit_price
+            description: "Prix unitaire du produit."
+          - name: record_source
+            description: "Système source de la donnée."
+            data_tests:
+              - not_null
+          - name: load_datetime
+            description: "Date et heure de chargement."
+            data_tests:
+              - not_null
+
+      - name: raw_orders
+        description: "Historique des commandes."
+        config:
+          external_location: "../data/erp/raw_orders.csv"
+        columns:
+          - name: order_id
+            description: "Identifiant métier de la commande."
+            data_tests:
+              - not_null
+          - name: customer_id
+            description: "Identifiant métier du client associé."
+            data_tests:
+              - not_null
+          - name: order_date
+            description: "Date de la commande."
+          - name: status
+            description: "Statut de la commande."
+          - name: total_amount
+            description: "Montant total de la commande."
+          - name: record_source
+            description: "Système source de la donnée."
+            data_tests:
+              - not_null
+          - name: load_datetime
+            description: "Date et heure de chargement."
+            data_tests:
+              - not_null
+
+      - name: raw_order_items
+        description: "Détail des lignes de commande."
+        config:
+          external_location: "../data/erp/raw_order_items.csv"
+        columns:
+          - name: order_id
+            description: "Identifiant de la commande."
+            data_tests:
+              - not_null
+          - name: line_number
+            description: "Numéro de ligne dans la commande."
+            data_tests:
+              - not_null
+          - name: product_id
+            description: "Identifiant métier du produit."
+            data_tests:
+              - not_null
+          - name: quantity
+            description: "Quantité commandée."
+          - name: unit_price
+            description: "Prix unitaire appliqué à la ligne."
+          - name: record_source
+            description: "Système source de la donnée."
+            data_tests:
+              - not_null
+          - name: load_datetime
+            description: "Date et heure de chargement."
+            data_tests:
+              - not_null

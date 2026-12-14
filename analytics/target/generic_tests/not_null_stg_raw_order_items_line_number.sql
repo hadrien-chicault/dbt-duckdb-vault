@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="line_number", model=get_where_subquery(ref('stg_raw_order_items'))) }}

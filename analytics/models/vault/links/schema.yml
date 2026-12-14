@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: link_order_customer
+    description: >
+      Link représentant la relation entre les commandes et les clients.
+      Chaque ligne associe une commande à un client à l'aide de leurs
+      clés techniques hashées.
+    columns:
+      - name: LINK_ORDER_CUSTOMER_HK
+        description: "Clé primaire technique hashée de la relation commande-client."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: CUSTOMER_HK
+        description: "Clé étrangère technique hashée du client associé."
+        data_tests:
+          - not_null
+
+      - name: ORDER_HK
+        description: "Clé étrangère technique hashée de la commande associée."
+        data_tests:
+          - not_null
+
+      - name: LOAD_DATETIME
+        description: "Date et heure de chargement de la relation dans le Data Vault."
+        data_tests:
+          - not_null
+
+      - name: RECORD_SOURCE
+        description: "Système source à l'origine de la relation."

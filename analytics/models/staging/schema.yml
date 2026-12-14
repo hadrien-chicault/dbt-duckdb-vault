@@ -1,0 +1,165 @@
+version: 2
+
+models:
+  # --------------------------------------------------
+  # STAGING BRUT
+  # --------------------------------------------------
+
+  - name: stg_raw_customers
+    description: "Données de staging des clients issues du CRM. Nettoyage et normalisation des données sources."
+    columns:
+      - name: customer_id
+        description: "Identifiant métier du client dans le système source."
+        data_tests:
+          - not_null
+
+      - name: customer_name
+        description: "Nom du client après suppression des espaces superflus."
+
+      - name: email
+        description: "Adresse email normalisée en minuscules."
+        data_tests:
+          - not_null
+
+      - name: city
+        description: "Ville associée au client."
+
+      - name: record_source
+        description: "Système source ayant fourni l'enregistrement."
+
+      - name: load_datetime
+        description: "Date et heure de chargement de l'enregistrement."
+        data_tests:
+          - not_null
+
+  - name: stg_raw_products
+    description: "Données de staging du catalogue produits."
+    columns:
+      - name: product_id
+        description: "Identifiant métier du produit."
+        data_tests:
+          - not_null
+
+      - name: product_name
+        description: "Nom ou libellé du produit."
+
+      - name: price
+        description: "Prix du produit dans le système source."
+
+      - name: record_source
+        description: "Système source ayant fourni l'enregistrement."
+
+      - name: load_datetime
+        description: "Date et heure de chargement de l'enregistrement."
+        data_tests:
+          - not_null
+
+  - name: stg_raw_orders
+    description: "Données de staging des commandes issues du système ERP."
+    columns:
+      - name: order_id
+        description: "Identifiant métier de la commande."
+        data_tests:
+          - not_null
+
+      - name: customer_id
+        description: "Identifiant métier du client ayant passé la commande."
+        data_tests:
+          - not_null
+
+      - name: order_date
+        description: "Date de création de la commande."
+
+      - name: status
+        description: "Statut de la commande dans le système source."
+
+      - name: record_source
+        description: "Système source ayant fourni l'enregistrement."
+
+      - name: load_datetime
+        description: "Date et heure de chargement de l'enregistrement."
+        data_tests:
+          - not_null
+
+  - name: stg_raw_order_items
+    description: "Données de staging des lignes de détail des commandes."
+    columns:
+      - name: order_id
+        description: "Identifiant de la commande associée."
+        data_tests:
+          - not_null
+      - name: product_id
+        description: "Identifiant du produit associé."
+        data_tests:
+          - not_null
+      - name: quantity
+        description: "Quantité de produits commandée."
+      - name: unit_price
+        description: "Prix unitaire du produit au moment de la commande."
+      - name: record_source
+        description: "Système source ayant fourni l'enregistrement."
+      - name: load_datetime
+        description: "Date et heure de chargement de l'enregistrement."
+        data_tests:
+          - not_null
+
+  # --------------------------------------------------
+  # STAGING HASHÉ POUR AUTOMATEDV
+  # --------------------------------------------------
+
+  - name: stg_customers_hashed
+    description: "Préparation des données clients pour le Data Vault. Calcul de la clé technique CUSTOMER_HK et du hashdiff des attributs descriptifs."
+    columns:
+      - name: CUSTOMER_HK
+        description: "Clé technique hashée du client, calculée à partir de CUSTOMER_ID."
+        data_tests:
+          - not_null
+
+      - name: CUSTOMER_HASHDIFF
+        description: "Empreinte des attributs descriptifs du client : nom, email et ville."
+        data_tests:
+          - not_null
+
+  - name: stg_products_hashed
+    description: "Préparation des données produits pour le Data Vault. Calcul de PRODUCT_HK et du hashdiff des attributs descriptifs."
+    columns:
+      - name: PRODUCT_HK
+        description: "Clé technique hashée du produit, calculée à partir de PRODUCT_ID."
+        data_tests:
+          - not_null
+
+      - name: PRODUCT_HASHDIFF
+        description: "Empreinte des attributs descriptifs du produit : nom et prix."
+        data_tests:
+          - not_null
+
+  - name: stg_orders_hashed
+    description: "Préparation des données commandes pour le Data Vault. Calcul de ORDER_HK et du hashdiff des attributs sélectionnés."
+    columns:
+      - name: ORDER_HK
+        description: "Clé technique hashée de la commande, calculée à partir de ORDER_ID."
+        data_tests:
+          - not_null
+
+      - name: ORDER_HASHDIFF
+        description: "Empreinte des attributs sélectionnés de la commande : identifiant client, date et statut."
+        data_tests:
+          - not_null
+
+  - name: stg_orders_customers_hashed
+    description: "Préparation des clés hashées nécessaires à la construction du lien entre les commandes et les clients."
+    columns:
+      - name: CUSTOMER_HK
+        description: "Clé technique hashée du client associé à la commande."
+        data_tests:
+          - not_null
+
+      - name: ORDER_HK
+        description: "Clé technique hashée de la commande."
+        data_tests:
+          - not_null
+
+      - name: LINK_ORDER_CUSTOMER_HK
+        description: "Clé technique hashée représentant la relation entre une commande et un client."
+        data_tests:
+          - not_null
