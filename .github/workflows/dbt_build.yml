@@ -27,7 +27,13 @@ jobs:
           node-version: 22
 
       - run: uv sync
-
+      - name: Debug dbt profile
+        run: |
+          pwd
+          ls -la ../ci
+          echo "---- profiles.yml ----"
+          cat ../ci/profiles.yml
+        working-directory: analytics
       - name: Build dbt project
         run: uv run dbt build --profiles-dir ../ci
         working-directory: analytics

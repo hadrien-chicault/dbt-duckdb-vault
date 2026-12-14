@@ -1,7 +1,9 @@
-analytics:
-  target: prod
+vault:
+  target: dev
+
   outputs:
-      prod:
-        type: duckdb
-        path: ../data/prod.duckdb
-        threads: 4
+    dev:
+      type: duckdb
+      path: ../data/dev.duckdb
+      schema: main
+      threads: 4
