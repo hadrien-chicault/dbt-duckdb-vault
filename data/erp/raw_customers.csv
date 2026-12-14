@@ -1,0 +1,7 @@
+customer_id,customer_name,email,city,record_source,load_datetime
+C001,Alice Martin,alice@example.com,Paris,CRM,2026-01-05 09:00:00
+C002,Bilal Benali,bilal@example.com,Nantes,CRM,2026-01-05 09:00:00
+C003,Chloe Bernard,chloe@example.com,Lyon,CRM,2026-01-05 09:00:00
+C004,David Petit,david@example.com,Lille,CRM,2026-01-05 09:00:00
+C001,Alice Martin,alice.martin@example.com,Lyon,CRM,2026-02-05 09:00:00
+C002,Bilal Benali,bilal@example.com,Rennes,CRM,2026-02-05 09:00:00

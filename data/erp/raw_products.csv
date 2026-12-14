@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_price,record_source,load_datetime
+P001,Laptop 14 pouces,Informatique,899.0,ERP,2026-01-05 09:00:00
+P002,Ecran 27 pouces,Informatique,249.0,ERP,2026-01-05 09:00:00
+P003,Clavier mecanique,Accessoires,89.9,ERP,2026-01-05 09:00:00
+P004,Souris sans fil,Accessoires,39.9,ERP,2026-01-05 09:00:00
+P002,Ecran 27 pouces,Informatique,229.0,ERP,2026-02-05 09:00:00

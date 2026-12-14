@@ -1,3 +1,6 @@
+-- depends_on: {{ ref('hub_customers') }}
+-- depends_on: {{ ref('hub_orders') }}
+
 {{ config(materialized='table') }}
 
 {{ automate_dv.link(

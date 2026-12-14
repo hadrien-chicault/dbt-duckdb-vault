@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Vault - Architecture dbt</title>
+<script type="module">
+import mermaid from
+'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+
+mermaid.initialize({
+    startOnLoad: true,
+    theme: 'default',
+    flowchart: {
+        htmlLabels: true,
+        curve: 'basis',
+        nodeSpacing: 45,
+        rankSpacing: 75,
+        useMaxWidth: false
+    }
+});
+</script>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 24px;
+    background: #f8fafc;
+    color: #1e293b;
+}
+h1 { margin-bottom: 8px; }
+p { color: #475569; }
+.diagram {
+    overflow: auto;
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+.mermaid { min-width: 100%; }
+</style>
+</head>
+<body>
+<h1>Data Vault — Architecture</h1>
+<p>Diagramme généré automatiquement depuis le manifest.json de dbt.</p>
+<div class="diagram">
+<pre class="mermaid">
+flowchart LR
+    classDef sources fill:#64748b,stroke:#475569,color:#fff
+    classDef staging fill:#0d9488,stroke:#0f766e,color:#fff
+    classDef hubs fill:#2563eb,stroke:#1d4ed8,color:#fff
+    classDef links fill:#d97706,stroke:#b45309,color:#fff
+    classDef satellites fill:#7c3aed,stroke:#6d28d9,color:#fff
+    classDef marts fill:#db2777,stroke:#be185d,color:#fff
+    classDef other fill:#475569,stroke:#334155,color:#fff
+    subgraph sources["Sources / Raw"]
+        direction TB
+        n14["raw.raw_customers"]
+        n15["raw.raw_order_items"]
+        n16["raw.raw_orders"]
+        n17["raw.raw_products"]
+    end
+    subgraph staging["Staging"]
+        direction TB
+        n6["stg_customers_hashed"]
+        n7["stg_orders_customers_hashed"]
+        n8["stg_orders_hashed"]
+        n9["stg_products_hashed"]
+        n10["stg_raw_customers"]
+        n11["stg_raw_order_items"]
+        n12["stg_raw_orders"]
+        n13["stg_raw_products"]
+    end
+    subgraph hubs["Hubs"]
+        direction TB
+        n0["hub_customers"]
+        n1["hub_orders"]
+        n2["hub_products"]
+    end
+    subgraph links["Links"]
+        direction TB
+        n3["link_order_customer"]
+    end
+    subgraph satellites["Satellites"]
+        direction TB
+        n4["sat_customers"]
+        n5["sat_products"]
+    end
+    class n17 sources
+    class n15 sources
+    class n16 sources
+    class n14 sources
+    class n6 staging
+    class n7 staging
+    class n8 staging
+    class n9 staging
+    class n10 staging
+    class n11 staging
+    class n12 staging
+    class n13 staging
+    class n0 hubs
+    class n1 hubs
+    class n2 hubs
+    class n3 links
+    class n4 satellites
+    class n5 satellites
+    n0 --> n3
+    n1 --> n3
+    n6 --> n0
+    n6 --> n4
+    n7 --> n3
+    n8 --> n1
+    n8 --> n7
+    n9 --> n2
+    n9 --> n5
+    n10 --> n6
+    n12 --> n8
+    n13 --> n9
+    n14 --> n10
+    n15 --> n11
+    n16 --> n12
+    n17 --> n13
+</pre>
+</div>
+</body>
+</html>
