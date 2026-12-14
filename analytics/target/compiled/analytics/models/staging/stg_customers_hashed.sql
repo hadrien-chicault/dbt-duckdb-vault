@@ -6,14 +6,7 @@
 
 WITH source_data AS (
 
-    SELECT
-
-    customer_id,
-    customer_name,
-    email,
-    city,
-    record_source,
-    load_datetime
+    SELECT *
 
     FROM "dev"."staging"."stg_raw_customers"
 ),
@@ -22,12 +15,7 @@ hashed_columns AS (
 
     SELECT
 
-    customer_id,
-    customer_name,
-    email,
-    city,
-    record_source,
-    load_datetime,
+    ,
 
     FROM_HEX(MD5(NULLIF(UPPER(TRIM(CAST(CUSTOMER_ID AS VARCHAR))), ''))) AS CUSTOMER_HK,
 
@@ -44,12 +32,6 @@ columns_to_select AS (
 
     SELECT
 
-    customer_id,
-    customer_name,
-    email,
-    city,
-    record_source,
-    load_datetime,
     CUSTOMER_HK,
     CUSTOMER_HASHDIFF
 

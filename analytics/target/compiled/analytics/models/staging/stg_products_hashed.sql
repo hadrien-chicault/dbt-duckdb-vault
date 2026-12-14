@@ -6,13 +6,7 @@
 
 WITH source_data AS (
 
-    SELECT
-
-    product_id,
-    product_name,
-    price,
-    record_source,
-    load_datetime
+    SELECT *
 
     FROM "dev"."staging"."stg_raw_products"
 ),
@@ -21,11 +15,7 @@ hashed_columns AS (
 
     SELECT
 
-    product_id,
-    product_name,
-    price,
-    record_source,
-    load_datetime,
+    ,
 
     FROM_HEX(MD5(NULLIF(UPPER(TRIM(CAST(PRODUCT_ID AS VARCHAR))), ''))) AS PRODUCT_HK,
 
@@ -41,11 +31,6 @@ columns_to_select AS (
 
     SELECT
 
-    product_id,
-    product_name,
-    price,
-    record_source,
-    load_datetime,
     PRODUCT_HK,
     PRODUCT_HASHDIFF
 

@@ -6,14 +6,7 @@
 
 WITH source_data AS (
 
-    SELECT
-
-    order_id,
-    customer_id,
-    order_date,
-    status,
-    record_source,
-    load_datetime
+    SELECT *
 
     FROM "dev"."staging"."stg_raw_orders"
 ),
@@ -22,12 +15,7 @@ hashed_columns AS (
 
     SELECT
 
-    order_id,
-    customer_id,
-    order_date,
-    status,
-    record_source,
-    load_datetime,
+    ,
 
     FROM_HEX(MD5(NULLIF(UPPER(TRIM(CAST(ORDER_ID AS VARCHAR))), ''))) AS ORDER_HK,
 
@@ -44,12 +32,6 @@ columns_to_select AS (
 
     SELECT
 
-    order_id,
-    customer_id,
-    order_date,
-    status,
-    record_source,
-    load_datetime,
     ORDER_HK,
     ORDER_HASHDIFF
 

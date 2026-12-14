@@ -1,17 +1,17 @@
 {
   "target_dir": "C:\\Users\\Hadrien\\Documents\\repos\\dbt-duckdb-vault\\analytics\\target",
   "fingerprints": {
-    "run_results.json": {
-      "size": 404,
-      "modified_secs": 1797273386
-    },
     "semantic_manifest.json": {
       "size": 234,
-      "modified_secs": 1797273119
+      "modified_secs": 1797278995
     },
     "manifest.json": {
-      "size": 1268584,
-      "modified_secs": 1797273386
+      "size": 1259687,
+      "modified_secs": 1797278996
+    },
+    "run_results.json": {
+      "size": 404,
+      "modified_secs": 1797278996
     }
   },
   "write_source": "DirectWrite",

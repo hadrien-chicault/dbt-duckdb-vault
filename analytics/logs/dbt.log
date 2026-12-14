@@ -21203,3 +21203,936 @@ Finished 'internal' successfully [158ms]
 18:52:07.557048 [info ]: 
 ==================== Execution Summary =====================
 Finished 'internal' successfully [1.4s]
+==================== 2026-12-14T20:09:54.732280Z | 01a2762d-1129-7ba2-b464-16ff8cfb6de1 ====================
+20:09:54.894156 [info ]: Running compile; pass `--no-compile` to export the existing index instead.
+20:09:54.971303 [info ]: dbt 2.0.19
+20:09:54.971666 [debug]: Partial parse: kind filter = None, unique_id filter = None
+20:09:54.995530 [debug]: Partial parse: dbt_project.yml content changed, invalidating cache
+20:09:54.998027 [debug]: Partial parse: no previous state found, performing full parse
+20:09:54.998108 [info ]: Started loading project
+20:09:55.003746 [info ]: Loading ~/.dbt/profiles.yml
+20:09:55.013905 [info ]: Loading packages.yml
+20:09:55.015978 [debug]:    Started loading packages
+20:09:55.044197 [debug]:     Loaded [  0.03s] packages
+20:09:55.045431 [info ]: Finished loading project [  0.05s]
+20:09:55.046340 [info ]: Started parsing (19 nodes)
+20:09:55.162269 [debug]:    Started building model nodes
+20:09:55.162264 [debug]:    Started building model nodes
+20:09:55.162280 [debug]:    Started building model nodes
+20:09:55.162306 [debug]:   Finished [  0.00s] building model nodes
+20:09:55.162306 [debug]:   Finished [  0.00s] building model nodes
+20:09:55.162306 [debug]:   Finished [  0.00s] building model nodes
+20:09:55.162971 [debug]:    Started resolving data tests
+20:09:55.162971 [debug]:    Started resolving data tests
+20:09:55.162998 [debug]:    Started resolving data tests
+20:09:55.163036 [debug]:   Finished [  0.00s] resolving data tests
+20:09:55.163036 [debug]:   Finished [  0.00s] resolving data tests
+20:09:55.163036 [debug]:   Finished [  0.00s] resolving data tests
+20:09:55.164029 [debug]:    Started building model nodes
+20:09:55.164050 [debug]:   Finished [  0.00s] building model nodes
+20:09:55.164526 [debug]:    Started resolving data tests
+20:09:55.164555 [debug]:   Finished [  0.00s] resolving data tests
+20:09:55.165581 [debug]: Finished parsing models/raw/schema.yml [  0.00s]
+20:09:55.167609 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+20:09:55.168500 [debug]: Finished parsing models/vault/hubs/schema.yml [  0.00s]
+20:09:55.169211 [debug]: Finished parsing models/vault/links/schema.yml [  0.00s]
+20:09:55.169889 [debug]: Finished parsing models/vault/satellites/schema.yml [  0.00s]
+20:09:55.191629 [debug]: Finished parsing models/staging/stg_customers_hashed.sql [  0.01s]
+20:09:55.195225 [debug]: Finished parsing models/staging/stg_orders_customers_hashed.sql [  0.00s]
+20:09:55.201422 [debug]: Finished parsing models/staging/stg_orders_hashed.sql [  0.01s]
+20:09:55.205546 [debug]: Finished parsing models/staging/stg_products_hashed.sql [  0.00s]
+20:09:55.206876 [debug]: Finished parsing models/staging/stg_raw_customers.sql [  0.00s]
+20:09:55.208901 [debug]: Finished parsing models/staging/stg_raw_order_items.sql [  0.00s]
+20:09:55.210266 [debug]: Finished parsing models/staging/stg_raw_orders.sql [  0.00s]
+20:09:55.211359 [debug]: Finished parsing models/staging/stg_raw_products.sql [  0.00s]
+20:09:55.214238 [debug]: Finished parsing models/vault/hubs/hub_customers.sql [  0.00s]
+20:09:55.217337 [debug]: Finished parsing models/vault/hubs/hub_orders.sql [  0.00s]
+20:09:55.220331 [debug]: Finished parsing models/vault/hubs/hub_products.sql [  0.00s]
+20:09:55.223280 [debug]: Finished parsing models/vault/links/link_order_customer.sql [  0.00s]
+20:09:55.227014 [debug]: Finished parsing models/vault/satellites/sat_customers.sql [  0.00s]
+20:09:55.230465 [debug]: Finished parsing models/vault/satellites/sat_products.sql [  0.00s]
+20:09:55.230882 [debug]:    Started building model nodes
+20:09:55.272381 [debug]:   Finished [  0.04s] building model nodes
+20:09:55.280971 [debug]:    Started resolving data tests
+20:09:55.283333 [debug]: Finished parsing target\generic_tests\unique_hub_orders_ORDER_HK.sql [  0.00s]
+20:09:55.283439 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_customers_customer_id.sql [  0.00s]
+20:09:55.283552 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_order_items_product_id.sql [  0.00s]
+20:09:55.283666 [debug]: Finished parsing target\generic_tests\not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK.sql [  0.00s]
+20:09:55.284736 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_orders_record_source.sql [  0.00s]
+20:09:55.285493 [debug]: Finished parsing target\generic_tests\not_null_hub_orders_ORDER_ID.sql [  0.00s]
+20:09:55.285491 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_customers_load_datetime.sql [  0.00s]
+20:09:55.285491 [debug]: Finished parsing target\generic_tests\not_null_stg_orders_customers_hashed_ORDER_HK.sql [  0.00s]
+20:09:55.287332 [debug]: Finished parsing target\generic_tests\not_null_link_order_customer_LOAD_DATETIME.sql [  0.01s]
+20:09:55.289871 [debug]: Finished parsing target\generic_tests\unique_hub_orders_ORDER_ID.sql [  0.00s]
+20:09:55.291617 [debug]: Finished parsing target\generic_tests\not_null_stg_orders_hashed_ORDER_HASHDIFF.sql [  0.01s]
+20:09:55.291854 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_customers_record_source.sql [  0.01s]
+20:09:55.292444 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_products_load_datetime.sql [  0.01s]
+20:09:55.293886 [debug]: Finished parsing target\generic_tests\not_null_stg_orders_hashed_ORDER_HK.sql [  0.00s]
+20:09:55.293997 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_order_items_line_number.sql [  0.00s]
+20:09:55.294396 [debug]: Finished parsing target\generic_tests\not_null_link_order_customer_ORDER_HK.sql [  0.01s]
+20:09:55.294498 [debug]: Finished parsing target\generic_tests\not_null_hub_products_LOAD_DATETIME.sql [  0.00s]
+20:09:55.294897 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_products_product_id.sql [  0.00s]
+20:09:55.296043 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_order_items_load_datetime.sql [  0.00s]
+20:09:55.296434 [debug]: Finished parsing target\generic_tests\not_null_stg_products_hashed_PRODUCT_HASHDIFF.sql [  0.00s]
+20:09:55.296491 [debug]: Finished parsing target\generic_tests\not_null_hub_products_PRODUCT_HK.sql [  0.00s]
+20:09:55.296505 [debug]: Finished parsing target\generic_tests\not_null_sat_customers_CUSTOMER_HASHDIFF.sql [  0.00s]
+20:09:55.296890 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_products_record_source.sql [  0.00s]
+20:09:55.297600 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_orders_customer_id.sql [  0.01s]
+20:09:55.298124 [debug]: Finished parsing target\generic_tests\not_null_sat_customers_CUSTOMER_HK.sql [  0.00s]
+20:09:55.298127 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_order_items_order_id.sql [  0.00s]
+20:09:55.298435 [debug]: Finished parsing target\generic_tests\unique_hub_products_PRODUCT_HK.sql [  0.00s]
+20:09:55.298881 [debug]: Finished parsing target\generic_tests\not_null_stg_products_hashed_PRODUCT_HK.sql [  0.00s]
+20:09:55.298968 [debug]: Finished parsing target\generic_tests\not_null_hub_customers_CUSTOMER_HK.sql [  0.00s]
+20:09:55.299550 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_orders_load_datetime.sql [  0.00s]
+20:09:55.301458 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_orders_order_id.sql [  0.00s]
+20:09:55.301996 [debug]: Finished parsing target\generic_tests\unique_hub_customers_CUSTOMER_HK.sql [  0.00s]
+20:09:55.302301 [debug]: Finished parsing target\generic_tests\not_null_sat_customers_load_datetime.sql [  0.00s]
+20:09:55.302884 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_order_items_product_id.sql [  0.00s]
+20:09:55.303042 [debug]: Finished parsing target\generic_tests\not_null_hub_products_PRODUCT_ID.sql [  0.00s]
+20:09:55.303861 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_customers_customer_id.sql [  0.00s]
+20:09:55.304804 [debug]: Finished parsing target\generic_tests\not_null_hub_customers_CUSTOMER_ID.sql [  0.00s]
+20:09:55.304980 [debug]: Finished parsing target\generic_tests\unique_hub_products_PRODUCT_ID.sql [  0.00s]
+20:09:55.304996 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_products_load_datetime.sql [  0.00s]
+20:09:55.305954 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_customers_email.sql [  0.00s]
+20:09:55.306861 [debug]: Finished parsing target\generic_tests\not_null_link_order_customer_CUSTOMER_HK.sql [  0.00s]
+20:09:55.306872 [debug]: Finished parsing target\generic_tests\unique_hub_customers_CUSTOMER_ID.sql [  0.00s]
+20:09:55.306912 [debug]: Finished parsing target\generic_tests\not_null_sat_products_PRODUCT_HASHDIFF.sql [  0.00s]
+20:09:55.307691 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_products_product_id.sql [  0.00s]
+20:09:55.308170 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_customers_load_datetime.sql [  0.00s]
+20:09:55.309004 [debug]: Finished parsing target\generic_tests\not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK.sql [  0.00s]
+20:09:55.309004 [debug]: Finished parsing target\generic_tests\not_null_hub_customers_LOAD_DATETIME.sql [  0.00s]
+20:09:55.309858 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_order_items_load_datetime.sql [  0.00s]
+20:09:55.310477 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_order_items_record_source.sql [  0.01s]
+20:09:55.310569 [debug]: Finished parsing target\generic_tests\unique_link_order_customer_LINK_ORDER_CUSTOMER_HK.sql [  0.00s]
+20:09:55.310779 [debug]: Finished parsing target\generic_tests\not_null_hub_orders_LOAD_DATETIME.sql [  0.00s]
+20:09:55.311542 [debug]: Finished parsing target\generic_tests\not_null_stg_raw_order_items_order_id.sql [  0.00s]
+20:09:55.311848 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_orders_customer_id.sql [  0.00s]
+20:09:55.312003 [debug]: Finished parsing target\generic_tests\not_null_hub_orders_ORDER_HK.sql [  0.00s]
+20:09:55.313204 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_orders_load_datetime.sql [  0.00s]
+20:09:55.313208 [debug]: Finished parsing target\generic_tests\not_null_sat_products_PRODUCT_HK.sql [  0.01s]
+20:09:55.314621 [debug]: Finished parsing target\generic_tests\not_null_sat_products_load_datetime.sql [  0.00s]
+20:09:55.314621 [debug]: Finished parsing target\generic_tests\source_not_null_raw_raw_orders_order_id.sql [  0.00s]
+20:09:55.315975 [debug]: Finished parsing target\generic_tests\not_null_stg_customers_hashed_CUSTOMER_HASHDIFF.sql [  0.00s]
+20:09:55.317822 [debug]: Finished parsing target\generic_tests\not_null_stg_customers_hashed_CUSTOMER_HK.sql [  0.00s]
+20:09:55.320034 [debug]: Finished parsing target\generic_tests\not_null_stg_orders_customers_hashed_CUSTOMER_HK.sql [  0.00s]
+20:09:55.341749 [debug]:   Finished [  0.06s] resolving data tests
+20:09:55.342763 [debug]:    Started typechecking macros
+20:09:55.745226 [debug]:   Finished [  0.40s] typechecking macros
+20:09:55.745932 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.analytics.intermediate
+- models.analytics.marts
+- seeds.analytics
+20:09:55.747373 [info ]: Finished parsing [  0.70s] (19 nodes, 0 skipped, 0 errors)
+20:09:55.810016 [info ]: Started scheduling
+20:09:55.810866 [info ]: Finished scheduling [  0.00s]
+20:09:55.815363 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_products" }) and interval: None
+20:09:55.815390 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_customers" }) and interval: None
+20:09:55.815395 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_order_items" }) and interval: None
+20:09:55.815398 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_orders" }) and interval: None
+20:09:55.820219 [info ]:    Started downloading referenced relations (1 items)
+20:09:55.822799 [debug]: DuckDB driver resolved: duckdb 1.5.4
+20:09:55.845879 [debug]:    Started downloading "dev"."vault"
+20:09:55.845959 [debug]: create_debug_span(...).entered() took 21.7µs
+20:09:55.849558 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.8683ms
+20:09:55.849581 [debug]: reader.schema() took 2.7µs
+20:09:55.849623 [debug]: batch-consume loop (for res in reader) took 36µs
+20:09:55.849658 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.6863ms
+20:09:55.849691 [debug]: concat_batches + normalize_result_column_names took 29.6µs
+20:09:55.849709 [debug]: record_current_span_status_from_attrs took 8.9µs
+20:09:55.849721 [debug]: Query executed on node unknown:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'vault' AND lower(table_catalog) = lower('dev')
+20:09:55.849745 [debug]: drop(query_span_guard) (span exit/export) took 32µs
+20:09:55.849758 [debug]: Downloaded [  0.00s] "dev"."vault"
+20:09:55.850210 [info ]:   Finished [  0.03s] downloading referenced relations (1 items)
+20:09:56.035334 [info ]: Started building task graph
+20:09:56.036171 [info ]: Finished building task graph [  0.00s]
+20:09:56.048379 [info ]: Started rendering (75 nodes)
+20:09:56.048670 [info ]: Started test dbt_test__audit.unique_link_order_customer_LINK_ORDER_CUSTOMER_HK
+20:09:56.048702 [debug]: Started rendering test dbt_test__audit.unique_link_order_customer_LINK_ORDER_CUSTOMER_HK
+20:09:56.048763 [info ]: Started test dbt_test__audit.unique_hub_products_PRODUCT_ID
+20:09:56.048771 [debug]: Started rendering test dbt_test__audit.unique_hub_products_PRODUCT_ID
+20:09:56.048786 [info ]: Started test dbt_test__audit.unique_hub_products_PRODUCT_HK
+20:09:56.048795 [debug]: Started rendering test dbt_test__audit.unique_hub_products_PRODUCT_HK
+20:09:56.048809 [info ]: Started test dbt_test__audit.unique_hub_orders_ORDER_ID
+20:09:56.048819 [debug]: Started rendering test dbt_test__audit.unique_hub_orders_ORDER_ID
+20:09:56.048832 [info ]: Started test dbt_test__audit.unique_hub_orders_ORDER_HK
+20:09:56.048838 [debug]: Started rendering test dbt_test__audit.unique_hub_orders_ORDER_HK
+20:09:56.048851 [info ]: Started test dbt_test__audit.unique_hub_customers_CUSTOMER_ID
+20:09:56.048897 [debug]: Started rendering test dbt_test__audit.unique_hub_customers_CUSTOMER_ID
+20:09:56.048925 [info ]: Started test dbt_test__audit.unique_hub_customers_CUSTOMER_HK
+20:09:56.048936 [debug]: Started rendering test dbt_test__audit.unique_hub_customers_CUSTOMER_HK
+20:09:56.048953 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_products_record_source
+20:09:56.048965 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_products_record_source
+20:09:56.048981 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_products_product_id
+20:09:56.048988 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_products_product_id
+20:09:56.049001 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_products_load_datetime
+20:09:56.049010 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_products_load_datetime
+20:09:56.049025 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_orders_record_source
+20:09:56.049032 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_orders_record_source
+20:09:56.049141 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_orders_order_id
+20:09:56.049174 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_orders_order_id
+20:09:56.049208 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_orders_load_datetime
+20:09:56.049226 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_orders_load_datetime
+20:09:56.049248 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_orders_customer_id
+20:09:56.049259 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_orders_customer_id
+20:09:56.049275 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_order_items_record_source
+20:09:56.049300 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_order_items_record_source
+20:09:56.049324 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_order_items_product_id
+20:09:56.049334 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_order_items_product_id
+20:09:56.049349 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_order_items_order_id
+20:09:56.049357 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_order_items_order_id
+20:09:56.049385 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_order_items_load_datetime
+20:09:56.049396 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_order_items_load_datetime
+20:09:56.049413 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_order_items_line_number
+20:09:56.049422 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_order_items_line_number
+20:09:56.049439 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_customers_record_source
+20:09:56.049448 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_customers_record_source
+20:09:56.049474 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_customers_load_datetime
+20:09:56.049485 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_customers_load_datetime
+20:09:56.049501 [info ]: Started test dbt_test__audit.source_not_null_raw_raw_customers_customer_id
+20:09:56.049508 [debug]: Started rendering test dbt_test__audit.source_not_null_raw_raw_customers_customer_id
+20:09:56.049521 [info ]: Started test dbt_test__audit.not_null_stg_raw_products_product_id
+20:09:56.049527 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_products_product_id
+20:09:56.049540 [info ]: Started test dbt_test__audit.not_null_stg_raw_products_load_datetime
+20:09:56.049546 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_products_load_datetime
+20:09:56.049584 [info ]: Started test dbt_test__audit.not_null_stg_raw_orders_order_id
+20:09:56.049603 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_orders_order_id
+20:09:56.049621 [info ]: Started test dbt_test__audit.not_null_stg_raw_orders_load_datetime
+20:09:56.049630 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_orders_load_datetime
+20:09:56.049644 [info ]: Started test dbt_test__audit.not_null_stg_raw_orders_customer_id
+20:09:56.049652 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_orders_customer_id
+20:09:56.049682 [info ]: Started test dbt_test__audit.not_null_stg_raw_order_items_product_id
+20:09:56.049689 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_order_items_product_id
+20:09:56.049703 [info ]: Started test dbt_test__audit.not_null_stg_raw_order_items_order_id
+20:09:56.049741 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_order_items_order_id
+20:09:56.049778 [info ]: Started test dbt_test__audit.not_null_stg_raw_order_items_load_datetime
+20:09:56.049846 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_order_items_load_datetime
+20:09:56.049873 [info ]: Started test dbt_test__audit.not_null_stg_raw_customers_load_datetime
+20:09:56.049882 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_customers_load_datetime
+20:09:56.049900 [info ]: Started test dbt_test__audit.not_null_stg_raw_customers_email
+20:09:56.049907 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_customers_email
+20:09:56.049921 [info ]: Started test dbt_test__audit.not_null_stg_raw_customers_customer_id
+20:09:56.049928 [debug]: Started rendering test dbt_test__audit.not_null_stg_raw_customers_customer_id
+20:09:56.049943 [info ]: Started test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HK
+20:09:56.049950 [debug]: Started rendering test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HK
+20:09:56.049964 [info ]: Started test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HASHDIFF
+20:09:56.049971 [debug]: Started rendering test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HASHDIFF
+20:09:56.049986 [info ]: Started test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HK
+20:09:56.049992 [debug]: Started rendering test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HK
+20:09:56.050006 [info ]: Started test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HASHDIFF
+20:09:56.050013 [debug]: Started rendering test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HASHDIFF
+20:09:56.050026 [info ]: Started test dbt_test__audit.not_null_stg_orders_customers_hashed_ORDER_HK
+20:09:56.050036 [debug]: Started rendering test dbt_test__audit.not_null_stg_orders_customers_hashed_ORDER_HK
+20:09:56.050049 [info ]: Started test dbt_test__audit.not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK
+20:09:56.050057 [debug]: Started rendering test dbt_test__audit.not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK
+20:09:56.050069 [info ]: Started test dbt_test__audit.not_null_stg_orders_customers_hashed_CUSTOMER_HK
+20:09:56.050077 [debug]: Started rendering test dbt_test__audit.not_null_stg_orders_customers_hashed_CUSTOMER_HK
+20:09:56.050090 [info ]: Started test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HK
+20:09:56.050096 [debug]: Started rendering test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HK
+20:09:56.050113 [info ]: Started test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HASHDIFF
+20:09:56.050120 [debug]: Started rendering test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HASHDIFF
+20:09:56.050132 [info ]: Started test dbt_test__audit.not_null_sat_products_load_datetime
+20:09:56.050140 [debug]: Started rendering test dbt_test__audit.not_null_sat_products_load_datetime
+20:09:56.050211 [info ]: Started test dbt_test__audit.not_null_sat_products_PRODUCT_HK
+20:09:56.050225 [debug]: Started rendering test dbt_test__audit.not_null_sat_products_PRODUCT_HK
+20:09:56.050241 [info ]: Started test dbt_test__audit.not_null_sat_products_PRODUCT_HASHDIFF
+20:09:56.050247 [debug]: Started rendering test dbt_test__audit.not_null_sat_products_PRODUCT_HASHDIFF
+20:09:56.050259 [info ]: Started test dbt_test__audit.not_null_sat_customers_load_datetime
+20:09:56.050264 [debug]: Started rendering test dbt_test__audit.not_null_sat_customers_load_datetime
+20:09:56.050277 [info ]: Started test dbt_test__audit.not_null_sat_customers_CUSTOMER_HK
+20:09:56.050311 [debug]: Started rendering test dbt_test__audit.not_null_sat_customers_CUSTOMER_HK
+20:09:56.050346 [info ]: Started test dbt_test__audit.not_null_sat_customers_CUSTOMER_HASHDIFF
+20:09:56.050353 [debug]: Started rendering test dbt_test__audit.not_null_sat_customers_CUSTOMER_HASHDIFF
+20:09:56.050389 [info ]: Started test dbt_test__audit.not_null_link_order_customer_ORDER_HK
+20:09:56.050407 [debug]: Started rendering test dbt_test__audit.not_null_link_order_customer_ORDER_HK
+20:09:56.050429 [info ]: Started test dbt_test__audit.not_null_link_order_customer_LOAD_DATETIME
+20:09:56.050460 [debug]: Started rendering test dbt_test__audit.not_null_link_order_customer_LOAD_DATETIME
+20:09:56.050477 [info ]: Started test dbt_test__audit.not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK
+20:09:56.050484 [debug]: Started rendering test dbt_test__audit.not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK
+20:09:56.050499 [info ]: Started test dbt_test__audit.not_null_link_order_customer_CUSTOMER_HK
+20:09:56.050507 [debug]: Started rendering test dbt_test__audit.not_null_link_order_customer_CUSTOMER_HK
+20:09:56.050534 [info ]: Started test dbt_test__audit.not_null_hub_products_PRODUCT_ID
+20:09:56.050597 [debug]: Started rendering test dbt_test__audit.not_null_hub_products_PRODUCT_ID
+20:09:56.050627 [info ]: Started test dbt_test__audit.not_null_hub_products_PRODUCT_HK
+20:09:56.050637 [debug]: Started rendering test dbt_test__audit.not_null_hub_products_PRODUCT_HK
+20:09:56.050655 [info ]: Started test dbt_test__audit.not_null_hub_products_LOAD_DATETIME
+20:09:56.050667 [debug]: Started rendering test dbt_test__audit.not_null_hub_products_LOAD_DATETIME
+20:09:56.050683 [info ]: Started test dbt_test__audit.not_null_hub_orders_ORDER_ID
+20:09:56.050692 [debug]: Started rendering test dbt_test__audit.not_null_hub_orders_ORDER_ID
+20:09:56.050707 [info ]: Started test dbt_test__audit.not_null_hub_orders_ORDER_HK
+20:09:56.050724 [debug]: Started rendering test dbt_test__audit.not_null_hub_orders_ORDER_HK
+20:09:56.050756 [info ]: Started test dbt_test__audit.not_null_hub_orders_LOAD_DATETIME
+20:09:56.050766 [debug]: Started rendering test dbt_test__audit.not_null_hub_orders_LOAD_DATETIME
+20:09:56.050832 [info ]: Started test dbt_test__audit.not_null_hub_customers_LOAD_DATETIME
+20:09:56.050844 [debug]: Started rendering test dbt_test__audit.not_null_hub_customers_LOAD_DATETIME
+20:09:56.050917 [info ]: Started test dbt_test__audit.not_null_hub_customers_CUSTOMER_ID
+20:09:56.050931 [debug]: Started rendering test dbt_test__audit.not_null_hub_customers_CUSTOMER_ID
+20:09:56.050962 [info ]: Started test dbt_test__audit.not_null_hub_customers_CUSTOMER_HK
+20:09:56.050972 [debug]: Started rendering test dbt_test__audit.not_null_hub_customers_CUSTOMER_HK
+20:09:56.050993 [info ]: Started model staging.stg_raw_order_items
+20:09:56.051003 [debug]: Started rendering model staging.stg_raw_order_items
+20:09:56.051020 [info ]: Started model vault.sat_products
+20:09:56.051030 [debug]: Started rendering model vault.sat_products
+20:09:56.051045 [info ]: Started model vault.sat_customers
+20:09:56.051051 [debug]: Started rendering model vault.sat_customers
+20:09:56.051065 [info ]: Started model vault.link_order_customer
+20:09:56.051074 [debug]: Started rendering model vault.link_order_customer
+20:09:56.051086 [info ]: Started model staging.stg_orders_customers_hashed
+20:09:56.051092 [debug]: Started rendering model staging.stg_orders_customers_hashed
+20:09:56.051106 [info ]: Started model vault.hub_products
+20:09:56.051132 [debug]: Started rendering model vault.hub_products
+20:09:56.051161 [info ]: Started model staging.stg_products_hashed
+20:09:56.051172 [debug]: Started rendering model staging.stg_products_hashed
+20:09:56.051190 [info ]: Started model staging.stg_raw_products
+20:09:56.051200 [debug]: Started rendering model staging.stg_raw_products
+20:09:56.051217 [info ]: Started model vault.hub_orders
+20:09:56.051226 [debug]: Started rendering model vault.hub_orders
+20:09:56.051263 [info ]: Started model staging.stg_orders_hashed
+20:09:56.051274 [debug]: Started rendering model staging.stg_orders_hashed
+20:09:56.051285 [info ]: Started model staging.stg_raw_orders
+20:09:56.051292 [debug]: Started rendering model staging.stg_raw_orders
+20:09:56.051353 [info ]: Started model vault.hub_customers
+20:09:56.051375 [debug]: Started rendering model vault.hub_customers
+20:09:56.051389 [info ]: Started model staging.stg_customers_hashed
+20:09:56.051396 [debug]: Started rendering model staging.stg_customers_hashed
+20:09:56.051407 [info ]: Started model staging.stg_raw_customers
+20:09:56.051417 [debug]: Started rendering model staging.stg_raw_customers
+20:09:56.052114 [debug]: Compiled SQL for node test.analytics.unique_hub_products_PRODUCT_ID.3668fccc39 at target\compiled\analytics\target\generic_tests\unique_hub_products_PRODUCT_ID.sql
+20:09:56.052371 [debug]: Finished rendering [  0.00s] test dbt_test__audit.unique_hub_products_PRODUCT_ID [success]
+20:09:56.052732 [info ]: Started analyzing (75 nodes)
+20:09:56.052836 [debug]: Started analyzing test dbt_test__audit.unique_hub_products_PRODUCT_ID
+20:09:56.054048 [debug]: Compiled SQL for node test.analytics.unique_link_order_customer_LINK_ORDER_CUSTOMER_HK.3d424c95eb at target\compiled\analytics\target\generic_tests\unique_link_order_customer_LINK_ORDER_CUSTOMER_HK.sql
+20:09:56.054345 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_link_order_customer_LINK_ORDER_CUSTOMER_HK [success]
+20:09:56.054631 [debug]: Started analyzing test dbt_test__audit.unique_link_order_customer_LINK_ORDER_CUSTOMER_HK
+20:09:56.055978 [debug]: Compiled SQL for node test.analytics.unique_hub_products_PRODUCT_HK.411a57a666 at target\compiled\analytics\target\generic_tests\unique_hub_products_PRODUCT_HK.sql
+20:09:56.056130 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_hub_products_PRODUCT_HK [success]
+20:09:56.056375 [debug]: Started analyzing test dbt_test__audit.unique_hub_products_PRODUCT_HK
+20:09:56.057874 [debug]: Compiled SQL for node test.analytics.unique_hub_orders_ORDER_ID.c256c644b9 at target\compiled\analytics\target\generic_tests\unique_hub_orders_ORDER_ID.sql
+20:09:56.058480 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_hub_orders_ORDER_ID [success]
+20:09:56.058791 [debug]: Started analyzing test dbt_test__audit.unique_hub_orders_ORDER_ID
+20:09:56.059803 [debug]: Compiled SQL for node test.analytics.unique_hub_orders_ORDER_HK.5c48ce7aac at target\compiled\analytics\target\generic_tests\unique_hub_orders_ORDER_HK.sql
+20:09:56.060435 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_hub_orders_ORDER_HK [success]
+20:09:56.061628 [debug]: Started analyzing test dbt_test__audit.unique_hub_orders_ORDER_HK
+20:09:56.062273 [debug]: Compiled SQL for node test.analytics.unique_hub_customers_CUSTOMER_ID.3dd04a0c40 at target\compiled\analytics\target\generic_tests\unique_hub_customers_CUSTOMER_ID.sql
+20:09:56.062641 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_hub_customers_CUSTOMER_ID [success]
+20:09:56.063328 [debug]: Started analyzing test dbt_test__audit.unique_hub_customers_CUSTOMER_ID
+20:09:56.063376 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.unique_hub_orders_ORDER_HK [success]
+20:09:56.064255 [debug]: Compiled SQL for node test.analytics.unique_hub_customers_CUSTOMER_HK.ee2081789c at target\compiled\analytics\target\generic_tests\unique_hub_customers_CUSTOMER_HK.sql
+20:09:56.063457 [info ]:  Succeeded test  unique_hub_orders_ORDER_HK (models/vault/hubs/schema.yml:64:13) [5 of 75 in 0.01s]
+20:09:56.064436 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.unique_link_order_customer_LINK_ORDER_CUSTOMER_HK [success]
+20:09:56.064544 [info ]:  Succeeded test  unique_link_order_customer_LINK_ORDER_CUSTOMER_HK (models/vault/links/schema.yml:14:13) [1 of 75 in 0.01s]
+20:09:56.065049 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.unique_hub_products_PRODUCT_HK [success]
+20:09:56.065143 [info ]:  Succeeded test  unique_hub_products_PRODUCT_HK (models/vault/hubs/schema.yml:39:13) [3 of 75 in 0.01s]
+20:09:56.065584 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.unique_hub_products_PRODUCT_ID [success]
+20:09:56.066436 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_products_record_source.6905540ed6 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_products_record_source.sql
+20:09:56.066224 [info ]:  Succeeded test  unique_hub_products_PRODUCT_ID (models/vault/hubs/schema.yml:45:13) [2 of 75 in 0.01s]
+20:09:56.068619 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.unique_hub_orders_ORDER_ID [success]
+20:09:56.069042 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_products_product_id.ae924bb9c1 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_products_product_id.sql
+20:09:56.068868 [info ]:  Succeeded test  unique_hub_orders_ORDER_ID (models/vault/hubs/schema.yml:70:13) [4 of 75 in 0.02s]
+20:09:56.069873 [debug]: Finished rendering [  0.02s] test dbt_test__audit.unique_hub_customers_CUSTOMER_HK [success]
+20:09:56.069976 [debug]: Started analyzing test dbt_test__audit.unique_hub_customers_CUSTOMER_HK
+20:09:56.070011 [debug]: Finished rendering [  0.02s] test dbt_test__audit.source_not_null_raw_raw_products_record_source [success]
+20:09:56.070147 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_products_record_source
+20:09:56.070177 [debug]: Finished rendering [  0.02s] test dbt_test__audit.source_not_null_raw_raw_products_product_id [success]
+20:09:56.070273 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_products_product_id
+20:09:56.070297 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.unique_hub_customers_CUSTOMER_ID [success]
+20:09:56.070398 [info ]:  Succeeded test  unique_hub_customers_CUSTOMER_ID (models/vault/hubs/schema.yml:20:13) [6 of 75 in 0.02s]
+20:09:56.071149 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.unique_hub_customers_CUSTOMER_HK [success]
+20:09:56.071324 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_products_load_datetime.281499ad8e at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_products_load_datetime.sql
+20:09:56.071262 [info ]:  Succeeded test  unique_hub_customers_CUSTOMER_HK (models/vault/hubs/schema.yml:14:13) [7 of 75 in 0.02s]
+20:09:56.072431 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_products_record_source [success]
+20:09:56.072526 [info ]:  Succeeded test  source_not_null_raw_raw_products_record_source (models/raw/schema.yml:51:17) [8 of 75 in 0.02s]
+20:09:56.072949 [debug]: Finished rendering [  0.02s] test dbt_test__audit.source_not_null_raw_raw_products_load_datetime [success]
+20:09:56.073074 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_products_load_datetime
+20:09:56.073120 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_products_product_id [success]
+20:09:56.073556 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_orders_record_source.4c7e55e1cc at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_orders_record_source.sql
+20:09:56.073336 [info ]:  Succeeded test  source_not_null_raw_raw_products_product_id (models/raw/schema.yml:41:17) [9 of 75 in 0.02s]
+20:09:56.074586 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_products_load_datetime [success]
+20:09:56.074682 [info ]:  Succeeded test  source_not_null_raw_raw_products_load_datetime (models/raw/schema.yml:55:17) [10 of 75 in 0.02s]
+20:09:56.075131 [debug]: Finished rendering [  0.03s] test dbt_test__audit.source_not_null_raw_raw_orders_record_source [success]
+20:09:56.075273 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_orders_record_source
+20:09:56.075496 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_orders_record_source [success]
+20:09:56.077166 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_orders_order_id.c81aad1dcf at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_orders_order_id.sql
+20:09:56.075924 [info ]:  Succeeded test  source_not_null_raw_raw_orders_record_source (models/raw/schema.yml:79:17) [11 of 75 in 0.03s]
+20:09:56.078839 [debug]: Finished rendering [  0.03s] test dbt_test__audit.source_not_null_raw_raw_orders_order_id [success]
+20:09:56.078979 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_orders_order_id
+20:09:56.079186 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_orders_order_id [success]
+20:09:56.079735 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_orders_load_datetime.8ccd1b76c1 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_orders_load_datetime.sql
+20:09:56.079263 [info ]:  Succeeded test  source_not_null_raw_raw_orders_order_id (models/raw/schema.yml:65:17) [12 of 75 in 0.03s]
+20:09:56.083071 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_orders_customer_id.e85b23b048 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_orders_customer_id.sql
+20:09:56.082913 [debug]: Finished rendering [  0.03s] test dbt_test__audit.source_not_null_raw_raw_orders_load_datetime [success]
+20:09:56.084388 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_orders_load_datetime
+20:09:56.084463 [debug]: Finished rendering [  0.04s] test dbt_test__audit.source_not_null_raw_raw_orders_customer_id [success]
+20:09:56.084661 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_orders_customer_id
+20:09:56.084725 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_orders_load_datetime [success]
+20:09:56.084843 [info ]:  Succeeded test  source_not_null_raw_raw_orders_load_datetime (models/raw/schema.yml:83:17) [13 of 75 in 0.03s]
+20:09:56.085364 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_orders_customer_id [success]
+20:09:56.085452 [info ]:  Succeeded test  source_not_null_raw_raw_orders_customer_id (models/raw/schema.yml:69:17) [14 of 75 in 0.04s]
+20:09:56.086671 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_order_items_record_source.b2a18d3fc6 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_order_items_record_source.sql
+20:09:56.086810 [debug]: Finished rendering [  0.04s] test dbt_test__audit.source_not_null_raw_raw_order_items_record_source [success]
+20:09:56.086936 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_order_items_record_source
+20:09:56.087122 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_order_items_record_source [success]
+20:09:56.087204 [info ]:  Succeeded test  source_not_null_raw_raw_order_items_record_source (models/raw/schema.yml:109:17) [15 of 75 in 0.04s]
+20:09:56.088690 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_order_items_product_id.8f4f8293d2 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_order_items_product_id.sql
+20:09:56.088860 [debug]: Finished rendering [  0.04s] test dbt_test__audit.source_not_null_raw_raw_order_items_product_id [success]
+20:09:56.089053 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_order_items_product_id
+20:09:56.089233 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_order_items_product_id [success]
+20:09:56.089316 [info ]:  Succeeded test  source_not_null_raw_raw_order_items_product_id (models/raw/schema.yml:101:17) [16 of 75 in 0.04s]
+20:09:56.090899 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_order_items_order_id.0a9f43020d at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_order_items_order_id.sql
+20:09:56.091046 [debug]: Finished rendering [  0.04s] test dbt_test__audit.source_not_null_raw_raw_order_items_order_id [success]
+20:09:56.091178 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_order_items_order_id
+20:09:56.091358 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_order_items_order_id [success]
+20:09:56.091438 [info ]:  Succeeded test  source_not_null_raw_raw_order_items_order_id (models/raw/schema.yml:93:17) [17 of 75 in 0.04s]
+20:09:56.092819 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_order_items_load_datetime.06609acda5 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_order_items_load_datetime.sql
+20:09:56.092944 [debug]: Finished rendering [  0.04s] test dbt_test__audit.source_not_null_raw_raw_order_items_load_datetime [success]
+20:09:56.093064 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_order_items_load_datetime
+20:09:56.093227 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_order_items_load_datetime [success]
+20:09:56.093321 [info ]:  Succeeded test  source_not_null_raw_raw_order_items_load_datetime (models/raw/schema.yml:113:17) [18 of 75 in 0.04s]
+20:09:56.095728 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_order_items_line_number.9880f8952d at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_order_items_line_number.sql
+20:09:56.096259 [debug]: Finished rendering [  0.05s] test dbt_test__audit.source_not_null_raw_raw_order_items_line_number [success]
+20:09:56.096819 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_order_items_line_number
+20:09:56.097044 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_order_items_line_number [success]
+20:09:56.097140 [info ]:  Succeeded test  source_not_null_raw_raw_order_items_line_number (models/raw/schema.yml:97:17) [19 of 75 in 0.05s]
+20:09:56.098026 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_customers_record_source.f60d76ee6b at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_customers_record_source.sql
+20:09:56.098191 [debug]: Finished rendering [  0.05s] test dbt_test__audit.source_not_null_raw_raw_customers_record_source [success]
+20:09:56.098315 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_customers_record_source
+20:09:56.098493 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_customers_record_source [success]
+20:09:56.098574 [info ]:  Succeeded test  source_not_null_raw_raw_customers_record_source (models/raw/schema.yml:27:17) [20 of 75 in 0.05s]
+20:09:56.100211 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_customers_load_datetime.53c64b1421 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_customers_load_datetime.sql
+20:09:56.100394 [debug]: Finished rendering [  0.05s] test dbt_test__audit.source_not_null_raw_raw_customers_load_datetime [success]
+20:09:56.100532 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_customers_load_datetime
+20:09:56.100738 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_customers_load_datetime [success]
+20:09:56.100835 [info ]:  Succeeded test  source_not_null_raw_raw_customers_load_datetime (models/raw/schema.yml:31:17) [21 of 75 in 0.05s]
+20:09:56.102250 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_products_product_id.541973f6a3 at target\compiled\analytics\target\generic_tests\not_null_stg_raw_products_product_id.sql
+20:09:56.102383 [debug]: Finished rendering [  0.05s] test dbt_test__audit.not_null_stg_raw_products_product_id [success]
+20:09:56.102528 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_products_product_id
+20:09:56.102789 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_products_product_id [success]
+20:09:56.102887 [info ]:  Succeeded test  not_null_stg_raw_products_product_id (models/staging/schema.yml:41:13) [23 of 75 in 0.05s]
+20:09:56.104182 [debug]: Compiled SQL for node test.analytics.source_not_null_raw_raw_customers_customer_id.be576d1f05 at target\compiled\analytics\target\generic_tests\source_not_null_raw_raw_customers_customer_id.sql
+20:09:56.104298 [debug]: Finished rendering [  0.05s] test dbt_test__audit.source_not_null_raw_raw_customers_customer_id [success]
+20:09:56.104424 [debug]: Started analyzing test dbt_test__audit.source_not_null_raw_raw_customers_customer_id
+20:09:56.104593 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_raw_raw_customers_customer_id [success]
+20:09:56.104691 [info ]:  Succeeded test  source_not_null_raw_raw_customers_customer_id (models/raw/schema.yml:17:17) [22 of 75 in 0.05s]
+20:09:56.105782 [debug]: Started thread pool wait
+20:09:56.105824 [debug]: Started thread pool wait
+20:09:56.105831 [debug]: Started thread pool wait
+20:09:56.105838 [debug]: Started thread pool wait
+20:09:56.105843 [debug]: Started thread pool wait
+20:09:56.105849 [debug]: Started thread pool wait
+20:09:56.105854 [debug]: Started thread pool wait
+20:09:56.105859 [debug]: Started thread pool wait
+20:09:56.105864 [debug]: Started thread pool wait
+20:09:56.105859 [debug]: Started thread pool wait
+20:09:56.105868 [debug]: Started thread pool wait
+20:09:56.105875 [debug]: Started thread pool wait
+20:09:56.105880 [debug]: Started thread pool wait
+20:09:56.105878 [debug]: Started thread pool wait
+20:09:56.105885 [debug]: Started thread pool wait
+20:09:56.105886 [debug]: Started thread pool wait
+20:09:56.105890 [debug]: Started thread pool wait
+20:09:56.105894 [debug]: Started thread pool wait
+20:09:56.105895 [debug]: Started thread pool wait
+20:09:56.105900 [debug]: Started thread pool wait
+20:09:56.105901 [debug]: Started thread pool wait
+20:09:56.105906 [debug]: Started thread pool wait
+20:09:56.105905 [debug]: Started thread pool wait
+20:09:56.105911 [debug]: Started thread pool wait
+20:09:56.105912 [debug]: Started thread pool wait
+20:09:56.105917 [debug]: Started thread pool wait
+20:09:56.105917 [debug]: Started thread pool wait
+20:09:56.105923 [debug]: Started thread pool wait
+20:09:56.105929 [debug]: Started thread pool wait
+20:09:56.105932 [debug]: Started thread pool wait
+20:09:56.105934 [debug]: Started thread pool wait
+20:09:56.105939 [debug]: Started thread pool wait
+20:09:56.105945 [debug]: Started thread pool wait
+20:09:56.105952 [debug]: Started thread pool wait
+20:09:56.105938 [debug]: Started thread pool wait
+20:09:56.105959 [debug]: Started thread pool wait
+20:09:56.105965 [debug]: Started thread pool wait
+20:09:56.105967 [debug]: Started thread pool wait
+20:09:56.105972 [debug]: Started thread pool wait
+20:09:56.105976 [debug]: Started thread pool wait
+20:09:56.105977 [debug]: Started thread pool wait
+20:09:56.105982 [debug]: Started thread pool wait
+20:09:56.105982 [debug]: Started thread pool wait
+20:09:56.105988 [debug]: Started thread pool wait
+20:09:56.105989 [debug]: Started thread pool wait
+20:09:56.105994 [debug]: Started thread pool wait
+20:09:56.105994 [debug]: Started thread pool wait
+20:09:56.106000 [debug]: Started thread pool wait
+20:09:56.106000 [debug]: Started thread pool wait
+20:09:56.106007 [debug]: Started thread pool wait
+20:09:56.106404 [debug]: Started thread pool wait
+20:09:56.106895 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_products_load_datetime.d7829be42c at target\compiled\analytics\target\generic_tests\not_null_stg_raw_products_load_datetime.sql
+20:09:56.106985 [debug]: Finished thread pool wait [  0.00s]
+20:09:56.107035 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_products_load_datetime [success]
+20:09:56.107265 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_products_load_datetime
+20:09:56.107478 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_products_load_datetime [success]
+20:09:56.107582 [info ]:  Succeeded test  not_null_stg_raw_products_load_datetime (models/staging/schema.yml:55:13) [24 of 75 in 0.06s]
+20:09:56.108984 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_orders_order_id.c1e990a4a8 at target\compiled\analytics\target\generic_tests\not_null_stg_raw_orders_order_id.sql
+20:09:56.109064 [debug]: Finished thread pool wait [  0.00s]
+20:09:56.109113 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_orders_order_id [success]
+20:09:56.109258 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_orders_order_id
+20:09:56.109478 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_orders_order_id [success]
+20:09:56.109591 [info ]:  Succeeded test  not_null_stg_raw_orders_order_id (models/staging/schema.yml:63:13) [25 of 75 in 0.06s]
+20:09:56.110943 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_orders_customer_id.1cffa6be7b at target\compiled\analytics\target\generic_tests\not_null_stg_raw_orders_customer_id.sql
+20:09:56.111011 [debug]: Finished thread pool wait [  0.01s]
+20:09:56.111050 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_orders_customer_id [success]
+20:09:56.111181 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_orders_customer_id
+20:09:56.111391 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_orders_customer_id [success]
+20:09:56.111493 [info ]:  Succeeded test  not_null_stg_raw_orders_customer_id (models/staging/schema.yml:68:13) [27 of 75 in 0.06s]
+20:09:56.112864 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_orders_load_datetime.1d878fd57d at target\compiled\analytics\target\generic_tests\not_null_stg_raw_orders_load_datetime.sql
+20:09:56.112931 [debug]: Finished thread pool wait [  0.01s]
+20:09:56.112971 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_orders_load_datetime [success]
+20:09:56.113100 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_orders_load_datetime
+20:09:56.113300 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_orders_load_datetime [success]
+20:09:56.113396 [info ]:  Succeeded test  not_null_stg_raw_orders_load_datetime (models/staging/schema.yml:82:13) [26 of 75 in 0.06s]
+20:09:56.114777 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_order_items_product_id.216da1470f at target\compiled\analytics\target\generic_tests\not_null_stg_raw_order_items_product_id.sql
+20:09:56.114859 [debug]: Finished thread pool wait [  0.01s]
+20:09:56.114906 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_order_items_product_id [success]
+20:09:56.115043 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_order_items_product_id
+20:09:56.115241 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_order_items_product_id [success]
+20:09:56.115336 [info ]:  Succeeded test  not_null_stg_raw_order_items_product_id (models/staging/schema.yml:94:13) [28 of 75 in 0.06s]
+20:09:56.116809 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_order_items_order_id.27bf69fcad at target\compiled\analytics\target\generic_tests\not_null_stg_raw_order_items_order_id.sql
+20:09:56.116893 [debug]: Finished thread pool wait [  0.01s]
+20:09:56.117006 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_order_items_order_id [success]
+20:09:56.117132 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_order_items_order_id
+20:09:56.117348 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_order_items_order_id [success]
+20:09:56.117447 [info ]:  Succeeded test  not_null_stg_raw_order_items_order_id (models/staging/schema.yml:90:13) [29 of 75 in 0.06s]
+20:09:56.119334 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_order_items_load_datetime.6325f9ad75 at target\compiled\analytics\target\generic_tests\not_null_stg_raw_order_items_load_datetime.sql
+20:09:56.119472 [debug]: Finished thread pool wait [  0.01s]
+20:09:56.119518 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_order_items_load_datetime [success]
+20:09:56.119953 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_order_items_load_datetime
+20:09:56.120199 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_order_items_load_datetime [success]
+20:09:56.120320 [info ]:  Succeeded test  not_null_stg_raw_order_items_load_datetime (models/staging/schema.yml:104:13) [30 of 75 in 0.06s]
+20:09:56.121983 [debug]: Compiled SQL for node test.analytics.not_null_stg_orders_hashed_ORDER_HK.a085f2c3ed at target\compiled\analytics\target\generic_tests\not_null_stg_orders_hashed_ORDER_HK.sql
+20:09:56.122062 [debug]: Finished thread pool wait [  0.02s]
+20:09:56.122109 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HK [success]
+20:09:56.122253 [debug]: Started analyzing test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HK
+20:09:56.122466 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HK [success]
+20:09:56.122568 [info ]:  Succeeded test  not_null_stg_orders_hashed_ORDER_HK (models/staging/schema.yml:142:13) [36 of 75 in 0.06s]
+20:09:56.123860 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_customers_load_datetime.dcc12f9d6b at target\compiled\analytics\target\generic_tests\not_null_stg_raw_customers_load_datetime.sql
+20:09:56.123922 [debug]: Finished thread pool wait [  0.02s]
+20:09:56.123958 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_customers_load_datetime [success]
+20:09:56.124078 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_customers_load_datetime
+20:09:56.124263 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_customers_load_datetime [success]
+20:09:56.124354 [info ]:  Succeeded test  not_null_stg_raw_customers_load_datetime (models/staging/schema.yml:33:13) [31 of 75 in 0.06s]
+20:09:56.125795 [debug]: Compiled SQL for node test.analytics.not_null_stg_orders_hashed_ORDER_HASHDIFF.e9b046beb2 at target\compiled\analytics\target\generic_tests\not_null_stg_orders_hashed_ORDER_HASHDIFF.sql
+20:09:56.125876 [debug]: Finished thread pool wait [  0.02s]
+20:09:56.125928 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HASHDIFF [success]
+20:09:56.126065 [debug]: Started analyzing test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HASHDIFF
+20:09:56.126290 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_orders_hashed_ORDER_HASHDIFF [success]
+20:09:56.126389 [info ]:  Succeeded test  not_null_stg_orders_hashed_ORDER_HASHDIFF (models/staging/schema.yml:147:13) [37 of 75 in 0.06s]
+20:09:56.127812 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_customers_email.6f78f4267e at target\compiled\analytics\target\generic_tests\not_null_stg_raw_customers_email.sql
+20:09:56.127886 [debug]: Finished thread pool wait [  0.02s]
+20:09:56.127928 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_customers_email [success]
+20:09:56.128066 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_customers_email
+20:09:56.128298 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_customers_email [success]
+20:09:56.128400 [info ]:  Succeeded test  not_null_stg_raw_customers_email (models/staging/schema.yml:22:13) [32 of 75 in 0.06s]
+20:09:56.129623 [debug]: Compiled SQL for node test.analytics.not_null_stg_raw_customers_customer_id.55c70c7ffb at target\compiled\analytics\target\generic_tests\not_null_stg_raw_customers_customer_id.sql
+20:09:56.129685 [debug]: Finished thread pool wait [  0.02s]
+20:09:56.129751 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_raw_customers_customer_id [success]
+20:09:56.130115 [debug]: Started analyzing test dbt_test__audit.not_null_stg_raw_customers_customer_id
+20:09:56.130338 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_raw_customers_customer_id [success]
+20:09:56.130438 [info ]:  Succeeded test  not_null_stg_raw_customers_customer_id (models/staging/schema.yml:14:13) [33 of 75 in 0.06s]
+20:09:56.131506 [debug]: Compiled SQL for node test.analytics.not_null_stg_products_hashed_PRODUCT_HK.7e13d2c435 at target\compiled\analytics\target\generic_tests\not_null_stg_products_hashed_PRODUCT_HK.sql
+20:09:56.131588 [debug]: Finished thread pool wait [  0.03s]
+20:09:56.131626 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HK [success]
+20:09:56.131774 [debug]: Started analyzing test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HK
+20:09:56.131986 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HK [success]
+20:09:56.132096 [info ]:  Succeeded test  not_null_stg_products_hashed_PRODUCT_HK (models/staging/schema.yml:129:13) [34 of 75 in 0.06s]
+20:09:56.133947 [debug]: Compiled SQL for node test.analytics.not_null_stg_orders_customers_hashed_ORDER_HK.a8e3ee387e at target\compiled\analytics\target\generic_tests\not_null_stg_orders_customers_hashed_ORDER_HK.sql
+20:09:56.134162 [debug]: Finished thread pool wait [  0.03s]
+20:09:56.134386 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_orders_customers_hashed_ORDER_HK [success]
+20:09:56.134589 [debug]: Started analyzing test dbt_test__audit.not_null_stg_orders_customers_hashed_ORDER_HK
+20:09:56.134845 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_orders_customers_hashed_ORDER_HK [success]
+20:09:56.134968 [info ]:  Succeeded test  not_null_stg_orders_customers_hashed_ORDER_HK (models/staging/schema.yml:160:13) [38 of 75 in 0.06s]
+20:09:56.136216 [debug]: Compiled SQL for node test.analytics.not_null_stg_products_hashed_PRODUCT_HASHDIFF.ec55d61dd4 at target\compiled\analytics\target\generic_tests\not_null_stg_products_hashed_PRODUCT_HASHDIFF.sql
+20:09:56.136300 [debug]: Finished thread pool wait [  0.03s]
+20:09:56.136347 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HASHDIFF [success]
+20:09:56.136497 [debug]: Started analyzing test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HASHDIFF
+20:09:56.136715 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_products_hashed_PRODUCT_HASHDIFF [success]
+20:09:56.136817 [info ]:  Succeeded test  not_null_stg_products_hashed_PRODUCT_HASHDIFF (models/staging/schema.yml:134:13) [35 of 75 in 0.06s]
+20:09:56.138370 [debug]: Compiled SQL for node test.analytics.not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK.e405b18e06 at target\compiled\analytics\target\generic_tests\not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK.sql
+20:09:56.138448 [debug]: Finished thread pool wait [  0.03s]
+20:09:56.138495 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK [success]
+20:09:56.138619 [debug]: Started analyzing test dbt_test__audit.not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK
+20:09:56.138822 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK [success]
+20:09:56.138921 [info ]:  Succeeded test  not_null_stg_orders_customers_hashed_LINK_ORDER_CUSTOMER_HK (models/staging/schema.yml:165:13) [39 of 75 in 0.06s]
+20:09:56.141654 [debug]: Compiled SQL for node test.analytics.not_null_stg_customers_hashed_CUSTOMER_HASHDIFF.04710362bc at target\compiled\analytics\target\generic_tests\not_null_stg_customers_hashed_CUSTOMER_HASHDIFF.sql
+20:09:56.141746 [debug]: Finished thread pool wait [  0.04s]
+20:09:56.142432 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HASHDIFF [success]
+20:09:56.142609 [debug]: Started analyzing test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HASHDIFF
+20:09:56.142808 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HASHDIFF [success]
+20:09:56.142906 [info ]:  Succeeded test  not_null_stg_customers_hashed_CUSTOMER_HASHDIFF (models/staging/schema.yml:121:13) [42 of 75 in 0.06s]
+20:09:56.144048 [debug]: Compiled SQL for node test.analytics.not_null_sat_products_load_datetime.385343eced at target\compiled\analytics\target\generic_tests\not_null_sat_products_load_datetime.sql
+20:09:56.144128 [debug]: Finished thread pool wait [  0.04s]
+20:09:56.144177 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_sat_products_load_datetime [success]
+20:09:56.144278 [debug]: Started analyzing test dbt_test__audit.not_null_sat_products_load_datetime
+20:09:56.144506 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_sat_products_load_datetime [success]
+20:09:56.144611 [info ]:  Succeeded test  not_null_sat_products_load_datetime (models/vault/satellites/schema.yml:62:13) [43 of 75 in 0.06s]
+20:09:56.145998 [debug]: Compiled SQL for node test.analytics.not_null_stg_customers_hashed_CUSTOMER_HK.78e6950417 at target\compiled\analytics\target\generic_tests\not_null_stg_customers_hashed_CUSTOMER_HK.sql
+20:09:56.146066 [debug]: Finished thread pool wait [  0.04s]
+20:09:56.146135 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HK [success]
+20:09:56.146265 [debug]: Started analyzing test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HK
+20:09:56.146467 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_customers_hashed_CUSTOMER_HK [success]
+20:09:56.146578 [info ]:  Succeeded test  not_null_stg_customers_hashed_CUSTOMER_HK (models/staging/schema.yml:116:13) [41 of 75 in 0.06s]
+20:09:56.147885 [debug]: Compiled SQL for node test.analytics.not_null_stg_orders_customers_hashed_CUSTOMER_HK.e428426f58 at target\compiled\analytics\target\generic_tests\not_null_stg_orders_customers_hashed_CUSTOMER_HK.sql
+20:09:56.147953 [debug]: Finished thread pool wait [  0.04s]
+20:09:56.147994 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_stg_orders_customers_hashed_CUSTOMER_HK [success]
+20:09:56.148127 [debug]: Started analyzing test dbt_test__audit.not_null_stg_orders_customers_hashed_CUSTOMER_HK
+20:09:56.148325 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_orders_customers_hashed_CUSTOMER_HK [success]
+20:09:56.148425 [info ]:  Succeeded test  not_null_stg_orders_customers_hashed_CUSTOMER_HK (models/staging/schema.yml:155:13) [40 of 75 in 0.06s]
+20:09:56.150516 [debug]: Compiled SQL for node test.analytics.not_null_sat_products_PRODUCT_HK.35d815b936 at target\compiled\analytics\target\generic_tests\not_null_sat_products_PRODUCT_HK.sql
+20:09:56.150800 [debug]: Finished thread pool wait [  0.04s]
+20:09:56.150852 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_sat_products_PRODUCT_HK [success]
+20:09:56.151028 [debug]: Started analyzing test dbt_test__audit.not_null_sat_products_PRODUCT_HK
+20:09:56.151253 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_sat_products_PRODUCT_HK [success]
+20:09:56.151374 [info ]:  Succeeded test  not_null_sat_products_PRODUCT_HK (models/vault/satellites/schema.yml:46:13) [44 of 75 in 0.06s]
+20:09:56.152831 [debug]: Compiled SQL for node test.analytics.not_null_sat_customers_load_datetime.6b1199aff3 at target\compiled\analytics\target\generic_tests\not_null_sat_customers_load_datetime.sql
+20:09:56.152900 [debug]: Finished thread pool wait [  0.05s]
+20:09:56.152941 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_sat_customers_load_datetime [success]
+20:09:56.153066 [debug]: Started analyzing test dbt_test__audit.not_null_sat_customers_load_datetime
+20:09:56.153267 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_sat_customers_load_datetime [success]
+20:09:56.153362 [info ]:  Succeeded test  not_null_sat_customers_load_datetime (models/vault/satellites/schema.yml:32:13) [46 of 75 in 0.06s]
+20:09:56.155407 [debug]: Compiled SQL for node test.analytics.not_null_sat_products_PRODUCT_HASHDIFF.b6cb96bb62 at target\compiled\analytics\target\generic_tests\not_null_sat_products_PRODUCT_HASHDIFF.sql
+20:09:56.155486 [debug]: Finished thread pool wait [  0.05s]
+20:09:56.156196 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_sat_products_PRODUCT_HASHDIFF [success]
+20:09:56.156401 [debug]: Started analyzing test dbt_test__audit.not_null_sat_products_PRODUCT_HASHDIFF
+20:09:56.156636 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_sat_products_PRODUCT_HASHDIFF [success]
+20:09:56.156751 [info ]:  Succeeded test  not_null_sat_products_PRODUCT_HASHDIFF (models/vault/satellites/schema.yml:51:13) [45 of 75 in 0.06s]
+20:09:56.157798 [debug]: Compiled SQL for node test.analytics.not_null_sat_customers_CUSTOMER_HK.edbf1af28c at target\compiled\analytics\target\generic_tests\not_null_sat_customers_CUSTOMER_HK.sql
+20:09:56.157888 [debug]: Finished thread pool wait [  0.05s]
+20:09:56.157933 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_sat_customers_CUSTOMER_HK [success]
+20:09:56.158085 [debug]: Started analyzing test dbt_test__audit.not_null_sat_customers_CUSTOMER_HK
+20:09:56.158298 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_sat_customers_CUSTOMER_HK [success]
+20:09:56.158406 [info ]:  Succeeded test  not_null_sat_customers_CUSTOMER_HK (models/vault/satellites/schema.yml:13:13) [47 of 75 in 0.06s]
+20:09:56.159753 [debug]: Compiled SQL for node test.analytics.not_null_link_order_customer_ORDER_HK.4d1c4eb2f4 at target\compiled\analytics\target\generic_tests\not_null_link_order_customer_ORDER_HK.sql
+20:09:56.159815 [debug]: Finished thread pool wait [  0.05s]
+20:09:56.159854 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_link_order_customer_ORDER_HK [success]
+20:09:56.159974 [debug]: Started analyzing test dbt_test__audit.not_null_link_order_customer_ORDER_HK
+20:09:56.160164 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_link_order_customer_ORDER_HK [success]
+20:09:56.160257 [info ]:  Succeeded test  not_null_link_order_customer_ORDER_HK (models/vault/links/schema.yml:24:13) [49 of 75 in 0.06s]
+20:09:56.161515 [debug]: Compiled SQL for node test.analytics.not_null_sat_customers_CUSTOMER_HASHDIFF.be766e9388 at target\compiled\analytics\target\generic_tests\not_null_sat_customers_CUSTOMER_HASHDIFF.sql
+20:09:56.161576 [debug]: Finished thread pool wait [  0.06s]
+20:09:56.161612 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_sat_customers_CUSTOMER_HASHDIFF [success]
+20:09:56.161734 [debug]: Started analyzing test dbt_test__audit.not_null_sat_customers_CUSTOMER_HASHDIFF
+20:09:56.161967 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_sat_customers_CUSTOMER_HASHDIFF [success]
+20:09:56.162093 [info ]:  Succeeded test  not_null_sat_customers_CUSTOMER_HASHDIFF (models/vault/satellites/schema.yml:18:13) [48 of 75 in 0.06s]
+20:09:56.163797 [debug]: Compiled SQL for node test.analytics.not_null_link_order_customer_LOAD_DATETIME.95bf39b765 at target\compiled\analytics\target\generic_tests\not_null_link_order_customer_LOAD_DATETIME.sql
+20:09:56.163882 [debug]: Finished thread pool wait [  0.06s]
+20:09:56.163954 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_link_order_customer_LOAD_DATETIME [success]
+20:09:56.164369 [debug]: Started analyzing test dbt_test__audit.not_null_link_order_customer_LOAD_DATETIME
+20:09:56.164659 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_link_order_customer_LOAD_DATETIME [success]
+20:09:56.164780 [info ]:  Succeeded test  not_null_link_order_customer_LOAD_DATETIME (models/vault/links/schema.yml:29:13) [50 of 75 in 0.06s]
+20:09:56.166256 [debug]: Compiled SQL for node test.analytics.not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK.c89d6bc5ef at target\compiled\analytics\target\generic_tests\not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK.sql
+20:09:56.166457 [debug]: Finished thread pool wait [  0.06s]
+20:09:56.166475 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK [success]
+20:09:56.166654 [debug]: Started analyzing test dbt_test__audit.not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK
+20:09:56.167125 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK [success]
+20:09:56.167239 [info ]:  Succeeded test  not_null_link_order_customer_LINK_ORDER_CUSTOMER_HK (models/vault/links/schema.yml:13:13) [51 of 75 in 0.06s]
+20:09:56.168682 [debug]: Compiled SQL for node test.analytics.not_null_link_order_customer_CUSTOMER_HK.e666e06ffb at target\compiled\analytics\target\generic_tests\not_null_link_order_customer_CUSTOMER_HK.sql
+20:09:56.168770 [debug]: Finished thread pool wait [  0.06s]
+20:09:56.168826 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_link_order_customer_CUSTOMER_HK [success]
+20:09:56.168976 [debug]: Started analyzing test dbt_test__audit.not_null_link_order_customer_CUSTOMER_HK
+20:09:56.169239 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_link_order_customer_CUSTOMER_HK [success]
+20:09:56.170198 [info ]:  Succeeded test  not_null_link_order_customer_CUSTOMER_HK (models/vault/links/schema.yml:19:13) [52 of 75 in 0.06s]
+20:09:56.171378 [debug]: Compiled SQL for node test.analytics.not_null_hub_products_PRODUCT_ID.01f9b4c35a at target\compiled\analytics\target\generic_tests\not_null_hub_products_PRODUCT_ID.sql
+20:09:56.171450 [debug]: Finished thread pool wait [  0.07s]
+20:09:56.171493 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_products_PRODUCT_ID [success]
+20:09:56.171614 [debug]: Started analyzing test dbt_test__audit.not_null_hub_products_PRODUCT_ID
+20:09:56.171824 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_products_PRODUCT_ID [success]
+20:09:56.171929 [info ]:  Succeeded test  not_null_hub_products_PRODUCT_ID (models/vault/hubs/schema.yml:44:13) [53 of 75 in 0.06s]
+20:09:56.173338 [debug]: Compiled SQL for node test.analytics.not_null_hub_products_PRODUCT_HK.6b84d1100b at target\compiled\analytics\target\generic_tests\not_null_hub_products_PRODUCT_HK.sql
+20:09:56.173404 [debug]: Finished thread pool wait [  0.07s]
+20:09:56.173442 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_products_PRODUCT_HK [success]
+20:09:56.173564 [debug]: Started analyzing test dbt_test__audit.not_null_hub_products_PRODUCT_HK
+20:09:56.173776 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_products_PRODUCT_HK [success]
+20:09:56.173874 [info ]:  Succeeded test  not_null_hub_products_PRODUCT_HK (models/vault/hubs/schema.yml:38:13) [54 of 75 in 0.06s]
+20:09:56.175293 [debug]: Compiled SQL for node test.analytics.not_null_hub_products_LOAD_DATETIME.f8fe83c763 at target\compiled\analytics\target\generic_tests\not_null_hub_products_LOAD_DATETIME.sql
+20:09:56.175383 [debug]: Finished thread pool wait [  0.07s]
+20:09:56.175429 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_products_LOAD_DATETIME [success]
+20:09:56.175566 [debug]: Started analyzing test dbt_test__audit.not_null_hub_products_LOAD_DATETIME
+20:09:56.175804 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_products_LOAD_DATETIME [success]
+20:09:56.175953 [info ]:  Succeeded test  not_null_hub_products_LOAD_DATETIME (models/vault/hubs/schema.yml:50:13) [55 of 75 in 0.06s]
+20:09:56.177547 [debug]: Compiled SQL for node test.analytics.not_null_hub_orders_ORDER_ID.62b03fd761 at target\compiled\analytics\target\generic_tests\not_null_hub_orders_ORDER_ID.sql
+20:09:56.177615 [debug]: Finished thread pool wait [  0.07s]
+20:09:56.177698 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_orders_ORDER_ID [success]
+20:09:56.177858 [debug]: Started analyzing test dbt_test__audit.not_null_hub_orders_ORDER_ID
+20:09:56.178082 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_orders_ORDER_ID [success]
+20:09:56.178189 [info ]:  Succeeded test  not_null_hub_orders_ORDER_ID (models/vault/hubs/schema.yml:69:13) [56 of 75 in 0.06s]
+20:09:56.179414 [debug]: Compiled SQL for node test.analytics.not_null_hub_orders_ORDER_HK.73d6f986bf at target\compiled\analytics\target\generic_tests\not_null_hub_orders_ORDER_HK.sql
+20:09:56.179480 [debug]: Finished thread pool wait [  0.07s]
+20:09:56.179516 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_orders_ORDER_HK [success]
+20:09:56.179633 [debug]: Started analyzing test dbt_test__audit.not_null_hub_orders_ORDER_HK
+20:09:56.179833 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_orders_ORDER_HK [success]
+20:09:56.180194 [info ]:  Succeeded test  not_null_hub_orders_ORDER_HK (models/vault/hubs/schema.yml:63:13) [57 of 75 in 0.06s]
+20:09:56.181356 [debug]: Compiled SQL for node test.analytics.not_null_hub_orders_LOAD_DATETIME.cd9fb395d0 at target\compiled\analytics\target\generic_tests\not_null_hub_orders_LOAD_DATETIME.sql
+20:09:56.181432 [debug]: Finished thread pool wait [  0.08s]
+20:09:56.181475 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_orders_LOAD_DATETIME [success]
+20:09:56.181612 [debug]: Started analyzing test dbt_test__audit.not_null_hub_orders_LOAD_DATETIME
+20:09:56.181854 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_orders_LOAD_DATETIME [success]
+20:09:56.181970 [info ]:  Succeeded test  not_null_hub_orders_LOAD_DATETIME (models/vault/hubs/schema.yml:75:13) [58 of 75 in 0.06s]
+20:09:56.184253 [debug]: Compiled SQL for node test.analytics.not_null_hub_customers_LOAD_DATETIME.5f41632f68 at target\compiled\analytics\target\generic_tests\not_null_hub_customers_LOAD_DATETIME.sql
+20:09:56.184424 [debug]: Finished thread pool wait [  0.08s]
+20:09:56.184473 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_customers_LOAD_DATETIME [success]
+20:09:56.184602 [debug]: Started analyzing test dbt_test__audit.not_null_hub_customers_LOAD_DATETIME
+20:09:56.184825 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_customers_LOAD_DATETIME [success]
+20:09:56.184932 [info ]:  Succeeded test  not_null_hub_customers_LOAD_DATETIME (models/vault/hubs/schema.yml:25:13) [59 of 75 in 0.06s]
+20:09:56.186435 [debug]: Compiled SQL for node test.analytics.not_null_hub_customers_CUSTOMER_ID.671d6b3b9d at target\compiled\analytics\target\generic_tests\not_null_hub_customers_CUSTOMER_ID.sql
+20:09:56.186508 [debug]: Finished thread pool wait [  0.08s]
+20:09:56.186553 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_customers_CUSTOMER_ID [success]
+20:09:56.186686 [debug]: Started analyzing test dbt_test__audit.not_null_hub_customers_CUSTOMER_ID
+20:09:56.186880 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_customers_CUSTOMER_ID [success]
+20:09:56.186974 [info ]:  Succeeded test  not_null_hub_customers_CUSTOMER_ID (models/vault/hubs/schema.yml:19:13) [60 of 75 in 0.06s]
+20:09:56.188580 [debug]: Compiled SQL for node test.analytics.not_null_hub_customers_CUSTOMER_HK.4f9d60ed3d at target\compiled\analytics\target\generic_tests\not_null_hub_customers_CUSTOMER_HK.sql
+20:09:56.188671 [debug]: Finished thread pool wait [  0.08s]
+20:09:56.189409 [debug]: Finished rendering [  0.06s] test dbt_test__audit.not_null_hub_customers_CUSTOMER_HK [success]
+20:09:56.191483 [debug]: Started analyzing test dbt_test__audit.not_null_hub_customers_CUSTOMER_HK
+20:09:56.191773 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_hub_customers_CUSTOMER_HK [success]
+20:09:56.192844 [debug]: Compiled SQL for node model.analytics.stg_raw_order_items at target\compiled\analytics\models\staging\stg_raw_order_items.sql
+20:09:56.192938 [debug]: Finished thread pool wait [  0.09s]
+20:09:56.192083 [info ]:  Succeeded test  not_null_hub_customers_CUSTOMER_HK (models/vault/hubs/schema.yml:13:13) [61 of 75 in 0.06s]
+20:09:56.194005 [debug]: Finished rendering [  0.06s] model staging.stg_raw_order_items [success]
+20:09:56.194117 [debug]: Started analyzing model staging.stg_raw_order_items
+20:09:56.205763 [debug]: Finished analyzing [  0.01s] model staging.stg_raw_order_items [success]
+20:09:56.206840 [debug]: Compiled SQL for node model.analytics.sat_products at target\compiled\analytics\models\vault\satellites\sat_products.sql
+20:09:56.206945 [debug]: Finished thread pool wait [  0.10s]
+20:09:56.205940 [info ]:  Succeeded model staging.stg_raw_order_items (view) [62 of 75 in 0.07s]
+20:09:56.207783 [debug]: Finished rendering [  0.07s] model vault.sat_products [success]
+20:09:56.208199 [debug]: Started analyzing model vault.sat_products
+20:09:56.222772 [debug]: Compiled SQL for node model.analytics.sat_customers at target\compiled\analytics\models\vault\satellites\sat_customers.sql
+20:09:56.222873 [debug]: Finished thread pool wait [  0.12s]
+20:09:56.222922 [debug]: Finished rendering [  0.07s] model vault.sat_customers [success]
+20:09:56.223039 [debug]: Started analyzing model vault.sat_customers
+20:09:56.223710 [debug]: Finished analyzing [  0.02s] model vault.sat_products [success]
+20:09:56.224761 [info ]:  Succeeded model vault.sat_products (table) [63 of 75 in 0.09s]
+20:09:56.225377 [debug]: Finished analyzing [  0.00s] model vault.sat_customers [success]
+20:09:56.225488 [info ]:  Succeeded model vault.sat_customers (table) [64 of 75 in 0.07s]
+20:09:56.230117 [debug]: Compiled SQL for node model.analytics.link_order_customer at target\compiled\analytics\models\vault\links\link_order_customer.sql
+20:09:56.230197 [debug]: Finished thread pool wait [  0.12s]
+20:09:56.230246 [debug]: Finished rendering [  0.06s] model vault.link_order_customer [success]
+20:09:56.230642 [debug]: Started analyzing model vault.link_order_customer
+20:09:56.233819 [debug]: Finished analyzing [  0.00s] model vault.link_order_customer [success]
+20:09:56.234217 [debug]: create_debug_span(...).entered() took 15.3µs
+20:09:56.233955 [info ]:  Succeeded model vault.link_order_customer (table) [65 of 75 in 0.07s]
+20:09:56.245843 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 10.1867ms
+20:09:56.245864 [debug]: reader.schema() took 300ns
+20:09:56.245906 [debug]: batch-consume loop (for res in reader) took 35.9µs
+20:09:56.245945 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 11.7089ms
+20:09:56.245962 [debug]: concat_batches + normalize_result_column_names took 9.7µs
+20:09:56.245968 [debug]: record_current_span_status_from_attrs took 2.3µs
+20:09:56.245976 [debug]: Query executed on node model.analytics.stg_orders_customers_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_orders_hashed'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+20:09:56.245998 [debug]: drop(query_span_guard) (span exit/export) took 26µs
+20:09:56.254344 [debug]: Compiled SQL for node model.analytics.stg_orders_customers_hashed at target\compiled\analytics\models\staging\stg_orders_customers_hashed.sql
+20:09:56.254424 [debug]: Finished thread pool wait [  0.15s]
+20:09:56.254472 [debug]: Finished rendering [  0.08s] model staging.stg_orders_customers_hashed [success]
+20:09:56.254609 [debug]: Started analyzing model staging.stg_orders_customers_hashed
+20:09:56.260083 [debug]: Compiled SQL for node model.analytics.hub_products at target\compiled\analytics\models\vault\hubs\hub_products.sql
+20:09:56.260162 [debug]: Finished thread pool wait [  0.15s]
+20:09:56.260210 [debug]: Finished rendering [  0.06s] model vault.hub_products [success]
+20:09:56.260328 [debug]: Started analyzing model vault.hub_products
+20:09:56.260730 [debug]: Finished analyzing [  0.00s] model vault.hub_products [success]
+20:09:56.260838 [info ]:  Succeeded model vault.hub_products (table) [67 of 75 in 0.06s]
+20:09:56.262545 [debug]: create_debug_span(...).entered() took 13.1µs
+20:09:56.265181 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.3082ms
+20:09:56.265196 [debug]: reader.schema() took 500ns
+20:09:56.265226 [debug]: batch-consume loop (for res in reader) took 24.5µs
+20:09:56.265251 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.6899ms
+20:09:56.265268 [debug]: concat_batches + normalize_result_column_names took 9.7µs
+20:09:56.265273 [debug]: record_current_span_status_from_attrs took 1.8µs
+20:09:56.265280 [debug]: Query executed on node model.analytics.stg_products_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_products'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+20:09:56.265300 [debug]: drop(query_span_guard) (span exit/export) took 23µs
+20:09:56.273246 [debug]: Compiled SQL for node model.analytics.stg_products_hashed at target\compiled\analytics\models\staging\stg_products_hashed.sql
+20:09:56.273328 [debug]: Finished thread pool wait [  0.17s]
+20:09:56.273377 [debug]: Finished rendering [  0.07s] model staging.stg_products_hashed [success]
+20:09:56.273499 [debug]: Started analyzing model staging.stg_products_hashed
+20:09:56.274675 [debug]: Compiled SQL for node model.analytics.stg_raw_products at target\compiled\analytics\models\staging\stg_raw_products.sql
+20:09:56.274754 [debug]: Finished thread pool wait [  0.17s]
+20:09:56.275136 [debug]: Finished rendering [  0.06s] model staging.stg_raw_products [success]
+20:09:56.275310 [debug]: Started analyzing model staging.stg_raw_products
+20:09:56.276164 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_products [success]
+20:09:56.276278 [info ]:  Succeeded model staging.stg_raw_products (view) [69 of 75 in 0.06s]
+20:09:56.280553 [debug]: Compiled SQL for node model.analytics.hub_orders at target\compiled\analytics\models\vault\hubs\hub_orders.sql
+20:09:56.280633 [debug]: Finished thread pool wait [  0.17s]
+20:09:56.280733 [debug]: Finished rendering [  0.06s] model vault.hub_orders [success]
+20:09:56.281093 [debug]: Started analyzing model vault.hub_orders
+20:09:56.281528 [debug]: Finished analyzing [  0.00s] model vault.hub_orders [success]
+20:09:56.281786 [info ]:  Succeeded model vault.hub_orders (table) [70 of 75 in 0.06s]
+20:09:56.283447 [debug]: create_debug_span(...).entered() took 19.9µs
+20:09:56.286238 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.2552ms
+20:09:56.286260 [debug]: reader.schema() took 400ns
+20:09:56.286298 [debug]: batch-consume loop (for res in reader) took 32.4µs
+20:09:56.286335 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.8685ms
+20:09:56.286352 [debug]: concat_batches + normalize_result_column_names took 9.7µs
+20:09:56.286358 [debug]: record_current_span_status_from_attrs took 2.2µs
+20:09:56.286364 [debug]: Query executed on node model.analytics.stg_orders_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_orders'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+20:09:56.286385 [debug]: drop(query_span_guard) (span exit/export) took 24.1µs
+20:09:56.288557 [warn ]: [BaselineIntrospectionSyntaxInvalid (dbt1070)]: Syntax error after rendering with introspection (see docs.getdbt.com/docs/fusion/new-concepts):
+no viable alternative at input 'hashed_columns AS (
+
+    SELECT
+
+    ,'
+  --> models/staging/stg_products_hashed.sql:3:1 (target\compiled\analytics\models\staging\stg_products_hashed.sql:18:5)
+20:09:56.288582 [warn ]: [BaselineIntrospectionSyntaxInvalid (dbt1070)]: Syntax error after rendering with introspection (see docs.getdbt.com/docs/fusion/new-concepts):
+no viable alternative at input 'hashed_columns AS (
+
+    SELECT
+
+    ,'
+  --> models/staging/stg_orders_customers_hashed.sql:3:1 (target\compiled\analytics\models\staging\stg_orders_customers_hashed.sql:18:5)
+20:09:56.289089 [debug]: Finished analyzing [  0.03s] model staging.stg_orders_customers_hashed [success]
+20:09:56.289214 [info ]:  Succeeded model staging.stg_orders_customers_hashed (view) [66 of 75 in 0.11s]
+20:09:56.289650 [debug]: Finished analyzing [  0.02s] model staging.stg_products_hashed [success]
+20:09:56.289762 [info ]:  Succeeded model staging.stg_products_hashed (view) [68 of 75 in 0.08s]
+20:09:56.295594 [debug]: Compiled SQL for node model.analytics.stg_orders_hashed at target\compiled\analytics\models\staging\stg_orders_hashed.sql
+20:09:56.295673 [debug]: Finished thread pool wait [  0.19s]
+20:09:56.295720 [debug]: Finished rendering [  0.07s] model staging.stg_orders_hashed [success]
+20:09:56.295854 [debug]: Started analyzing model staging.stg_orders_hashed
+20:09:56.296956 [debug]: Compiled SQL for node model.analytics.stg_raw_orders at target\compiled\analytics\models\staging\stg_raw_orders.sql
+20:09:56.297024 [debug]: Finished thread pool wait [  0.19s]
+20:09:56.297064 [debug]: Finished rendering [  0.06s] model staging.stg_raw_orders [success]
+20:09:56.297226 [debug]: Started analyzing model staging.stg_raw_orders
+20:09:56.298237 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_orders [success]
+20:09:56.298377 [warn ]: [BaselineIntrospectionSyntaxInvalid (dbt1070)]: Syntax error after rendering with introspection (see docs.getdbt.com/docs/fusion/new-concepts):
+no viable alternative at input 'hashed_columns AS (
+
+    SELECT
+
+    ,'
+  --> models/staging/stg_orders_hashed.sql:3:1 (target\compiled\analytics\models\staging\stg_orders_hashed.sql:18:5)
+20:09:56.298371 [info ]:  Succeeded model staging.stg_raw_orders (view) [72 of 75 in 0.06s]
+20:09:56.298925 [debug]: Finished analyzing [  0.00s] model staging.stg_orders_hashed [success]
+20:09:56.299012 [info ]:  Succeeded model staging.stg_orders_hashed (view) [71 of 75 in 0.07s]
+20:09:56.305599 [debug]: Compiled SQL for node model.analytics.hub_customers at target\compiled\analytics\models\vault\hubs\hub_customers.sql
+20:09:56.305774 [debug]: Finished thread pool wait [  0.20s]
+20:09:56.305823 [debug]: Finished rendering [  0.06s] model vault.hub_customers [success]
+20:09:56.305963 [debug]: Started analyzing model vault.hub_customers
+20:09:56.306469 [debug]: Finished analyzing [  0.00s] model vault.hub_customers [success]
+20:09:56.306597 [info ]:  Succeeded model vault.hub_customers (table) [73 of 75 in 0.06s]
+20:09:56.308655 [debug]: create_debug_span(...).entered() took 15µs
+20:09:56.311240 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.158ms
+20:09:56.311256 [debug]: reader.schema() took 300ns
+20:09:56.311297 [debug]: batch-consume loop (for res in reader) took 35.6µs
+20:09:56.311328 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.6546ms
+20:09:56.311344 [debug]: concat_batches + normalize_result_column_names took 9.3µs
+20:09:56.311350 [debug]: record_current_span_status_from_attrs took 2.1µs
+20:09:56.311357 [debug]: Query executed on node model.analytics.stg_customers_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_customers'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+20:09:56.311378 [debug]: drop(query_span_guard) (span exit/export) took 23.9µs
+20:09:56.319899 [debug]: Compiled SQL for node model.analytics.stg_customers_hashed at target\compiled\analytics\models\staging\stg_customers_hashed.sql
+20:09:56.319993 [debug]: Finished thread pool wait [  0.21s]
+20:09:56.320039 [debug]: Finished rendering [  0.07s] model staging.stg_customers_hashed [success]
+20:09:56.320171 [debug]: Started analyzing model staging.stg_customers_hashed
+20:09:56.321287 [debug]: Compiled SQL for node model.analytics.stg_raw_customers at target\compiled\analytics\models\staging\stg_raw_customers.sql
+20:09:56.321657 [debug]: Finished rendering [  0.06s] model staging.stg_raw_customers [success]
+20:09:56.322012 [info ]: Finished rendering [  0.27s] (75 nodes, 0 skipped, 0 errors)
+20:09:56.322593 [debug]: Started analyzing model staging.stg_raw_customers
+20:09:56.323119 [warn ]: [BaselineIntrospectionSyntaxInvalid (dbt1070)]: Syntax error after rendering with introspection (see docs.getdbt.com/docs/fusion/new-concepts):
+no viable alternative at input 'hashed_columns AS (
+
+    SELECT
+
+    ,'
+  --> models/staging/stg_customers_hashed.sql:3:1 (target\compiled\analytics\models\staging\stg_customers_hashed.sql:18:5)
+20:09:56.323218 [debug]: Finished analyzing [  0.00s] model staging.stg_customers_hashed [success]
+20:09:56.323321 [info ]:  Succeeded model staging.stg_customers_hashed (view) [74 of 75 in 0.07s]
+20:09:56.325542 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_customers [success]
+20:09:56.325634 [info ]: Finished analyzing [  0.27s] (75 nodes, 0 skipped, 0 errors)
+20:09:56.326032 [info ]:  Succeeded model staging.stg_raw_customers (view) [75 of 75 in 0.06s]
+20:09:56.823637 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+20:09:58.146612 [info ]: Generated C:\Users\Hadrien\Documents\repos\dbt-duckdb-vault\analytics\target (reading info_schema/v1/) — no column lineage; rerun with `--static-analysis strict` to include it
+20:09:58.146860 [info ]: Host the contents of C:\Users\Hadrien\Documents\repos\dbt-duckdb-vault\analytics\target on any static file server. Note that this publishes everything else in the target directory too, including compiled SQL and any stored test failures.
+20:09:58.171823 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' with 5 warnings for target 'dev' [3.4s]
