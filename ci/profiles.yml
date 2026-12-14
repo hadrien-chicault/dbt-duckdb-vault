@@ -4,6 +4,6 @@ vault:
   outputs:
     dev:
       type: duckdb
-      path: ../data/dev.duckdb
+      path: ../data/prod.duckdb
       schema: main
       threads: 4
