@@ -48,9 +48,11 @@ jobs:
         run: uv run dbt build --profiles-dir ../ci
         working-directory: analytics
 
-      # 7. Generate dbt documentation (version statique : manifest + catalog embarqués)
+      # 7. Generate dbt documentation
       - name: Generate dbt documentation
-        run: uv run dbt docs generate --static --profiles-dir ../ci
+        run: |
+          uv run dbt --version
+          uv run dbt docs generate --profiles-dir ../ci
         working-directory: analytics
 
       # 8. Inspect dbt artifacts (manifest ET catalog)
@@ -103,13 +105,8 @@ jobs:
           # Empêche Jekyll de traiter les fichiers
           touch docs/.nojekyll
 
-          # Page principale : version statique (tout est embarqué dans le HTML)
-          if [ -f analytics/target/static_index.html ]; then
-            cp analytics/target/static_index.html docs/index.html
-          else
-            echo "static_index.html absent, fallback sur index.html"
-            cp analytics/target/index.html docs/index.html
-          fi
+          # Page principale (charge manifest.json et catalog.json via fetch)
+          cp analytics/target/index.html docs/index.html
 
           # Artefacts dbt (nécessaires si index.html non statique, utiles sinon)
           cp analytics/target/manifest.json docs/
