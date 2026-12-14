@@ -1,4 +1,3 @@
-
 name: dbt build & publish
 
 on:
@@ -49,54 +48,76 @@ jobs:
         run: uv run dbt build --profiles-dir ../ci
         working-directory: analytics
 
-      # 7. Generate dbt documentation
+      # 7. Generate dbt documentation (version statique : manifest + catalog embarqués)
       - name: Generate dbt documentation
-        run: uv run dbt docs generate --profiles-dir ../ci
+        run: uv run dbt docs generate --static --profiles-dir ../ci
         working-directory: analytics
 
-      # 8. Inspect dbt manifest
-      - name: Inspect dbt manifest
+      # 8. Inspect dbt artifacts (manifest ET catalog)
+      - name: Inspect dbt artifacts
         working-directory: analytics
         run: |
-          python - <<'PY'
+          echo "=== target/ ==="
+          ls -la target/
+
+          uv run python - <<'PY'
           import json
 
           with open("target/manifest.json", encoding="utf-8") as f:
               manifest = json.load(f)
+          with open("target/catalog.json", encoding="utf-8") as f:
+              catalog = json.load(f)
 
           nodes = manifest.get("nodes", {})
           sources = manifest.get("sources", {})
+          models = {k: v for k, v in nodes.items() if v.get("resource_type") == "model"}
 
-          models = {
-              key: value
-              for key, value in nodes.items()
-              if value.get("resource_type") == "model"
-          }
-
-          print(f"Models found: {len(models)}")
+          print(f"Models found (manifest): {len(models)}")
           for key in models:
               print(f" - {key}")
 
-          print(f"Sources found: {len(sources)}")
+          print(f"Sources found (manifest): {len(sources)}")
           for key in sources:
               print(f" - {key}")
 
+          cat_nodes = catalog.get("nodes", {})
+          cat_sources = catalog.get("sources", {})
+          print(f"Nodes in catalog: {len(cat_nodes)}")
+          print(f"Sources in catalog: {len(cat_sources)}")
+
           if not models:
               raise SystemExit("ERROR: No dbt models found in manifest")
+          if not cat_nodes:
+              raise SystemExit(
+                  "ERROR: catalog.json is empty "
+                  "(check the DuckDB path in ci/profiles.yml: docs generate must read the DB built by dbt build)"
+              )
           PY
 
       # 9. Prepare GitHub Pages directory
       - name: Prepare documentation
         run: |
-          rm -rf docs/*
+          rm -rf docs
           mkdir -p docs/images
 
-          cp analytics/target/index.html docs/
-          cp analytics/target/manifest.json docs/
-          cp -r analytics/target/assets docs/
+          # Empêche Jekyll de traiter les fichiers
+          touch docs/.nojekyll
 
-          if [ -f analytics/target/catalog.json ]; then
-            cp analytics/target/catalog.json docs/
+          # Page principale : version statique (tout est embarqué dans le HTML)
+          if [ -f analytics/target/static_index.html ]; then
+            cp analytics/target/static_index.html docs/index.html
+          else
+            echo "static_index.html absent, fallback sur index.html"
+            cp analytics/target/index.html docs/index.html
+          fi
+
+          # Artefacts dbt (nécessaires si index.html non statique, utiles sinon)
+          cp analytics/target/manifest.json docs/
+          cp analytics/target/catalog.json docs/
+
+          # Optionnel : le dossier assets n'est pas généré par dbt docs standard
+          if [ -d analytics/target/assets ]; then
+            cp -r analytics/target/assets docs/
           fi
 
       # 10. Generate Data Vault diagram
@@ -120,10 +141,12 @@ jobs:
         run: |
           echo "=== GitHub Pages files ==="
           find docs -maxdepth 3 -type f | sort
+          echo
+          wc -c docs/index.html docs/manifest.json docs/catalog.json
 
           test -s docs/index.html
           test -s docs/manifest.json
-          test -d docs/assets
+          test -s docs/catalog.json
           test -s docs/images/data_vault_dag.svg
 
           echo "Documentation files verified."
