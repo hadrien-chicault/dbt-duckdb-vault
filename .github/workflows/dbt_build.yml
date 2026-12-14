@@ -65,6 +65,7 @@ jobs:
           npx --yes @mermaid-js/mermaid-cli@11 \
             -i target/data_vault_dag.mmd \
             -o ../docs/images/data_vault_dag.svg
+        
         working-directory: analytics
 
       - name: Publish DuckDB
