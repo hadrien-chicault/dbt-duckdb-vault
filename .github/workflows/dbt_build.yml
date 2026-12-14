@@ -61,10 +61,17 @@ jobs:
 
       # Convert Mermaid diagram to SVG
       - name: Render Data Vault DAG
+        working-directory: analytics
         run: |
+          echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > /tmp/puppeteer-config.json
+
+          echo "Puppeteer configuration:"
+          cat /tmp/puppeteer-config.json
+
           npx --yes @mermaid-js/mermaid-cli@11 \
             -i target/data_vault_dag.mmd \
-            -o ../docs/images/data_vault_dag.svg
+            -o ../docs/images/data_vault_dag.svg \
+            -p /tmp/puppeteer-config.json
         
         working-directory: analytics
 
