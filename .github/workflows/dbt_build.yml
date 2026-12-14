@@ -43,10 +43,14 @@ jobs:
         run: uv run dbt build --profiles-dir ../ci
         working-directory: analytics
 
-      # Generate dbt documentation
-      - name: Generate dbt documentation
-        run: uv run dbt docs generate --profiles-dir ../ci
-        working-directory: analytics
+      # 
+      - name: Prepare documentation
+        run: |
+          rm -rf docs/*
+          cp analytics/target/index.html docs/
+          cp analytics/target/manifest.json docs/
+          cp -r analytics/target/assets docs/
+          ...
 
       # Prepare GitHub Pages directory
       - name: Prepare documentation
@@ -67,20 +71,28 @@ jobs:
         run: uv run python scripts/generate_dv_dag.py
         working-directory: analytics
 
-      # Render Mermaid diagram as SVG
       - name: Render Data Vault DAG
         working-directory: analytics
         run: |
-          echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > /tmp/puppeteer-config.json
+          mkdir -p ../docs/images
 
-          echo "Puppeteer configuration:"
-          cat /tmp/puppeteer-config.json
+          echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > /tmp/puppeteer-config.json
 
           npx --yes @mermaid-js/mermaid-cli@11 \
             -i target/data_vault_dag.mmd \
             -o ../docs/images/data_vault_dag.svg \
             -p /tmp/puppeteer-config.json
 
+      - name: Verify documentation output
+        run: |
+          echo "Documentation files:"
+          find docs -maxdepth 3 -type f | sort
+
+          test -f docs/index.html
+          test -d docs/assets
+          test -d docs/index
+          test -f docs/images/data_vault_dag.svg
+          
       # Publish DuckDB database
       - name: Publish DuckDB
         run: |
