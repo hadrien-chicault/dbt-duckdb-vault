@@ -32433,3 +32433,1298 @@ Finished 'compile' successfully for target 'dev' [312ms]
 Processed: 14 models
 Summary: 14 total | 14 success
 18:47:32.451300 [info ]: Cached model count updated: 14 models (accurate)
+==================== 2026-12-14T18:50:56.145718Z | fe977fd5-7d3d-4e74-9ac1-5494842cc2d0 ====================
+18:50:56.145788 [info ]: Started loading project
+18:50:56.146479 [info ]: Loading ~/.dbt/profiles.yml
+18:50:56.154858 [info ]: Finished loading project [  0.01s]
+==================== 2026-12-14T18:50:56.156599Z | 62d16d59-6cae-42dd-b382-c5b9269c0bb3 ====================
+18:50:56.156663 [info ]: Started loading project
+18:50:56.157341 [info ]: Loading ~/.dbt/profiles.yml
+18:50:56.165174 [info ]: Loading packages.yml
+18:50:56.166890 [debug]:    Started loading packages
+18:50:56.191931 [debug]:     Loaded [  0.03s] packages
+18:50:56.192819 [info ]: Finished loading project [  0.04s]
+18:50:56.193232 [info ]: Started parsing (19 nodes)
+18:50:56.268206 [debug]:    Started building model nodes
+18:50:56.268229 [debug]:    Started building model nodes
+18:50:56.268236 [debug]:   Finished [  0.00s] building model nodes
+18:50:56.268241 [debug]:   Finished [  0.00s] building model nodes
+18:50:56.268442 [debug]:    Started building model nodes
+18:50:56.268459 [debug]:   Finished [  0.00s] building model nodes
+18:50:56.268777 [debug]:    Started resolving data tests
+18:50:56.268783 [debug]:    Started resolving data tests
+18:50:56.268814 [debug]:   Finished [  0.00s] resolving data tests
+18:50:56.268814 [debug]:   Finished [  0.00s] resolving data tests
+18:50:56.269021 [debug]:    Started resolving data tests
+18:50:56.269048 [debug]:   Finished [  0.00s] resolving data tests
+18:50:56.270567 [debug]:    Started building model nodes
+18:50:56.270583 [debug]:   Finished [  0.00s] building model nodes
+18:50:56.271059 [debug]:    Started resolving data tests
+18:50:56.271085 [debug]:   Finished [  0.00s] resolving data tests
+18:50:56.272696 [debug]: Finished parsing models/raw/schema.yml [  0.00s]
+18:50:56.273374 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:50:56.273749 [debug]: Finished parsing models/vault/hubs/schema.yml [  0.00s]
+18:50:56.273980 [debug]: Finished parsing models/vault/links/schema.yml [  0.00s]
+18:50:56.274313 [debug]: Finished parsing models/vault/satellites/schema.yml [  0.00s]
+18:50:56.279777 [debug]: Finished parsing models/staging/stg_customers_hashed.sql [  0.00s]
+18:50:56.282524 [debug]: Finished parsing models/staging/stg_orders_customers_hashed.sql [  0.00s]
+18:50:56.285562 [debug]: Finished parsing models/staging/stg_orders_hashed.sql [  0.00s]
+18:50:56.288599 [debug]: Finished parsing models/staging/stg_products_hashed.sql [  0.00s]
+18:50:56.289391 [debug]: Finished parsing models/staging/stg_raw_customers.sql [  0.00s]
+18:50:56.290123 [debug]: Finished parsing models/staging/stg_raw_order_items.sql [  0.00s]
+18:50:56.290860 [debug]: Finished parsing models/staging/stg_raw_orders.sql [  0.00s]
+18:50:56.291574 [debug]: Finished parsing models/staging/stg_raw_products.sql [  0.00s]
+18:50:56.293814 [debug]: Finished parsing models/vault/hubs/hub_customers.sql [  0.00s]
+18:50:56.295992 [debug]: Finished parsing models/vault/hubs/hub_orders.sql [  0.00s]
+18:50:56.298167 [debug]: Finished parsing models/vault/hubs/hub_products.sql [  0.00s]
+18:50:56.300590 [debug]: Finished parsing models/vault/links/link_order_customer.sql [  0.00s]
+18:50:56.303692 [debug]: Finished parsing models/vault/satellites/sat_customers.sql [  0.00s]
+18:50:56.306633 [debug]:    Started building model nodes
+18:50:56.313056 [debug]:   Finished [  0.01s] building model nodes
+18:50:56.313255 [debug]: Finished parsing models/vault/satellites/sat_products.sql [  0.01s]
+18:50:56.319837 [debug]:    Started resolving data tests
+18:50:56.319879 [debug]:   Finished [  0.00s] resolving data tests
+18:50:56.320910 [debug]:    Started typechecking macros
+18:50:56.652393 [debug]:   Finished [  0.33s] typechecking macros
+18:50:56.652808 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.analytics.intermediate
+- models.analytics.marts
+- seeds.analytics
+18:50:56.654358 [info ]: Finished parsing [  0.46s] (19 nodes, 0 skipped, 0 errors)
+18:50:56.656344 [info ]: Cached model count updated: 14 models (estimate)
+18:50:56.656362 [info ]: Cached model count updated: 14 models (accurate)
+18:50:56.656419 [info ]: Started scheduling
+18:50:56.656490 [info ]: Finished scheduling [  0.00s]
+18:50:56.656523 [debug]: Compilation - 0 nodes selected: {}
+18:50:56.656573 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:50:56.656593 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:50:56.656779 [info ]: Started scheduling
+18:50:56.656957 [info ]: Finished scheduling [  0.00s]
+18:50:56.657162 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_order_items" }) and interval: None
+18:50:56.657178 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_customers" }) and interval: None
+18:50:56.657184 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_products" }) and interval: None
+18:50:56.657188 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_orders" }) and interval: None
+18:50:56.868745 [info ]: Started building task graph
+18:50:56.868782 [info ]: Finished building task graph [  0.00s]
+18:50:56.885161 [info ]: Started scheduling
+18:50:56.885227 [info ]: Finished scheduling [  0.00s]
+18:50:56.885443 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [728ms]
+18:50:56.885505 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [739ms]
+18:50:56.888779 [info ]: Cached model count updated: 14 models (accurate)
+==================== 2026-12-14T18:50:58.526266Z | 594dbc8d-0fe5-416b-87db-e275f40b26f3 ====================
+18:50:58.526316 [info ]: Started loading project
+18:50:58.526941 [info ]: Loading ~/.dbt/profiles.yml
+18:50:58.535272 [info ]: Finished loading project [  0.01s]
+==================== 2026-12-14T18:50:58.536906Z | bd95641e-b38a-4d14-9a7d-6fb5351c0982 ====================
+18:50:58.536944 [info ]: Started loading project
+18:50:58.537527 [info ]: Loading ~/.dbt/profiles.yml
+18:50:58.544701 [info ]: Loading packages.yml
+18:50:58.545700 [debug]:    Started loading packages
+18:50:58.569586 [debug]:     Loaded [  0.02s] packages
+18:50:58.570377 [info ]: Finished loading project [  0.03s]
+18:50:58.570713 [info ]: Started parsing (19 nodes)
+18:50:58.643865 [debug]:    Started building model nodes
+18:50:58.643873 [debug]:    Started building model nodes
+18:50:58.643889 [debug]:   Finished [  0.00s] building model nodes
+18:50:58.643889 [debug]:   Finished [  0.00s] building model nodes
+18:50:58.643897 [debug]:    Started building model nodes
+18:50:58.643909 [debug]:   Finished [  0.00s] building model nodes
+18:50:58.644393 [debug]:    Started resolving data tests
+18:50:58.644397 [debug]:    Started resolving data tests
+18:50:58.644398 [debug]:    Started resolving data tests
+18:50:58.644422 [debug]:   Finished [  0.00s] resolving data tests
+18:50:58.644423 [debug]:   Finished [  0.00s] resolving data tests
+18:50:58.644423 [debug]:   Finished [  0.00s] resolving data tests
+18:50:58.646205 [debug]:    Started building model nodes
+18:50:58.646222 [debug]:   Finished [  0.00s] building model nodes
+18:50:58.646684 [debug]:    Started resolving data tests
+18:50:58.646709 [debug]:   Finished [  0.00s] resolving data tests
+18:50:58.648281 [debug]: Finished parsing models/raw/schema.yml [  0.00s]
+18:50:58.648950 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:50:58.649316 [debug]: Finished parsing models/vault/hubs/schema.yml [  0.00s]
+18:50:58.649542 [debug]: Finished parsing models/vault/links/schema.yml [  0.00s]
+18:50:58.649864 [debug]: Finished parsing models/vault/satellites/schema.yml [  0.00s]
+18:50:58.655301 [debug]: Finished parsing models/staging/stg_customers_hashed.sql [  0.00s]
+18:50:58.658308 [debug]: Finished parsing models/staging/stg_orders_customers_hashed.sql [  0.00s]
+18:50:58.661508 [debug]: Finished parsing models/staging/stg_orders_hashed.sql [  0.00s]
+18:50:58.664535 [debug]: Finished parsing models/staging/stg_products_hashed.sql [  0.00s]
+18:50:58.665406 [debug]: Finished parsing models/staging/stg_raw_customers.sql [  0.00s]
+18:50:58.666171 [debug]: Finished parsing models/staging/stg_raw_order_items.sql [  0.00s]
+18:50:58.666900 [debug]: Finished parsing models/staging/stg_raw_orders.sql [  0.00s]
+18:50:58.667636 [debug]: Finished parsing models/staging/stg_raw_products.sql [  0.00s]
+18:50:58.670038 [debug]: Finished parsing models/vault/hubs/hub_customers.sql [  0.00s]
+18:50:58.672550 [debug]: Finished parsing models/vault/hubs/hub_orders.sql [  0.00s]
+18:50:58.676646 [debug]: Finished parsing models/vault/hubs/hub_products.sql [  0.00s]
+18:50:58.679558 [debug]: Finished parsing models/vault/links/link_order_customer.sql [  0.00s]
+18:50:58.683581 [debug]: Finished parsing models/vault/satellites/sat_customers.sql [  0.00s]
+18:50:58.687473 [debug]:    Started building model nodes
+18:50:58.694313 [debug]:   Finished [  0.01s] building model nodes
+18:50:58.694557 [debug]: Finished parsing models/vault/satellites/sat_products.sql [  0.01s]
+18:50:58.701501 [debug]:    Started resolving data tests
+18:50:58.701539 [debug]:   Finished [  0.00s] resolving data tests
+18:50:58.702546 [debug]:    Started typechecking macros
+18:50:59.030757 [debug]:   Finished [  0.33s] typechecking macros
+18:50:59.031159 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.analytics.intermediate
+- models.analytics.marts
+- seeds.analytics
+18:50:59.032589 [info ]: Finished parsing [  0.46s] (19 nodes, 0 skipped, 0 errors)
+18:50:59.034444 [info ]: Cached model count updated: 14 models (estimate)
+18:50:59.034457 [info ]: Cached model count updated: 14 models (accurate)
+18:50:59.034492 [info ]: Started scheduling
+18:50:59.034537 [info ]: Finished scheduling [  0.00s]
+18:50:59.034550 [debug]: Compilation - 0 nodes selected: {}
+18:50:59.034563 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:50:59.034572 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:50:59.034662 [info ]: Started scheduling
+18:50:59.034796 [info ]: Finished scheduling [  0.00s]
+18:50:59.034943 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_order_items" }) and interval: None
+18:50:59.034956 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_products" }) and interval: None
+18:50:59.034960 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_customers" }) and interval: None
+18:50:59.034964 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_orders" }) and interval: None
+18:50:59.246111 [info ]: Started building task graph
+18:50:59.246142 [info ]: Finished building task graph [  0.00s]
+18:50:59.262079 [info ]: Started scheduling
+18:50:59.262149 [info ]: Finished scheduling [  0.00s]
+18:50:59.262363 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [725ms]
+18:50:59.262416 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [736ms]
+18:50:59.264989 [info ]: Cached model count updated: 14 models (accurate)
+==================== 2026-12-14T18:51:00.929690Z | ab867f8d-ea7c-40c8-a8db-97acce25c32d ====================
+18:51:00.929763 [info ]: Started loading project
+18:51:00.930482 [info ]: Loading ~/.dbt/profiles.yml
+18:51:00.938905 [info ]: Finished loading project [  0.01s]
+18:51:00.976780 [info ]: Cached model count updated: 14 models (estimate)
+18:51:00.976803 [info ]: Cached model count updated: 14 models (accurate)
+18:51:00.976850 [info ]: Started scheduling
+18:51:00.977004 [info ]: Finished scheduling [  0.00s]
+18:51:00.977026 [debug]: Compilation - 14 nodes selected: {"model.analytics.hub_customers", "model.analytics.hub_orders", "model.analytics.hub_products", "model.analytics.link_order_customer", "model.analytics.sat_customers", "model.analytics.sat_products", "model.analytics.stg_customers_hashed", "model.analytics.stg_orders_customers_hashed", "model.analytics.stg_orders_hashed", "model.analytics.stg_products_hashed", "model.analytics.stg_raw_customers", "model.analytics.stg_raw_order_items", "model.analytics.stg_raw_orders", "model.analytics.stg_raw_products"}
+18:51:00.978870 [info ]:    Started downloading referenced relations (1 items)
+18:51:00.994795 [debug]:    Started downloading "dev"."vault"
+18:51:00.994832 [debug]: create_debug_span(...).entered() took 5.2µs
+18:51:00.997870 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.8169ms
+18:51:00.997886 [debug]: reader.schema() took 500ns
+18:51:00.997945 [debug]: batch-consume loop (for res in reader) took 53.6µs
+18:51:00.997969 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.1276ms
+18:51:00.997990 [debug]: concat_batches + normalize_result_column_names took 17.3µs
+18:51:00.997996 [debug]: record_current_span_status_from_attrs took 3.2µs
+18:51:00.998002 [debug]: Query executed on node unknown:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'vault' AND lower(table_catalog) = lower('dev')
+18:51:00.998009 [debug]: drop(query_span_guard) (span exit/export) took 9.9µs
+18:51:00.998035 [debug]: Downloaded [  0.00s] "dev"."vault"
+18:51:00.998172 [info ]:   Finished [  0.02s] downloading referenced relations (1 items)
+18:51:01.207067 [info ]: Started building task graph
+18:51:01.207211 [info ]: Finished building task graph [  0.00s]
+18:51:01.218291 [info ]: Started rendering (14 nodes)
+18:51:01.218330 [info ]: Started model staging.stg_raw_order_items
+18:51:01.218344 [debug]: Started rendering model staging.stg_raw_order_items
+18:51:01.218374 [info ]: Started model vault.sat_products
+18:51:01.218385 [debug]: Started rendering model vault.sat_products
+18:51:01.218440 [info ]: Started model vault.sat_customers
+18:51:01.218484 [debug]: Started rendering model vault.sat_customers
+18:51:01.218524 [info ]: Started model vault.link_order_customer
+18:51:01.218563 [debug]: Started rendering model vault.link_order_customer
+18:51:01.218584 [info ]: Started model staging.stg_orders_customers_hashed
+18:51:01.218603 [debug]: Started rendering model staging.stg_orders_customers_hashed
+18:51:01.218618 [info ]: Started model vault.hub_products
+18:51:01.218643 [debug]: Started rendering model vault.hub_products
+18:51:01.218662 [info ]: Started model staging.stg_products_hashed
+18:51:01.218684 [debug]: Started rendering model staging.stg_products_hashed
+18:51:01.218709 [info ]: Started model staging.stg_raw_products
+18:51:01.218751 [debug]: Started rendering model staging.stg_raw_products
+18:51:01.218771 [info ]: Started model vault.hub_orders
+18:51:01.218796 [debug]: Started rendering model vault.hub_orders
+18:51:01.218816 [info ]: Started model staging.stg_orders_hashed
+18:51:01.218839 [debug]: Started rendering model staging.stg_orders_hashed
+18:51:01.218864 [info ]: Started model staging.stg_raw_orders
+18:51:01.218903 [debug]: Started rendering model staging.stg_raw_orders
+18:51:01.218925 [info ]: Started model vault.hub_customers
+18:51:01.218944 [debug]: Started rendering model vault.hub_customers
+18:51:01.218979 [info ]: Started model staging.stg_customers_hashed
+18:51:01.218994 [debug]: Started rendering model staging.stg_customers_hashed
+18:51:01.219012 [info ]: Started model staging.stg_raw_customers
+18:51:01.219036 [debug]: Started rendering model staging.stg_raw_customers
+18:51:01.219990 [debug]: Compiled SQL for node model.analytics.stg_raw_order_items at target\.lsp\compiled\analytics\models\staging\stg_raw_order_items.sql
+18:51:01.220209 [debug]: Finished rendering [  0.00s] model staging.stg_raw_order_items [success]
+18:51:01.220250 [info ]: Started analyzing (14 nodes)
+18:51:01.220260 [debug]: Started analyzing model staging.stg_raw_order_items
+18:51:01.221699 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_order_items [success]
+18:51:01.221730 [info ]:  Succeeded model staging.stg_raw_order_items (view) [1 of 14 in 0.00s]
+18:51:01.231849 [debug]: Compiled SQL for node model.analytics.sat_products at target\.lsp\compiled\analytics\models\vault\satellites\sat_products.sql
+18:51:01.231990 [debug]: Finished rendering [  0.01s] model vault.sat_products [success]
+18:51:01.232022 [debug]: Started analyzing model vault.sat_products
+18:51:01.233561 [debug]: Finished analyzing [  0.00s] model vault.sat_products [success]
+18:51:01.233590 [info ]:  Succeeded model vault.sat_products (table) [2 of 14 in 0.01s]
+18:51:01.244366 [debug]: Compiled SQL for node model.analytics.sat_customers at target\.lsp\compiled\analytics\models\vault\satellites\sat_customers.sql
+18:51:01.244533 [debug]: Finished rendering [  0.03s] model vault.sat_customers [success]
+18:51:01.244567 [debug]: Started analyzing model vault.sat_customers
+18:51:01.246092 [debug]: Finished analyzing [  0.00s] model vault.sat_customers [success]
+18:51:01.246118 [info ]:  Succeeded model vault.sat_customers (table) [3 of 14 in 0.03s]
+18:51:01.250877 [debug]: Compiled SQL for node model.analytics.link_order_customer at target\.lsp\compiled\analytics\models\vault\links\link_order_customer.sql
+18:51:01.251044 [debug]: Finished rendering [  0.03s] model vault.link_order_customer [success]
+18:51:01.251079 [debug]: Started analyzing model vault.link_order_customer
+18:51:01.251668 [debug]: Finished analyzing [  0.00s] model vault.link_order_customer [success]
+18:51:01.251696 [info ]:  Succeeded model vault.link_order_customer (table) [4 of 14 in 0.03s]
+18:51:01.253476 [debug]: create_debug_span(...).entered() took 13.2µs
+18:51:01.264978 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 10.1386ms
+18:51:01.264999 [debug]: reader.schema() took 400ns
+18:51:01.265076 [debug]: batch-consume loop (for res in reader) took 71.9µs
+18:51:01.265107 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 11.6121ms
+18:51:01.265128 [debug]: concat_batches + normalize_result_column_names took 13.5µs
+18:51:01.265134 [debug]: record_current_span_status_from_attrs took 2.2µs
+18:51:01.265142 [debug]: Query executed on node model.analytics.stg_orders_customers_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_orders_hashed'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:51:01.265153 [debug]: drop(query_span_guard) (span exit/export) took 15.5µs
+18:51:01.272624 [debug]: Compiled SQL for node model.analytics.stg_orders_customers_hashed at target\.lsp\compiled\analytics\models\staging\stg_orders_customers_hashed.sql
+18:51:01.272763 [debug]: Finished rendering [  0.05s] model staging.stg_orders_customers_hashed [success]
+18:51:01.272800 [debug]: Started analyzing model staging.stg_orders_customers_hashed
+18:51:01.274455 [debug]: Started thread pool wait
+18:51:01.274460 [debug]: Started thread pool wait
+18:51:01.274477 [debug]: Started thread pool wait
+18:51:01.274478 [debug]: Started thread pool wait
+18:51:01.274482 [debug]: Started thread pool wait
+18:51:01.274484 [debug]: Started thread pool wait
+18:51:01.274487 [debug]: Started thread pool wait
+18:51:01.274490 [debug]: Started thread pool wait
+18:51:01.275144 [debug]: Finished analyzing [  0.00s] model staging.stg_orders_customers_hashed [success]
+18:51:01.275168 [info ]:  Succeeded model staging.stg_orders_customers_hashed (view) [5 of 14 in 0.06s]
+18:51:01.278829 [debug]: Compiled SQL for node model.analytics.hub_products at target\.lsp\compiled\analytics\models\vault\hubs\hub_products.sql
+18:51:01.278917 [debug]: Finished thread pool wait [  0.00s]
+18:51:01.279131 [debug]: Finished rendering [  0.06s] model vault.hub_products [success]
+18:51:01.279167 [debug]: Started analyzing model vault.hub_products
+18:51:01.279704 [debug]: Finished analyzing [  0.00s] model vault.hub_products [success]
+18:51:01.279731 [info ]:  Succeeded model vault.hub_products (table) [6 of 14 in 0.06s]
+18:51:01.281250 [debug]: create_debug_span(...).entered() took 9.9µs
+18:51:01.283955 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.3681ms
+18:51:01.283968 [debug]: reader.schema() took 300ns
+18:51:01.284036 [debug]: batch-consume loop (for res in reader) took 62.7µs
+18:51:01.284059 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.7939ms
+18:51:01.284077 [debug]: concat_batches + normalize_result_column_names took 11.7µs
+18:51:01.284084 [debug]: record_current_span_status_from_attrs took 2µs
+18:51:01.284090 [debug]: Query executed on node model.analytics.stg_products_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_products'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:51:01.284097 [debug]: drop(query_span_guard) (span exit/export) took 9.5µs
+18:51:01.292031 [debug]: Compiled SQL for node model.analytics.stg_products_hashed at target\.lsp\compiled\analytics\models\staging\stg_products_hashed.sql
+18:51:01.292150 [debug]: Finished thread pool wait [  0.02s]
+18:51:01.292197 [debug]: Finished rendering [  0.07s] model staging.stg_products_hashed [success]
+18:51:01.292226 [debug]: Started analyzing model staging.stg_products_hashed
+18:51:01.293856 [debug]: Compiled SQL for node model.analytics.stg_raw_products at target\.lsp\compiled\analytics\models\staging\stg_raw_products.sql
+18:51:01.293945 [debug]: Finished thread pool wait [  0.02s]
+18:51:01.293995 [debug]: Finished rendering [  0.06s] model staging.stg_raw_products [success]
+18:51:01.294027 [debug]: Started analyzing model staging.stg_raw_products
+18:51:01.294236 [debug]: Finished analyzing [  0.00s] model staging.stg_products_hashed [success]
+18:51:01.294260 [info ]:  Succeeded model staging.stg_products_hashed (view) [7 of 14 in 0.07s]
+18:51:01.294979 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_products [success]
+18:51:01.295005 [info ]:  Succeeded model staging.stg_raw_products (view) [8 of 14 in 0.06s]
+18:51:01.299585 [debug]: Compiled SQL for node model.analytics.hub_orders at target\.lsp\compiled\analytics\models\vault\hubs\hub_orders.sql
+18:51:01.299661 [debug]: Finished thread pool wait [  0.03s]
+18:51:01.299741 [debug]: Finished rendering [  0.06s] model vault.hub_orders [success]
+18:51:01.299784 [debug]: Started analyzing model vault.hub_orders
+18:51:01.300293 [debug]: Finished analyzing [  0.00s] model vault.hub_orders [success]
+18:51:01.300320 [info ]:  Succeeded model vault.hub_orders (table) [9 of 14 in 0.06s]
+18:51:01.301995 [debug]: create_debug_span(...).entered() took 10.2µs
+18:51:01.304812 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.4786ms
+18:51:01.304826 [debug]: reader.schema() took 600ns
+18:51:01.304896 [debug]: batch-consume loop (for res in reader) took 64.9µs
+18:51:01.304920 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.9089ms
+18:51:01.304935 [debug]: concat_batches + normalize_result_column_names took 11.6µs
+18:51:01.304942 [debug]: record_current_span_status_from_attrs took 1.7µs
+18:51:01.304947 [debug]: Query executed on node model.analytics.stg_orders_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_orders'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:51:01.304954 [debug]: drop(query_span_guard) (span exit/export) took 8.9µs
+18:51:01.313703 [debug]: Compiled SQL for node model.analytics.stg_orders_hashed at target\.lsp\compiled\analytics\models\staging\stg_orders_hashed.sql
+18:51:01.313786 [debug]: Finished thread pool wait [  0.04s]
+18:51:01.313863 [debug]: Finished rendering [  0.07s] model staging.stg_orders_hashed [success]
+18:51:01.313895 [debug]: Started analyzing model staging.stg_orders_hashed
+18:51:01.315167 [debug]: Compiled SQL for node model.analytics.stg_raw_orders at target\.lsp\compiled\analytics\models\staging\stg_raw_orders.sql
+18:51:01.315252 [debug]: Finished thread pool wait [  0.04s]
+18:51:01.315317 [debug]: Finished rendering [  0.06s] model staging.stg_raw_orders [success]
+18:51:01.315346 [debug]: Started analyzing model staging.stg_raw_orders
+18:51:01.316366 [debug]: Finished analyzing [  0.00s] model staging.stg_orders_hashed [success]
+18:51:01.316393 [info ]:  Succeeded model staging.stg_orders_hashed (view) [10 of 14 in 0.07s]
+18:51:01.316419 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_orders [success]
+18:51:01.316431 [info ]:  Succeeded model staging.stg_raw_orders (view) [11 of 14 in 0.06s]
+18:51:01.320889 [debug]: Compiled SQL for node model.analytics.hub_customers at target\.lsp\compiled\analytics\models\vault\hubs\hub_customers.sql
+18:51:01.320971 [debug]: Finished thread pool wait [  0.05s]
+18:51:01.321012 [debug]: Finished rendering [  0.06s] model vault.hub_customers [success]
+18:51:01.321052 [debug]: Started analyzing model vault.hub_customers
+18:51:01.321558 [debug]: Finished analyzing [  0.00s] model vault.hub_customers [success]
+18:51:01.321586 [info ]:  Succeeded model vault.hub_customers (table) [12 of 14 in 0.06s]
+18:51:01.323678 [debug]: create_debug_span(...).entered() took 13.5µs
+18:51:01.326732 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.6254ms
+18:51:01.326750 [debug]: reader.schema() took 400ns
+18:51:01.326826 [debug]: batch-consume loop (for res in reader) took 70.9µs
+18:51:01.326855 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.1586ms
+18:51:01.326874 [debug]: concat_batches + normalize_result_column_names took 12.3µs
+18:51:01.326879 [debug]: record_current_span_status_from_attrs took 2µs
+18:51:01.326886 [debug]: Query executed on node model.analytics.stg_customers_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_customers'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:51:01.326897 [debug]: drop(query_span_guard) (span exit/export) took 14.1µs
+18:51:01.335159 [debug]: Compiled SQL for node model.analytics.stg_customers_hashed at target\.lsp\compiled\analytics\models\staging\stg_customers_hashed.sql
+18:51:01.335240 [debug]: Finished thread pool wait [  0.06s]
+18:51:01.335285 [debug]: Finished rendering [  0.07s] model staging.stg_customers_hashed [success]
+18:51:01.335316 [debug]: Started analyzing model staging.stg_customers_hashed
+18:51:01.336704 [debug]: Compiled SQL for node model.analytics.stg_raw_customers at target\.lsp\compiled\analytics\models\staging\stg_raw_customers.sql
+18:51:01.336873 [debug]: Finished rendering [  0.06s] model staging.stg_raw_customers [success]
+18:51:01.336898 [info ]: Finished rendering [  0.12s] (14 nodes, 0 skipped, 0 errors)
+18:51:01.336943 [debug]: Started analyzing model staging.stg_raw_customers
+18:51:01.338071 [debug]: Finished analyzing [  0.00s] model staging.stg_customers_hashed [success]
+18:51:01.338100 [info ]:  Succeeded model staging.stg_customers_hashed (view) [13 of 14 in 0.07s]
+18:51:01.338367 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_customers [success]
+18:51:01.338389 [info ]: Finished analyzing [  0.12s] (14 nodes, 0 skipped, 0 errors)
+18:51:01.338400 [info ]:  Succeeded model staging.stg_raw_customers (view) [14 of 14 in 0.06s]
+18:51:01.346384 [info ]: Started scheduling
+18:51:01.346450 [info ]: Finished scheduling [  0.00s]
+18:51:01.346685 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [416ms]
+Processed: 14 models
+Summary: 14 total | 14 success
+18:51:01.347663 [info ]: Cached model count updated: 14 models (accurate)
+18:51:01.732463 [info ]: Loading ~/.dbt/profiles.yml
+==================== 2026-12-14T18:51:38.453720Z | be9a82b5-2319-4c1e-8ece-519c6b80d8bb ====================
+18:51:38.453771 [info ]: Started loading project
+18:51:38.454372 [info ]: Loading ~/.dbt/profiles.yml
+18:51:38.463177 [info ]: Finished loading project [  0.01s]
+==================== 2026-12-14T18:51:38.464922Z | 720c9397-1076-4912-89d2-ce2ff18edd72 ====================
+18:51:38.464959 [info ]: Started loading project
+18:51:38.465527 [info ]: Loading ~/.dbt/profiles.yml
+18:51:38.473258 [info ]: Loading packages.yml
+18:51:38.474252 [debug]:    Started loading packages
+18:51:38.497407 [debug]:     Loaded [  0.02s] packages
+18:51:38.498159 [info ]: Finished loading project [  0.03s]
+18:51:38.498495 [info ]: Started parsing (19 nodes)
+18:51:38.574188 [debug]:    Started building model nodes
+18:51:38.574191 [debug]:    Started building model nodes
+18:51:38.574200 [debug]:    Started building model nodes
+18:51:38.574214 [debug]:   Finished [  0.00s] building model nodes
+18:51:38.574214 [debug]:   Finished [  0.00s] building model nodes
+18:51:38.574214 [debug]:   Finished [  0.00s] building model nodes
+18:51:38.574718 [debug]:    Started resolving data tests
+18:51:38.574718 [debug]:    Started resolving data tests
+18:51:38.574721 [debug]:    Started resolving data tests
+18:51:38.574750 [debug]:   Finished [  0.00s] resolving data tests
+18:51:38.574750 [debug]:   Finished [  0.00s] resolving data tests
+18:51:38.574750 [debug]:   Finished [  0.00s] resolving data tests
+18:51:38.576491 [debug]:    Started building model nodes
+18:51:38.576508 [debug]:   Finished [  0.00s] building model nodes
+18:51:38.576980 [debug]:    Started resolving data tests
+18:51:38.577006 [debug]:   Finished [  0.00s] resolving data tests
+18:51:38.578759 [debug]: Finished parsing models/raw/schema.yml [  0.00s]
+18:51:38.579492 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:51:38.579872 [debug]: Finished parsing models/vault/hubs/schema.yml [  0.00s]
+18:51:38.580114 [debug]: Finished parsing models/vault/links/schema.yml [  0.00s]
+18:51:38.580450 [debug]: Finished parsing models/vault/satellites/schema.yml [  0.00s]
+18:51:38.585904 [debug]: Finished parsing models/staging/stg_customers_hashed.sql [  0.00s]
+18:51:38.588741 [debug]: Finished parsing models/staging/stg_orders_customers_hashed.sql [  0.00s]
+18:51:38.591809 [debug]: Finished parsing models/staging/stg_orders_hashed.sql [  0.00s]
+18:51:38.594571 [debug]: Finished parsing models/staging/stg_products_hashed.sql [  0.00s]
+18:51:38.595265 [debug]: Finished parsing models/staging/stg_raw_customers.sql [  0.00s]
+18:51:38.595924 [debug]: Finished parsing models/staging/stg_raw_order_items.sql [  0.00s]
+18:51:38.596508 [debug]: Finished parsing models/staging/stg_raw_orders.sql [  0.00s]
+18:51:38.597099 [debug]: Finished parsing models/staging/stg_raw_products.sql [  0.00s]
+18:51:38.599261 [debug]: Finished parsing models/vault/hubs/hub_customers.sql [  0.00s]
+18:51:38.601427 [debug]: Finished parsing models/vault/hubs/hub_orders.sql [  0.00s]
+18:51:38.603869 [debug]: Finished parsing models/vault/hubs/hub_products.sql [  0.00s]
+18:51:38.606696 [debug]: Finished parsing models/vault/links/link_order_customer.sql [  0.00s]
+18:51:38.610800 [debug]: Finished parsing models/vault/satellites/sat_customers.sql [  0.00s]
+18:51:38.613751 [debug]:    Started building model nodes
+18:51:38.620140 [debug]:   Finished [  0.01s] building model nodes
+18:51:38.620247 [debug]: Finished parsing models/vault/satellites/sat_products.sql [  0.01s]
+18:51:38.628004 [debug]:    Started resolving data tests
+18:51:38.628044 [debug]:   Finished [  0.00s] resolving data tests
+18:51:38.629085 [debug]:    Started typechecking macros
+18:51:38.958415 [debug]:   Finished [  0.33s] typechecking macros
+18:51:38.958831 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.analytics.intermediate
+- models.analytics.marts
+- seeds.analytics
+18:51:38.960388 [info ]: Finished parsing [  0.46s] (19 nodes, 0 skipped, 0 errors)
+18:51:38.962312 [info ]: Cached model count updated: 14 models (estimate)
+18:51:38.962327 [info ]: Cached model count updated: 14 models (accurate)
+18:51:38.962366 [info ]: Started scheduling
+18:51:38.962414 [info ]: Finished scheduling [  0.00s]
+18:51:38.962426 [debug]: Compilation - 0 nodes selected: {}
+18:51:38.962441 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:51:38.962455 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:51:38.962538 [info ]: Started scheduling
+18:51:38.962670 [info ]: Finished scheduling [  0.00s]
+18:51:38.962824 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_orders" }) and interval: None
+18:51:38.962836 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_customers" }) and interval: None
+18:51:38.962840 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_order_items" }) and interval: None
+18:51:38.962844 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_products" }) and interval: None
+18:51:39.167331 [info ]: Started building task graph
+18:51:39.167362 [info ]: Finished building task graph [  0.00s]
+18:51:39.183660 [info ]: Started scheduling
+18:51:39.183728 [info ]: Finished scheduling [  0.00s]
+18:51:39.183940 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [719ms]
+18:51:39.183997 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [730ms]
+18:51:39.186712 [info ]: Cached model count updated: 14 models (accurate)
+==================== 2026-12-14T18:51:40.826380Z | 527e3eaa-2a3c-4e81-b5de-e022d28f82ce ====================
+18:51:40.826439 [info ]: Started loading project
+18:51:40.827187 [info ]: Loading ~/.dbt/profiles.yml
+18:51:40.837320 [info ]: Finished loading project [  0.01s]
+18:51:40.873989 [info ]: Cached model count updated: 14 models (estimate)
+18:51:40.874010 [info ]: Cached model count updated: 14 models (accurate)
+18:51:40.874053 [info ]: Started scheduling
+18:51:40.874198 [info ]: Finished scheduling [  0.00s]
+18:51:40.874219 [debug]: Compilation - 14 nodes selected: {"model.analytics.hub_customers", "model.analytics.hub_orders", "model.analytics.hub_products", "model.analytics.link_order_customer", "model.analytics.sat_customers", "model.analytics.sat_products", "model.analytics.stg_customers_hashed", "model.analytics.stg_orders_customers_hashed", "model.analytics.stg_orders_hashed", "model.analytics.stg_products_hashed", "model.analytics.stg_raw_customers", "model.analytics.stg_raw_order_items", "model.analytics.stg_raw_orders", "model.analytics.stg_raw_products"}
+18:51:40.875915 [info ]:    Started downloading referenced relations (1 items)
+18:51:40.891218 [debug]:    Started downloading "dev"."vault"
+18:51:40.891251 [debug]: create_debug_span(...).entered() took 4.3µs
+18:51:40.894528 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.9099ms
+18:51:40.894549 [debug]: reader.schema() took 300ns
+18:51:40.894608 [debug]: batch-consume loop (for res in reader) took 53.6µs
+18:51:40.894632 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.349ms
+18:51:40.894651 [debug]: concat_batches + normalize_result_column_names took 11.2µs
+18:51:40.894656 [debug]: record_current_span_status_from_attrs took 2.3µs
+18:51:40.894663 [debug]: Query executed on node unknown:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'vault' AND lower(table_catalog) = lower('dev')
+18:51:40.894669 [debug]: drop(query_span_guard) (span exit/export) took 9.6µs
+18:51:40.894689 [debug]: Downloaded [  0.00s] "dev"."vault"
+18:51:40.894780 [info ]:   Finished [  0.02s] downloading referenced relations (1 items)
+18:51:41.100559 [info ]: Started building task graph
+18:51:41.100687 [info ]: Finished building task graph [  0.00s]
+18:51:41.111601 [info ]: Started rendering (14 nodes)
+18:51:41.111630 [info ]: Started model staging.stg_raw_order_items
+18:51:41.111640 [debug]: Started rendering model staging.stg_raw_order_items
+18:51:41.111663 [info ]: Started model vault.sat_products
+18:51:41.111670 [debug]: Started rendering model vault.sat_products
+18:51:41.111681 [info ]: Started model vault.sat_customers
+18:51:41.111687 [debug]: Started rendering model vault.sat_customers
+18:51:41.111697 [info ]: Started model vault.link_order_customer
+18:51:41.111703 [debug]: Started rendering model vault.link_order_customer
+18:51:41.111714 [info ]: Started model staging.stg_orders_customers_hashed
+18:51:41.111723 [debug]: Started rendering model staging.stg_orders_customers_hashed
+18:51:41.111733 [info ]: Started model vault.hub_products
+18:51:41.111739 [debug]: Started rendering model vault.hub_products
+18:51:41.111750 [info ]: Started model staging.stg_products_hashed
+18:51:41.111759 [debug]: Started rendering model staging.stg_products_hashed
+18:51:41.111768 [info ]: Started model staging.stg_raw_products
+18:51:41.111776 [debug]: Started rendering model staging.stg_raw_products
+18:51:41.111789 [info ]: Started model vault.hub_orders
+18:51:41.111795 [debug]: Started rendering model vault.hub_orders
+18:51:41.111805 [info ]: Started model staging.stg_orders_hashed
+18:51:41.111814 [debug]: Started rendering model staging.stg_orders_hashed
+18:51:41.111827 [info ]: Started model staging.stg_raw_orders
+18:51:41.111833 [debug]: Started rendering model staging.stg_raw_orders
+18:51:41.111864 [info ]: Started model vault.hub_customers
+18:51:41.111882 [debug]: Started rendering model vault.hub_customers
+18:51:41.111902 [info ]: Started model staging.stg_customers_hashed
+18:51:41.111909 [debug]: Started rendering model staging.stg_customers_hashed
+18:51:41.111921 [info ]: Started model staging.stg_raw_customers
+18:51:41.111928 [debug]: Started rendering model staging.stg_raw_customers
+18:51:41.123206 [debug]: Compiled SQL for node model.analytics.sat_products at target\.lsp\compiled\analytics\models\vault\satellites\sat_products.sql
+18:51:41.123349 [debug]: Finished rendering [  0.01s] model vault.sat_products [success]
+18:51:41.123387 [info ]: Started analyzing (14 nodes)
+18:51:41.123397 [debug]: Started analyzing model vault.sat_products
+18:51:41.124868 [debug]: Compiled SQL for node model.analytics.stg_raw_order_items at target\.lsp\compiled\analytics\models\staging\stg_raw_order_items.sql
+18:51:41.125032 [debug]: Finished rendering [  0.01s] model staging.stg_raw_order_items [success]
+18:51:41.125066 [debug]: Started analyzing model staging.stg_raw_order_items
+18:51:41.125125 [debug]: Finished analyzing [  0.00s] model vault.sat_products [success]
+18:51:41.125140 [info ]:  Succeeded model vault.sat_products (table) [2 of 14 in 0.01s]
+18:51:41.126378 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_order_items [success]
+18:51:41.126405 [info ]:  Succeeded model staging.stg_raw_order_items (view) [1 of 14 in 0.01s]
+18:51:41.136866 [debug]: Compiled SQL for node model.analytics.sat_customers at target\.lsp\compiled\analytics\models\vault\satellites\sat_customers.sql
+18:51:41.137048 [debug]: Finished rendering [  0.03s] model vault.sat_customers [success]
+18:51:41.137082 [debug]: Started analyzing model vault.sat_customers
+18:51:41.138725 [debug]: Finished analyzing [  0.00s] model vault.sat_customers [success]
+18:51:41.138779 [info ]:  Succeeded model vault.sat_customers (table) [3 of 14 in 0.03s]
+18:51:41.143670 [debug]: Compiled SQL for node model.analytics.link_order_customer at target\.lsp\compiled\analytics\models\vault\links\link_order_customer.sql
+18:51:41.143855 [debug]: Finished rendering [  0.03s] model vault.link_order_customer [success]
+18:51:41.143890 [debug]: Started analyzing model vault.link_order_customer
+18:51:41.144474 [debug]: Finished analyzing [  0.00s] model vault.link_order_customer [success]
+18:51:41.144505 [info ]:  Succeeded model vault.link_order_customer (table) [4 of 14 in 0.03s]
+18:51:41.146292 [debug]: create_debug_span(...).entered() took 12µs
+18:51:41.158905 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 11.2962ms
+18:51:41.158928 [debug]: reader.schema() took 400ns
+18:51:41.159006 [debug]: batch-consume loop (for res in reader) took 72.9µs
+18:51:41.159038 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 12.7308ms
+18:51:41.159056 [debug]: concat_batches + normalize_result_column_names took 11.6µs
+18:51:41.159062 [debug]: record_current_span_status_from_attrs took 2.4µs
+18:51:41.159069 [debug]: Query executed on node model.analytics.stg_orders_customers_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_orders_hashed'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:51:41.159080 [debug]: drop(query_span_guard) (span exit/export) took 13.9µs
+18:51:41.164731 [debug]: Started thread pool wait
+18:51:41.164741 [debug]: Started thread pool wait
+18:51:41.164749 [debug]: Started thread pool wait
+18:51:41.164754 [debug]: Started thread pool wait
+18:51:41.164754 [debug]: Started thread pool wait
+18:51:41.164779 [debug]: Started thread pool wait
+18:51:41.164783 [debug]: Started thread pool wait
+18:51:41.164787 [debug]: Started thread pool wait
+18:51:41.164813 [debug]: Started thread pool wait
+18:51:41.166535 [debug]: Compiled SQL for node model.analytics.stg_orders_customers_hashed at target\.lsp\compiled\analytics\models\staging\stg_orders_customers_hashed.sql
+18:51:41.166624 [debug]: Finished thread pool wait [  0.00s]
+18:51:41.166683 [debug]: Finished rendering [  0.05s] model staging.stg_orders_customers_hashed [success]
+18:51:41.166717 [debug]: Started analyzing model staging.stg_orders_customers_hashed
+18:51:41.168675 [debug]: Finished analyzing [  0.00s] model staging.stg_orders_customers_hashed [success]
+18:51:41.168719 [info ]:  Succeeded model staging.stg_orders_customers_hashed (view) [5 of 14 in 0.06s]
+18:51:41.172420 [debug]: Compiled SQL for node model.analytics.hub_products at target\.lsp\compiled\analytics\models\vault\hubs\hub_products.sql
+18:51:41.172521 [debug]: Finished thread pool wait [  0.01s]
+18:51:41.172842 [debug]: Finished rendering [  0.06s] model vault.hub_products [success]
+18:51:41.172878 [debug]: Started analyzing model vault.hub_products
+18:51:41.173440 [debug]: Finished analyzing [  0.00s] model vault.hub_products [success]
+18:51:41.173465 [info ]:  Succeeded model vault.hub_products (table) [6 of 14 in 0.06s]
+18:51:41.175349 [debug]: create_debug_span(...).entered() took 10.9µs
+18:51:41.178483 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.8149ms
+18:51:41.178544 [debug]: reader.schema() took 300ns
+18:51:41.178664 [debug]: batch-consume loop (for res in reader) took 114.5µs
+18:51:41.178703 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.3382ms
+18:51:41.178721 [debug]: concat_batches + normalize_result_column_names took 12.4µs
+18:51:41.178727 [debug]: record_current_span_status_from_attrs took 2.6µs
+18:51:41.178734 [debug]: Query executed on node model.analytics.stg_products_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_products'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:51:41.178742 [debug]: drop(query_span_guard) (span exit/export) took 11.7µs
+18:51:41.185999 [debug]: Compiled SQL for node model.analytics.stg_products_hashed at target\.lsp\compiled\analytics\models\staging\stg_products_hashed.sql
+18:51:41.186082 [debug]: Finished thread pool wait [  0.02s]
+18:51:41.186133 [debug]: Finished rendering [  0.07s] model staging.stg_products_hashed [success]
+18:51:41.186164 [debug]: Started analyzing model staging.stg_products_hashed
+18:51:41.187681 [debug]: Compiled SQL for node model.analytics.stg_raw_products at target\.lsp\compiled\analytics\models\staging\stg_raw_products.sql
+18:51:41.187766 [debug]: Finished thread pool wait [  0.02s]
+18:51:41.187845 [debug]: Finished rendering [  0.06s] model staging.stg_raw_products [success]
+18:51:41.187882 [debug]: Started analyzing model staging.stg_raw_products
+18:51:41.189015 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_products [success]
+18:51:41.189063 [info ]:  Succeeded model staging.stg_raw_products (view) [8 of 14 in 0.06s]
+18:51:41.189111 [debug]: Finished analyzing [  0.00s] model staging.stg_products_hashed [success]
+18:51:41.189125 [info ]:  Succeeded model staging.stg_products_hashed (view) [7 of 14 in 0.07s]
+18:51:41.194000 [debug]: Compiled SQL for node model.analytics.hub_orders at target\.lsp\compiled\analytics\models\vault\hubs\hub_orders.sql
+18:51:41.194082 [debug]: Finished thread pool wait [  0.03s]
+18:51:41.194167 [debug]: Finished rendering [  0.06s] model vault.hub_orders [success]
+18:51:41.194201 [debug]: Started analyzing model vault.hub_orders
+18:51:41.194807 [debug]: Finished analyzing [  0.00s] model vault.hub_orders [success]
+18:51:41.194838 [info ]:  Succeeded model vault.hub_orders (table) [9 of 14 in 0.06s]
+18:51:41.196488 [debug]: create_debug_span(...).entered() took 11.9µs
+18:51:41.199429 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.5916ms
+18:51:41.199448 [debug]: reader.schema() took 400ns
+18:51:41.199528 [debug]: batch-consume loop (for res in reader) took 73.8µs
+18:51:41.199557 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.0534ms
+18:51:41.199576 [debug]: concat_batches + normalize_result_column_names took 11.8µs
+18:51:41.199581 [debug]: record_current_span_status_from_attrs took 2.2µs
+18:51:41.199588 [debug]: Query executed on node model.analytics.stg_orders_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_orders'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:51:41.199598 [debug]: drop(query_span_guard) (span exit/export) took 12.8µs
+18:51:41.208584 [debug]: Compiled SQL for node model.analytics.stg_orders_hashed at target\.lsp\compiled\analytics\models\staging\stg_orders_hashed.sql
+18:51:41.208669 [debug]: Finished thread pool wait [  0.04s]
+18:51:41.208736 [debug]: Finished rendering [  0.07s] model staging.stg_orders_hashed [success]
+18:51:41.208766 [debug]: Started analyzing model staging.stg_orders_hashed
+18:51:41.210150 [debug]: Compiled SQL for node model.analytics.stg_raw_orders at target\.lsp\compiled\analytics\models\staging\stg_raw_orders.sql
+18:51:41.210319 [debug]: Finished thread pool wait [  0.05s]
+18:51:41.210386 [debug]: Finished rendering [  0.06s] model staging.stg_raw_orders [success]
+18:51:41.210421 [debug]: Started analyzing model staging.stg_raw_orders
+18:51:41.211456 [debug]: Finished analyzing [  0.00s] model staging.stg_orders_hashed [success]
+18:51:41.211483 [info ]:  Succeeded model staging.stg_orders_hashed (view) [10 of 14 in 0.07s]
+18:51:41.211592 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_orders [success]
+18:51:41.211612 [info ]:  Succeeded model staging.stg_raw_orders (view) [11 of 14 in 0.06s]
+18:51:41.216257 [debug]: Compiled SQL for node model.analytics.hub_customers at target\.lsp\compiled\analytics\models\vault\hubs\hub_customers.sql
+18:51:41.216378 [debug]: Finished thread pool wait [  0.05s]
+18:51:41.216434 [debug]: Finished rendering [  0.06s] model vault.hub_customers [success]
+18:51:41.216468 [debug]: Started analyzing model vault.hub_customers
+18:51:41.217058 [debug]: Finished analyzing [  0.00s] model vault.hub_customers [success]
+18:51:41.217088 [info ]:  Succeeded model vault.hub_customers (table) [12 of 14 in 0.06s]
+18:51:41.217849 [debug]: Compiled SQL for node model.analytics.stg_raw_customers at target\.lsp\compiled\analytics\models\staging\stg_raw_customers.sql
+18:51:41.217961 [debug]: Finished thread pool wait [  0.05s]
+18:51:41.218034 [debug]: Finished rendering [  0.06s] model staging.stg_raw_customers [success]
+18:51:41.218059 [debug]: Started analyzing model staging.stg_raw_customers
+18:51:41.219313 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_customers [success]
+18:51:41.219338 [info ]:  Succeeded model staging.stg_raw_customers (view) [14 of 14 in 0.06s]
+18:51:41.220355 [debug]: create_debug_span(...).entered() took 11.4µs
+18:51:41.223237 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.4415ms
+18:51:41.223258 [debug]: reader.schema() took 300ns
+18:51:41.223337 [debug]: batch-consume loop (for res in reader) took 73.8µs
+18:51:41.223366 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.9958ms
+18:51:41.223381 [debug]: concat_batches + normalize_result_column_names took 11.5µs
+18:51:41.223387 [debug]: record_current_span_status_from_attrs took 2µs
+18:51:41.223394 [debug]: Query executed on node model.analytics.stg_customers_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_customers'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:51:41.223402 [debug]: drop(query_span_guard) (span exit/export) took 12.3µs
+18:51:41.231739 [debug]: Compiled SQL for node model.analytics.stg_customers_hashed at target\.lsp\compiled\analytics\models\staging\stg_customers_hashed.sql
+18:51:41.231880 [debug]: Finished rendering [  0.07s] model staging.stg_customers_hashed [success]
+18:51:41.231903 [info ]: Finished rendering [  0.12s] (14 nodes, 0 skipped, 0 errors)
+18:51:41.231921 [debug]: Started analyzing model staging.stg_customers_hashed
+18:51:41.234292 [debug]: Finished analyzing [  0.00s] model staging.stg_customers_hashed [success]
+18:51:41.234318 [info ]: Finished analyzing [  0.11s] (14 nodes, 0 skipped, 0 errors)
+18:51:41.234329 [info ]:  Succeeded model staging.stg_customers_hashed (view) [13 of 14 in 0.07s]
+18:51:41.241648 [info ]: Started scheduling
+18:51:41.241714 [info ]: Finished scheduling [  0.00s]
+18:51:41.241954 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [415ms]
+Processed: 14 models
+Summary: 14 total | 14 success
+18:51:41.242949 [info ]: Cached model count updated: 14 models (accurate)
+18:51:41.641693 [info ]: Loading ~/.dbt/profiles.yml
+==================== 2026-12-14T18:52:05.527155Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-12-14T18:52:05.527561Z | 23d1bba4-e3e3-4738-8f13-5a766dddf540 ====================
+18:52:05.527636 [info ]: Starting dbt LSP server
+18:52:05.527827 [info ]: Connecting to LSP client on port 8000
+18:52:05.532861 [info ]: Successfully connected to LSP client
+18:52:05.532889 [info ]: Creating LSP service...
+18:52:05.535005 [info ]: Creating LSP server...
+18:52:05.535062 [info ]: Starting LSP server...
+18:52:06.507029 [info ]: Loading ~/.dbt/profiles.yml
+==================== 2026-12-14T18:54:57.783942Z | 09442d9f-0c31-407d-965c-df2c493218a5 ====================
+18:54:57.784083 [info ]: Started loading project
+18:54:57.784903 [info ]: Loading ~/.dbt/profiles.yml
+18:54:57.794977 [info ]: Loading packages.yml
+18:54:57.796870 [debug]:    Started loading packages
+18:54:57.824002 [debug]:     Loaded [  0.03s] packages
+18:54:57.825251 [info ]: Finished loading project [  0.04s]
+18:54:57.825791 [info ]: Started parsing (19 nodes)
+18:54:57.932265 [debug]:    Started building model nodes
+18:54:57.932313 [debug]:   Finished [  0.00s] building model nodes
+18:54:57.932851 [debug]:    Started building model nodes
+18:54:57.932876 [debug]:   Finished [  0.00s] building model nodes
+18:54:57.933924 [debug]:    Started resolving data tests
+18:54:57.933799 [debug]:    Started resolving data tests
+18:54:57.934012 [debug]:   Finished [  0.00s] resolving data tests
+18:54:57.934028 [debug]:   Finished [  0.00s] resolving data tests
+18:54:57.934511 [debug]:    Started building model nodes
+18:54:57.934561 [debug]:   Finished [  0.00s] building model nodes
+18:54:57.935277 [debug]:    Started resolving data tests
+18:54:57.935358 [debug]:   Finished [  0.00s] resolving data tests
+18:54:57.937156 [debug]:    Started building model nodes
+18:54:57.937217 [debug]:   Finished [  0.00s] building model nodes
+18:54:57.938463 [debug]:    Started resolving data tests
+18:54:57.939167 [debug]:   Finished [  0.00s] resolving data tests
+18:54:57.942219 [debug]: Finished parsing models/raw/schema.yml [  0.00s]
+18:54:57.944342 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:54:57.944879 [debug]: Finished parsing models/vault/hubs/schema.yml [  0.00s]
+18:54:57.945208 [debug]: Finished parsing models/vault/links/schema.yml [  0.00s]
+18:54:57.945680 [debug]: Finished parsing models/vault/satellites/schema.yml [  0.00s]
+18:54:57.956205 [debug]: Finished parsing models/staging/stg_customers_hashed.sql [  0.01s]
+18:54:57.960019 [debug]: Finished parsing models/staging/stg_orders_customers_hashed.sql [  0.00s]
+18:54:57.963992 [debug]: Finished parsing models/staging/stg_orders_hashed.sql [  0.00s]
+18:54:57.968027 [debug]: Finished parsing models/staging/stg_products_hashed.sql [  0.00s]
+18:54:57.974691 [debug]: Finished parsing models/staging/stg_raw_customers.sql [  0.01s]
+18:54:57.975975 [debug]: Finished parsing models/staging/stg_raw_order_items.sql [  0.00s]
+18:54:57.977027 [debug]: Finished parsing models/staging/stg_raw_orders.sql [  0.00s]
+18:54:57.978121 [debug]: Finished parsing models/staging/stg_raw_products.sql [  0.00s]
+18:54:57.981329 [debug]: Finished parsing models/vault/hubs/hub_customers.sql [  0.00s]
+18:54:57.986095 [debug]: Finished parsing models/vault/hubs/hub_orders.sql [  0.00s]
+18:54:57.991284 [debug]: Finished parsing models/vault/hubs/hub_products.sql [  0.01s]
+18:54:57.994516 [debug]: Finished parsing models/vault/links/link_order_customer.sql [  0.00s]
+18:54:58.001511 [debug]: Finished parsing models/vault/satellites/sat_customers.sql [  0.01s]
+18:54:58.005024 [debug]:    Started building model nodes
+18:54:58.013608 [debug]:   Finished [  0.01s] building model nodes
+18:54:58.013932 [debug]: Finished parsing models/vault/satellites/sat_products.sql [  0.01s]
+18:54:58.025764 [debug]:    Started resolving data tests
+18:54:58.025816 [debug]:   Finished [  0.00s] resolving data tests
+18:54:58.027329 [debug]:    Started typechecking macros
+18:54:58.280513 [info ]: Loading ~/.dbt/profiles.yml
+18:54:58.485708 [debug]:   Finished [  0.46s] typechecking macros
+18:54:58.486599 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.analytics.intermediate
+- models.analytics.marts
+- seeds.analytics
+18:54:58.490239 [info ]: Finished parsing [  0.66s] (19 nodes, 0 skipped, 0 errors)
+18:54:58.492519 [info ]: Cached model count updated: 14 models (estimate)
+18:54:58.492551 [info ]: Cached model count updated: 14 models (accurate)
+18:54:58.492648 [info ]: Started scheduling
+18:54:58.492806 [info ]: Finished scheduling [  0.00s]
+18:54:58.492834 [debug]: Compilation - 0 nodes selected: {}
+18:54:58.492889 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:54:58.492907 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:54:58.493028 [info ]: Started scheduling
+18:54:58.493206 [info ]: Finished scheduling [  0.00s]
+18:54:58.493468 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_customers" }) and interval: None
+18:54:58.493487 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_products" }) and interval: None
+18:54:58.493491 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_orders" }) and interval: None
+18:54:58.493494 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_order_items" }) and interval: None
+18:54:58.801519 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [1.0s]
+==================== 2026-12-14T18:54:58.845260Z | d1d1575f-c837-46e1-8a7c-6095a6cc4c8c ====================
+18:54:58.845368 [info ]: Started loading project
+18:54:58.846088 [info ]: Loading ~/.dbt/profiles.yml
+18:54:58.853624 [info ]: Loading packages.yml
+18:54:58.854864 [debug]:    Started loading packages
+18:54:58.881277 [debug]:     Loaded [  0.03s] packages
+18:54:58.882407 [info ]: Finished loading project [  0.04s]
+18:54:58.883099 [info ]: Started parsing (19 nodes)
+18:54:58.973459 [debug]:    Started building model nodes
+18:54:58.973490 [debug]:   Finished [  0.00s] building model nodes
+18:54:58.973663 [debug]:    Started building model nodes
+18:54:58.973664 [debug]:    Started building model nodes
+18:54:58.973682 [debug]:   Finished [  0.00s] building model nodes
+18:54:58.973682 [debug]:   Finished [  0.00s] building model nodes
+18:54:58.974060 [debug]:    Started resolving data tests
+18:54:58.974096 [debug]:   Finished [  0.00s] resolving data tests
+18:54:58.974208 [debug]:    Started resolving data tests
+18:54:58.974242 [debug]:   Finished [  0.00s] resolving data tests
+18:54:58.974297 [debug]:    Started resolving data tests
+18:54:58.974327 [debug]:   Finished [  0.00s] resolving data tests
+18:54:58.975864 [debug]:    Started building model nodes
+18:54:58.975885 [debug]:   Finished [  0.00s] building model nodes
+18:54:58.976388 [debug]:    Started resolving data tests
+18:54:58.976418 [debug]:   Finished [  0.00s] resolving data tests
+18:54:58.978077 [debug]: Finished parsing models/raw/schema.yml [  0.00s]
+18:54:58.978856 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:54:58.979266 [debug]: Finished parsing models/vault/hubs/schema.yml [  0.00s]
+18:54:58.979518 [debug]: Finished parsing models/vault/links/schema.yml [  0.00s]
+18:54:58.979890 [debug]: Finished parsing models/vault/satellites/schema.yml [  0.00s]
+18:54:58.987287 [debug]: Finished parsing models/staging/stg_customers_hashed.sql [  0.00s]
+18:54:58.994088 [debug]: Finished parsing models/staging/stg_orders_customers_hashed.sql [  0.01s]
+18:54:58.998037 [debug]: Finished parsing models/staging/stg_orders_hashed.sql [  0.00s]
+18:54:59.002749 [debug]: Finished parsing models/staging/stg_products_hashed.sql [  0.01s]
+18:54:59.003633 [debug]: Finished parsing models/staging/stg_raw_customers.sql [  0.00s]
+18:54:59.004410 [debug]: Finished parsing models/staging/stg_raw_order_items.sql [  0.00s]
+18:54:59.005699 [debug]: Finished parsing models/staging/stg_raw_orders.sql [  0.00s]
+18:54:59.007128 [debug]: Finished parsing models/staging/stg_raw_products.sql [  0.00s]
+18:54:59.009885 [debug]: Finished parsing models/vault/hubs/hub_customers.sql [  0.00s]
+18:54:59.012653 [debug]: Finished parsing models/vault/hubs/hub_orders.sql [  0.00s]
+18:54:59.015251 [debug]: Finished parsing models/vault/hubs/hub_products.sql [  0.00s]
+18:54:59.018634 [debug]: Finished parsing models/vault/links/link_order_customer.sql [  0.00s]
+18:54:59.022381 [debug]: Finished parsing models/vault/satellites/sat_customers.sql [  0.00s]
+18:54:59.025940 [debug]:    Started building model nodes
+18:54:59.034656 [debug]:   Finished [  0.01s] building model nodes
+18:54:59.034922 [debug]: Finished parsing models/vault/satellites/sat_products.sql [  0.01s]
+18:54:59.044752 [debug]:    Started resolving data tests
+18:54:59.044801 [debug]:   Finished [  0.00s] resolving data tests
+18:54:59.045930 [debug]:    Started typechecking macros
+18:54:59.486483 [debug]:   Finished [  0.44s] typechecking macros
+18:54:59.486861 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.analytics.intermediate
+- models.analytics.marts
+- seeds.analytics
+18:54:59.488422 [info ]: Finished parsing [  0.61s] (19 nodes, 0 skipped, 0 errors)
+18:54:59.497610 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [652ms]
+18:54:59.498174 [info ]: Waiting for lease on 'target' directory
+==================== 2026-12-14T18:54:59.631468Z | c1778ad2-f4fb-4091-b268-84f0d9290f5d ====================
+18:54:59.631528 [info ]: Started loading project
+18:54:59.632304 [info ]: Loading ~/.dbt/profiles.yml
+18:54:59.639744 [info ]: Loading packages.yml
+18:54:59.640662 [debug]:    Started loading packages
+18:54:59.665532 [debug]:     Loaded [  0.02s] packages
+18:54:59.666449 [info ]: Finished loading project [  0.03s]
+18:54:59.666822 [info ]: Started parsing (19 nodes)
+18:54:59.751425 [debug]:    Started building model nodes
+18:54:59.751451 [debug]:   Finished [  0.00s] building model nodes
+18:54:59.751454 [debug]:    Started building model nodes
+18:54:59.751466 [debug]:   Finished [  0.00s] building model nodes
+18:54:59.751470 [debug]:    Started building model nodes
+18:54:59.751482 [debug]:   Finished [  0.00s] building model nodes
+18:54:59.751991 [debug]:    Started resolving data tests
+18:54:59.752019 [debug]:   Finished [  0.00s] resolving data tests
+18:54:59.752064 [debug]:    Started resolving data tests
+18:54:59.752085 [debug]:    Started resolving data tests
+18:54:59.752112 [debug]:   Finished [  0.00s] resolving data tests
+18:54:59.752087 [debug]:   Finished [  0.00s] resolving data tests
+18:54:59.754127 [debug]:    Started building model nodes
+18:54:59.754150 [debug]:   Finished [  0.00s] building model nodes
+18:54:59.754651 [debug]:    Started resolving data tests
+18:54:59.754684 [debug]:   Finished [  0.00s] resolving data tests
+18:54:59.756308 [debug]: Finished parsing models/raw/schema.yml [  0.00s]
+18:54:59.757033 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:54:59.757418 [debug]: Finished parsing models/vault/hubs/schema.yml [  0.00s]
+18:54:59.757655 [debug]: Finished parsing models/vault/links/schema.yml [  0.00s]
+18:54:59.757996 [debug]: Finished parsing models/vault/satellites/schema.yml [  0.00s]
+18:54:59.763593 [debug]: Finished parsing models/staging/stg_customers_hashed.sql [  0.00s]
+18:54:59.767591 [debug]: Finished parsing models/staging/stg_orders_customers_hashed.sql [  0.00s]
+18:54:59.770711 [debug]: Finished parsing models/staging/stg_orders_hashed.sql [  0.00s]
+18:54:59.773627 [debug]: Finished parsing models/staging/stg_products_hashed.sql [  0.00s]
+18:54:59.774428 [debug]: Finished parsing models/staging/stg_raw_customers.sql [  0.00s]
+18:54:59.775214 [debug]: Finished parsing models/staging/stg_raw_order_items.sql [  0.00s]
+18:54:59.775991 [debug]: Finished parsing models/staging/stg_raw_orders.sql [  0.00s]
+18:54:59.776675 [debug]: Finished parsing models/staging/stg_raw_products.sql [  0.00s]
+18:54:59.779026 [debug]: Finished parsing models/vault/hubs/hub_customers.sql [  0.00s]
+18:54:59.781445 [debug]: Finished parsing models/vault/hubs/hub_orders.sql [  0.00s]
+18:54:59.785167 [debug]: Finished parsing models/vault/hubs/hub_products.sql [  0.00s]
+18:54:59.787728 [debug]: Finished parsing models/vault/links/link_order_customer.sql [  0.00s]
+18:54:59.793183 [debug]: Finished parsing models/vault/satellites/sat_customers.sql [  0.01s]
+18:54:59.796925 [debug]:    Started building model nodes
+18:54:59.809806 [debug]:   Finished [  0.01s] building model nodes
+18:54:59.809944 [debug]: Finished parsing models/vault/satellites/sat_products.sql [  0.02s]
+18:54:59.829317 [debug]:    Started resolving data tests
+18:54:59.829403 [debug]:   Finished [  0.00s] resolving data tests
+18:54:59.830574 [debug]:    Started typechecking macros
+18:55:00.189976 [debug]:   Finished [  0.36s] typechecking macros
+18:55:00.190338 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.analytics.intermediate
+- models.analytics.marts
+- seeds.analytics
+18:55:00.191845 [info ]: Finished parsing [  0.53s] (19 nodes, 0 skipped, 0 errors)
+18:55:00.193664 [info ]: Cached model count updated: 14 models (estimate)
+18:55:00.193679 [info ]: Cached model count updated: 14 models (accurate)
+18:55:00.193721 [info ]: Started scheduling
+18:55:00.193768 [info ]: Finished scheduling [  0.00s]
+18:55:00.193781 [debug]: Compilation - 0 nodes selected: {}
+18:55:00.193796 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:55:00.193809 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:55:00.193889 [info ]: Started scheduling
+18:55:00.194014 [info ]: Finished scheduling [  0.00s]
+18:55:00.194160 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_customers" }) and interval: None
+18:55:00.194172 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_orders" }) and interval: None
+18:55:00.194176 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_order_items" }) and interval: None
+18:55:00.194180 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "dev", schema: "raw", table: "raw_products" }) and interval: None
+18:55:00.416399 [info ]: Started building task graph
+18:55:00.416518 [info ]: Finished building task graph [  0.00s]
+18:55:00.437539 [info ]: Started scheduling
+18:55:00.437610 [info ]: Finished scheduling [  0.00s]
+18:55:00.437856 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'dev' [806ms]
+18:55:00.437959 [info ]: Cached model count updated: 14 models (accurate)
+==================== 2026-12-14T18:55:02.086320Z | 5ecf408b-1adc-4a07-8eb1-f8cad7f52ea4 ====================
+18:55:02.086376 [info ]: Started loading project
+18:55:02.087064 [info ]: Loading ~/.dbt/profiles.yml
+18:55:02.096138 [info ]: Finished loading project [  0.01s]
+18:55:02.141287 [info ]: Cached model count updated: 14 models (estimate)
+18:55:02.141309 [info ]: Cached model count updated: 14 models (accurate)
+18:55:02.141353 [info ]: Started scheduling
+18:55:02.141499 [info ]: Finished scheduling [  0.00s]
+18:55:02.141520 [debug]: Compilation - 14 nodes selected: {"model.analytics.hub_customers", "model.analytics.hub_orders", "model.analytics.hub_products", "model.analytics.link_order_customer", "model.analytics.sat_customers", "model.analytics.sat_products", "model.analytics.stg_customers_hashed", "model.analytics.stg_orders_customers_hashed", "model.analytics.stg_orders_hashed", "model.analytics.stg_products_hashed", "model.analytics.stg_raw_customers", "model.analytics.stg_raw_order_items", "model.analytics.stg_raw_orders", "model.analytics.stg_raw_products"}
+18:55:02.143688 [info ]:    Started downloading referenced relations (1 items)
+18:55:02.145836 [debug]: DuckDB driver resolved: duckdb 1.5.4
+18:55:02.170912 [debug]:    Started downloading "dev"."vault"
+18:55:02.170990 [debug]: create_debug_span(...).entered() took 12.7µs
+18:55:02.174802 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.1284ms
+18:55:02.174825 [debug]: reader.schema() took 2.8µs
+18:55:02.174947 [debug]: batch-consume loop (for res in reader) took 117.4µs
+18:55:02.174982 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.9792ms
+18:55:02.175044 [debug]: concat_batches + normalize_result_column_names took 57.9µs
+18:55:02.175064 [debug]: record_current_span_status_from_attrs took 13.2µs
+18:55:02.175073 [debug]: Query executed on node unknown:
+SELECT table_catalog, table_schema, table_name, table_type FROM information_schema.tables WHERE table_schema = 'vault' AND lower(table_catalog) = lower('dev')
+18:55:02.175082 [debug]: drop(query_span_guard) (span exit/export) took 14.4µs
+18:55:02.175135 [debug]: Downloaded [  0.00s] "dev"."vault"
+18:55:02.175324 [info ]:   Finished [  0.03s] downloading referenced relations (1 items)
+18:55:02.389765 [info ]: Started building task graph
+18:55:02.389948 [info ]: Finished building task graph [  0.00s]
+18:55:02.401404 [info ]: Started rendering (14 nodes)
+18:55:02.401460 [info ]: Started model staging.stg_raw_order_items
+18:55:02.401485 [debug]: Started rendering model staging.stg_raw_order_items
+18:55:02.401525 [info ]: Started model vault.sat_products
+18:55:02.401536 [debug]: Started rendering model vault.sat_products
+18:55:02.401548 [info ]: Started model vault.sat_customers
+18:55:02.401555 [debug]: Started rendering model vault.sat_customers
+18:55:02.401564 [info ]: Started model vault.link_order_customer
+18:55:02.401603 [debug]: Started rendering model vault.link_order_customer
+18:55:02.401647 [info ]: Started model staging.stg_orders_customers_hashed
+18:55:02.401663 [debug]: Started rendering model staging.stg_orders_customers_hashed
+18:55:02.401681 [info ]: Started model vault.hub_products
+18:55:02.401690 [debug]: Started rendering model vault.hub_products
+18:55:02.401701 [info ]: Started model staging.stg_products_hashed
+18:55:02.401717 [debug]: Started rendering model staging.stg_products_hashed
+18:55:02.401729 [info ]: Started model staging.stg_raw_products
+18:55:02.401761 [debug]: Started rendering model staging.stg_raw_products
+18:55:02.401788 [info ]: Started model vault.hub_orders
+18:55:02.401815 [debug]: Started rendering model vault.hub_orders
+18:55:02.401840 [info ]: Started model staging.stg_orders_hashed
+18:55:02.401852 [debug]: Started rendering model staging.stg_orders_hashed
+18:55:02.401888 [info ]: Started model staging.stg_raw_orders
+18:55:02.401904 [debug]: Started rendering model staging.stg_raw_orders
+18:55:02.401922 [info ]: Started model vault.hub_customers
+18:55:02.401929 [debug]: Started rendering model vault.hub_customers
+18:55:02.401941 [info ]: Started model staging.stg_customers_hashed
+18:55:02.401948 [debug]: Started rendering model staging.stg_customers_hashed
+18:55:02.401983 [info ]: Started model staging.stg_raw_customers
+18:55:02.402003 [debug]: Started rendering model staging.stg_raw_customers
+18:55:02.413688 [debug]: Compiled SQL for node model.analytics.sat_products at target\.lsp\compiled\analytics\models\vault\satellites\sat_products.sql
+18:55:02.413970 [debug]: Finished rendering [  0.01s] model vault.sat_products [success]
+18:55:02.414022 [info ]: Started analyzing (14 nodes)
+18:55:02.414032 [debug]: Started analyzing model vault.sat_products
+18:55:02.415908 [debug]: Compiled SQL for node model.analytics.stg_raw_order_items at target\.lsp\compiled\analytics\models\staging\stg_raw_order_items.sql
+18:55:02.416719 [debug]: Finished rendering [  0.02s] model staging.stg_raw_order_items [success]
+18:55:02.416888 [debug]: Started analyzing model staging.stg_raw_order_items
+18:55:02.428567 [debug]: Finished analyzing [  0.01s] model staging.stg_raw_order_items [success]
+18:55:02.428598 [info ]:  Succeeded model staging.stg_raw_order_items (view) [1 of 14 in 0.03s]
+18:55:02.429412 [debug]: Compiled SQL for node model.analytics.sat_customers at target\.lsp\compiled\analytics\models\vault\satellites\sat_customers.sql
+18:55:02.429593 [debug]: Finished rendering [  0.03s] model vault.sat_customers [success]
+18:55:02.429627 [debug]: Started analyzing model vault.sat_customers
+18:55:02.434033 [debug]: Finished analyzing [  0.00s] model vault.sat_customers [success]
+18:55:02.434069 [info ]:  Succeeded model vault.sat_customers (table) [3 of 14 in 0.03s]
+18:55:02.434141 [debug]: Finished analyzing [  0.02s] model vault.sat_products [success]
+18:55:02.434164 [info ]:  Succeeded model vault.sat_products (table) [2 of 14 in 0.03s]
+18:55:02.438536 [debug]: Compiled SQL for node model.analytics.link_order_customer at target\.lsp\compiled\analytics\models\vault\links\link_order_customer.sql
+18:55:02.438676 [debug]: Finished rendering [  0.04s] model vault.link_order_customer [success]
+18:55:02.438715 [debug]: Started analyzing model vault.link_order_customer
+18:55:02.441371 [debug]: Finished analyzing [  0.00s] model vault.link_order_customer [success]
+18:55:02.441401 [info ]:  Succeeded model vault.link_order_customer (table) [4 of 14 in 0.04s]
+18:55:02.442507 [debug]: create_debug_span(...).entered() took 12.7µs
+18:55:02.455501 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 11.6113ms
+18:55:02.455522 [debug]: reader.schema() took 400ns
+18:55:02.455615 [debug]: batch-consume loop (for res in reader) took 87.3µs
+18:55:02.455653 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 13.1293ms
+18:55:02.455682 [debug]: concat_batches + normalize_result_column_names took 24.4µs
+18:55:02.455692 [debug]: record_current_span_status_from_attrs took 2.2µs
+18:55:02.455701 [debug]: Query executed on node model.analytics.stg_orders_customers_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_orders_hashed'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:55:02.455710 [debug]: drop(query_span_guard) (span exit/export) took 14.2µs
+18:55:02.463468 [debug]: Compiled SQL for node model.analytics.stg_orders_customers_hashed at target\.lsp\compiled\analytics\models\staging\stg_orders_customers_hashed.sql
+18:55:02.463757 [debug]: Finished rendering [  0.06s] model staging.stg_orders_customers_hashed [success]
+18:55:02.463793 [debug]: Started analyzing model staging.stg_orders_customers_hashed
+18:55:02.464222 [debug]: Started thread pool wait
+18:55:02.464294 [debug]: Started thread pool wait
+18:55:02.464308 [debug]: Started thread pool wait
+18:55:02.464313 [debug]: Started thread pool wait
+18:55:02.464317 [debug]: Started thread pool wait
+18:55:02.464321 [debug]: Started thread pool wait
+18:55:02.464327 [debug]: Started thread pool wait
+18:55:02.464324 [debug]: Started thread pool wait
+18:55:02.470916 [debug]: Compiled SQL for node model.analytics.hub_products at target\.lsp\compiled\analytics\models\vault\hubs\hub_products.sql
+18:55:02.471018 [debug]: Finished thread pool wait [  0.01s]
+18:55:02.471202 [debug]: Finished rendering [  0.07s] model vault.hub_products [success]
+18:55:02.471239 [debug]: Started analyzing model vault.hub_products
+18:55:02.471728 [debug]: Finished analyzing [  0.00s] model vault.hub_products [success]
+18:55:02.471755 [info ]:  Succeeded model vault.hub_products (table) [6 of 14 in 0.07s]
+18:55:02.473677 [debug]: create_debug_span(...).entered() took 14.6µs
+18:55:02.476823 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.7277ms
+18:55:02.476847 [debug]: reader.schema() took 400ns
+18:55:02.476924 [debug]: batch-consume loop (for res in reader) took 72.1µs
+18:55:02.476958 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.2594ms
+18:55:02.476975 [debug]: concat_batches + normalize_result_column_names took 12.6µs
+18:55:02.476980 [debug]: record_current_span_status_from_attrs took 2.2µs
+18:55:02.476988 [debug]: Query executed on node model.analytics.stg_products_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_products'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:55:02.476996 [debug]: drop(query_span_guard) (span exit/export) took 11.9µs
+18:55:02.485617 [debug]: Compiled SQL for node model.analytics.stg_products_hashed at target\.lsp\compiled\analytics\models\staging\stg_products_hashed.sql
+18:55:02.485710 [debug]: Finished thread pool wait [  0.02s]
+18:55:02.485944 [debug]: Finished rendering [  0.08s] model staging.stg_products_hashed [success]
+18:55:02.485981 [debug]: Started analyzing model staging.stg_products_hashed
+18:55:02.487559 [debug]: Compiled SQL for node model.analytics.stg_raw_products at target\.lsp\compiled\analytics\models\staging\stg_raw_products.sql
+18:55:02.487685 [debug]: Finished thread pool wait [  0.02s]
+18:55:02.489250 [debug]: Started analyzing model staging.stg_raw_products
+18:55:02.490192 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_products [success]
+18:55:02.490225 [info ]:  Succeeded model staging.stg_raw_products (view) [8 of 14 in 0.07s]
+18:55:02.490852 [debug]: Finished rendering [  0.07s] model staging.stg_raw_products [success]
+18:55:02.495066 [debug]: Compiled SQL for node model.analytics.hub_orders at target\.lsp\compiled\analytics\models\vault\hubs\hub_orders.sql
+18:55:02.495827 [debug]: Finished thread pool wait [  0.03s]
+18:55:02.495876 [debug]: Finished rendering [  0.07s] model vault.hub_orders [success]
+18:55:02.495904 [debug]: Started analyzing model vault.hub_orders
+18:55:02.496365 [debug]: Finished analyzing [  0.00s] model vault.hub_orders [success]
+18:55:02.496388 [info ]:  Succeeded model vault.hub_orders (table) [9 of 14 in 0.07s]
+18:55:02.501467 [debug]: create_debug_span(...).entered() took 15.4µs
+18:55:02.501673 [debug]: Finished analyzing [  0.02s] model staging.stg_products_hashed [success]
+18:55:02.501702 [info ]:  Succeeded model staging.stg_products_hashed (view) [7 of 14 in 0.09s]
+18:55:02.501786 [debug]: Finished analyzing [  0.04s] model staging.stg_orders_customers_hashed [success]
+18:55:02.501809 [info ]:  Succeeded model staging.stg_orders_customers_hashed (view) [5 of 14 in 0.10s]
+18:55:02.504499 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.607ms
+18:55:02.504525 [debug]: reader.schema() took 600ns
+18:55:02.504610 [debug]: batch-consume loop (for res in reader) took 79.9µs
+18:55:02.504652 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.1611ms
+18:55:02.504676 [debug]: concat_batches + normalize_result_column_names took 16.3µs
+18:55:02.504682 [debug]: record_current_span_status_from_attrs took 2.6µs
+18:55:02.504691 [debug]: Query executed on node model.analytics.stg_orders_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_orders'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:55:02.504703 [debug]: drop(query_span_guard) (span exit/export) took 15.8µs
+18:55:02.513952 [debug]: Compiled SQL for node model.analytics.stg_orders_hashed at target\.lsp\compiled\analytics\models\staging\stg_orders_hashed.sql
+18:55:02.514047 [debug]: Finished thread pool wait [  0.05s]
+18:55:02.514093 [debug]: Finished rendering [  0.08s] model staging.stg_orders_hashed [success]
+18:55:02.514125 [debug]: Started analyzing model staging.stg_orders_hashed
+18:55:02.515512 [debug]: Compiled SQL for node model.analytics.stg_raw_orders at target\.lsp\compiled\analytics\models\staging\stg_raw_orders.sql
+18:55:02.515628 [debug]: Finished thread pool wait [  0.05s]
+18:55:02.516275 [debug]: Finished rendering [  0.07s] model staging.stg_raw_orders [success]
+18:55:02.516317 [debug]: Started analyzing model staging.stg_raw_orders
+18:55:02.518403 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_orders [success]
+18:55:02.518436 [info ]:  Succeeded model staging.stg_raw_orders (view) [11 of 14 in 0.07s]
+18:55:02.519998 [debug]: Finished analyzing [  0.01s] model staging.stg_orders_hashed [success]
+18:55:02.520029 [info ]:  Succeeded model staging.stg_orders_hashed (view) [10 of 14 in 0.09s]
+18:55:02.522416 [debug]: Compiled SQL for node model.analytics.hub_customers at target\.lsp\compiled\analytics\models\vault\hubs\hub_customers.sql
+18:55:02.522499 [debug]: Finished thread pool wait [  0.06s]
+18:55:02.522746 [debug]: Finished rendering [  0.07s] model vault.hub_customers [success]
+18:55:02.522778 [debug]: Started analyzing model vault.hub_customers
+18:55:02.523278 [debug]: Finished analyzing [  0.00s] model vault.hub_customers [success]
+18:55:02.523302 [info ]:  Succeeded model vault.hub_customers (table) [12 of 14 in 0.07s]
+18:55:02.524973 [debug]: create_debug_span(...).entered() took 13.3µs
+18:55:02.527881 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.5179ms
+18:55:02.527902 [debug]: reader.schema() took 300ns
+18:55:02.527978 [debug]: batch-consume loop (for res in reader) took 70.6µs
+18:55:02.528012 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.0195ms
+18:55:02.528032 [debug]: concat_batches + normalize_result_column_names took 12.2µs
+18:55:02.528038 [debug]: record_current_span_status_from_attrs took 2.1µs
+18:55:02.528046 [debug]: Query executed on node model.analytics.stg_customers_hashed:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "vault", "target_name": "dev"} */
+
+    
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from system.information_schema.columns
+      where table_name = 'stg_raw_customers'
+      
+      and lower(table_schema) = 'staging'
+      
+      
+      and lower(table_catalog) = 'dev'
+      
+      order by ordinal_position
+
+    
+  
+18:55:02.528054 [debug]: drop(query_span_guard) (span exit/export) took 12.7µs
+18:55:02.538607 [debug]: Compiled SQL for node model.analytics.stg_customers_hashed at target\.lsp\compiled\analytics\models\staging\stg_customers_hashed.sql
+18:55:02.538695 [debug]: Finished thread pool wait [  0.07s]
+18:55:02.538800 [debug]: Finished rendering [  0.08s] model staging.stg_customers_hashed [success]
+18:55:02.538832 [debug]: Started analyzing model staging.stg_customers_hashed
+18:55:02.540182 [debug]: Compiled SQL for node model.analytics.stg_raw_customers at target\.lsp\compiled\analytics\models\staging\stg_raw_customers.sql
+18:55:02.540458 [debug]: Finished rendering [  0.06s] model staging.stg_raw_customers [success]
+18:55:02.540488 [info ]: Finished rendering [  0.14s] (14 nodes, 0 skipped, 0 errors)
+18:55:02.540522 [debug]: Started analyzing model staging.stg_raw_customers
+18:55:02.541472 [debug]: Finished analyzing [  0.00s] model staging.stg_customers_hashed [success]
+18:55:02.541502 [info ]:  Succeeded model staging.stg_customers_hashed (view) [13 of 14 in 0.08s]
+18:55:02.543375 [debug]: Finished analyzing [  0.00s] model staging.stg_raw_customers [success]
+18:55:02.543399 [info ]: Finished analyzing [  0.13s] (14 nodes, 0 skipped, 0 errors)
+18:55:02.543410 [info ]:  Succeeded model staging.stg_raw_customers (view) [14 of 14 in 0.07s]
+18:55:02.554918 [info ]: Started scheduling
+18:55:02.554985 [info ]: Finished scheduling [  0.00s]
+18:55:02.555244 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [468ms]
+Processed: 14 models
+Summary: 14 total | 14 success
+18:55:02.556442 [info ]: Cached model count updated: 14 models (accurate)

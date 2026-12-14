@@ -160,7 +160,9 @@ for parent_uid, child_uid in sorted(edges):
     lines.append(f"    {ids[parent_uid]} --> {ids[child_uid]}")
 
 diagram = "\n".join(lines)
-
+# Export the Mermaid source for CI/CD rendering
+mermaid_path = Path("target/data_vault_dag.mmd")
+mermaid_path.write_text(diagram, encoding="utf-8")
 # --------------------------------------------------
 # 4. Génération de la page HTML
 # --------------------------------------------------

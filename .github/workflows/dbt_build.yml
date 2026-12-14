@@ -22,6 +22,10 @@ jobs:
 
       - uses: astral-sh/setup-uv@v5
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
       - run: uv sync
 
       - run: uv run python scripts/download_data.py
@@ -34,15 +38,30 @@ jobs:
         run: uv run dbt docs generate --profiles-dir ../ci
         working-directory: analytics
 
+      # Prepare the GitHub Pages directory
       - name: Prepare documentation
         run: |
           rm -rf docs/*
+          mkdir -p docs/images
           cp analytics/target/index.html docs/
           cp analytics/target/manifest.json docs/
           cp -r analytics/target/assets docs/
           if [ -f analytics/target/catalog.json ]; then
             cp analytics/target/catalog.json docs/
           fi
+
+      # Generate the Data Vault architecture
+      - name: Generate Data Vault DAG
+        run: uv run python scripts/generate_dv_dag.py
+        working-directory: analytics
+
+      # Convert Mermaid diagram to SVG
+      - name: Render Data Vault DAG
+        run: |
+          npx --yes @mermaid-js/mermaid-cli@11 \
+            -i target/data_vault_dag.mmd \
+            -o ../docs/images/data_vault_dag.svg
+        working-directory: analytics
 
       - name: Publish DuckDB
         run: |
