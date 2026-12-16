@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="record_source", model=get_where_subquery(source('raw', 'raw_products'))) }}

@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="LOAD_DATETIME", model=get_where_subquery(ref('hub_products'))) }}

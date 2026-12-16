@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="CUSTOMER_HK", model=get_where_subquery(ref('link_order_customer'))) }}

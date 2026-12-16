@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="PRODUCT_HK", model=get_where_subquery(ref('sat_products'))) }}
