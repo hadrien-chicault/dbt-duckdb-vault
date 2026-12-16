@@ -9,6 +9,7 @@ on:
       - 'scripts/**'
       - 'pyproject.toml'
       - 'uv.lock'
+      - 'docs/**'
       - '.github/workflows/dbt-docs.yml'
 
   workflow_dispatch:
@@ -32,8 +33,7 @@ jobs:
         with:
           ref: main
 
-      - name: Install uv
-        uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v5
 
       - name: Install dependencies
         run: uv sync
@@ -67,9 +67,23 @@ jobs:
             git push origin HEAD:main
           fi
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout committed documentation
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
       - name: Verify documentation
         run: |
-          echo "=== Generated documentation ==="
+          echo "=== Committed documentation ==="
           ls -lah docs/
           find docs -maxdepth 3 -type f | sort
 
@@ -80,15 +94,6 @@ jobs:
         with:
           path: docs/
 
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
