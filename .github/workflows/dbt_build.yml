@@ -1,4 +1,4 @@
-name: dbt docs
+name: publish docs
 
 on:
   push:
@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -54,6 +54,18 @@ jobs:
           rm -rf docs
           mkdir -p docs
           cp -R analytics/target/. docs/
+
+      - name: Commit and push documentation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add docs/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "docs: update dbt documentation [skip ci]"
+            git push origin HEAD:main
+          fi
 
       - name: Verify documentation
         run: |
