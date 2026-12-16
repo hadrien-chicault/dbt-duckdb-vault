@@ -1,22 +1,15 @@
-name: publish docs
+name: dbt build & publish
 
 on:
   push:
     branches: [main]
-    paths:
-      - 'analytics/**'
-      - 'ci/**'
-      - 'scripts/**'
-      - 'pyproject.toml'
-      - 'uv.lock'
-      - '.github/workflows/dbt-docs.yml'
-
+  schedule:
+    - cron: '17 6 * * 1'
   workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
+  pages: read
 
 concurrency:
   group: dbt-build
@@ -35,9 +28,6 @@ jobs:
 
       - name: Install dependencies
         run: uv sync
-
-      - name: Download source data
-        run: uv run python scripts/download_data.py
 
       - name: Build dbt project
         run: uv run dbt build --profiles-dir ../ci
@@ -74,29 +64,3 @@ jobs:
             --notes "Warehouse — auto-built by dbt" || true
 
           gh release upload warehouse data/prod.duckdb --clobber
-
-      - name: Verify documentation
-        run: |
-          echo "=== docs/ ==="
-          ls -la docs/
-          find docs -maxdepth 3 -type f | sort
-
-          test -s docs/index.html
-
-      - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: docs/
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
-      - name: Deploy GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
