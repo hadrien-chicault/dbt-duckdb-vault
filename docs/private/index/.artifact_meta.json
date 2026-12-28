@@ -1,17 +1,17 @@
 {
   "target_dir": "/home/runner/work/dbt-duckdb-vault/dbt-duckdb-vault/analytics/target",
   "fingerprints": {
+    "run_results.json": {
+      "size": 404,
+      "modified_secs": 1798476123
+    },
     "semantic_manifest.json": {
       "size": 234,
-      "modified_secs": 1797866794
+      "modified_secs": 1798476120
     },
     "manifest.json": {
       "size": 1267814,
-      "modified_secs": 1797866797
-    },
-    "run_results.json": {
-      "size": 404,
-      "modified_secs": 1797866797
+      "modified_secs": 1798476123
     }
   },
   "write_source": "DirectWrite",
